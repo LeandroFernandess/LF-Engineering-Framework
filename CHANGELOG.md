@@ -12,7 +12,29 @@ migrated to this clean public repository.
 
 # Unreleased
 
+## Added
+
+* Added a Portuguese explanation and interactive SVG illustration of agents, LLMs, RAG, MCP and skills, using a fictional support scenario.
+
+* Added a concise Framework navigation map for agents.
+
+* Added bilingual `lf-diagram-design` guidance for accurate, accessible diagrams and rendered review.
+
+* Added bilingual `lf-system-design-learning` guidance for evidence-based, accessible system-design lessons and visual explainers.
+
+* Added bilingual `lf-web-performance` project guidance for evidence-based web performance diagnosis and improvement across mobile and desktop.
+
 ## Changed
+
+* Included the Framework map and visual guides in installer packages and added an English agent explainer; interactive guides remain in Portuguese.
+
+* Redesigned the agent explainer and added an interactive visual Framework map with progressive SVG scenes, replay and playback controls.
+
+* Extended bilingual motion and web-performance guidance for resource-heavy scenes, fallback, recovery and continuity based on a scoped portfolio review.
+
+* Expanded bilingual design guidance and `lf-design` with contextual navigation, footer, CTA, reference-style and scroll-motion review.
+
+* Organized the PageSpeed and Designed to Scale research as dated, non-normative references linked to their evaluations.
 
 * Updated published-release guidance and ignored local development artifacts in the Framework root.
 

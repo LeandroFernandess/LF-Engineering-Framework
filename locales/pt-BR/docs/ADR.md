@@ -1702,3 +1702,97 @@ Adicionar skills bilíngues de design e revisão de segurança mantidas pelo LF 
 ### Consequências
 
 Projetos recebem duas skills adicionais de encaminhamento. Os dois bootstraps, documentação e testes devem permanecer alinhados entre idiomas e adapters.
+
+## ADR-030 - Skill de desempenho web baseada em evidências
+
+### Status
+
+Aceita para implementação.
+
+### Data
+
+2026-12-02
+
+### Contexto
+
+O módulo de design e desempenho e o protocolo de validação existentes definem metas e requisitos de evidência sólidos. A referência PageSpeed aponta a necessidade de um fluxo de diagnóstico conciso e reutilizável entre rotas e perfis web.
+
+### Decisão
+
+Distribuir a skill de projeto bilíngue `lf-web-performance` pelos adapters existentes. Encaminhar ao módulo e protocolo canônicos; acrescentar diagnóstico causal por métrica, padrões de otimização medidos e fontes primárias sem alterar gates LF ou impor ferramentas.
+
+### Consequências
+
+As duas implementações de bootstrap, pacotes, traduções e testes devem incluir a skill. Evidências de laboratório e campo continuam separadas e não há promessa de resultado fixo. Consulte `docs/evaluations/PAGESPEED_FOUNDATIONS_2026-12-02.md`.
+
+## ADR-031 - Skill para aprendizado de system design
+
+### Status
+
+Aceita para implementação.
+
+### Data
+
+2026-12-02
+
+### Contexto e decisão
+
+As orientações existentes de movimento e simulação cobrem fidelidade e validação, mas não oferecem um fluxo específico entre pesquisa de conceitos de system design e uma lição acessível por etapas. Distribuir a orientação de projeto bilíngue `lf-system-design-learning` pelos adapters existentes. Usar o estudo de Designed to Scale como inspiração, preservar a proveniência das evidências e criar modelos originais e adaptáveis. Não exigir estilo visual, renderizador, nova fase ou simulação.
+
+### Consequências
+
+Os dois bootstraps, pacotes, documentação e traduções devem permanecer alinhados; continuam aplicáveis os contratos existentes de movimento, acessibilidade, desempenho e validação de domínio. Consulte `docs/evaluations/DESIGNED_TO_SCALE_2026-12-02.md`.
+
+## ADR-032 - Skill geral de design de diagramas
+
+### Status
+
+Aceita para implementação.
+
+### Data
+
+2026-12-02
+
+### Contexto e decisão
+
+O repositório Diagram Design sugere práticas úteis de seleção, semântica, alternativas acessíveis e revisão renderizada de diagramas. Os contratos LF de qualidade e design cobrem qualidade visual geral, mas não encaminham o trabalho com diagramas em geral. Adicionar a skill de projeto bilíngue `lf-diagram-design` como ponto de entrada seletivo; preservar formatos solicitados, tokens aprovados e o limite entre Markdown e HTML. Adotar princípios expressos de forma independente, não a ferramenta externa, sua identidade visual ou regras fixas de layout.
+
+### Consequências
+
+Manter alinhados os dois bootstraps, pacotes, traduções e testes. A skill não acrescenta fase obrigatória ou dependência e não substitui validação visual ou semântica humana. Consulte `docs/evaluations/DIAGRAM_DESIGN_2026-12-02.md`.
+
+## ADR-033 - Orientação contextual de referências de design web
+
+### Status
+
+Aceita para implementação.
+
+### Data
+
+2026-12-02
+
+### Contexto e decisão
+
+Cinco catálogos web solicitados abrangem efeitos de rolagem, navegação, rodapés, chamadas para ação e descrições de sistemas visuais. Adicionar orientações seletivas de revisão ao módulo bilíngue de design e performance e encaminhar a `lf-design` a elas. Preservar tokens aprovados, classificação de evidências, orientação condicional de movimento e contratos existentes de acessibilidade e desempenho. Padrões de galeria são inspiração, não pesquisa de usuários ou prova de conversão; nenhuma integração externa ou template é exigido.
+
+### Consequências
+
+Agentes recebem revisão prática por superfície sem nova fase obrigatória ou ferramenta. A avaliação datada das fontes e os limites da inspeção estão em `docs/evaluations/WEB_DESIGN_REFERENCES_2026-12-02.md`.
+
+## ADR-034 - Orientação condicional para cenas com alto custo
+
+### Status
+
+Aceita para implementação.
+
+### Data
+
+2026-12-02
+
+### Contexto e decisão
+
+Uma análise delimitada de portfólio interativo revelou considerações úteis sobre escalonamento gráfico, alternativa para worker, recuperação de contexto e continuidade entre cenas. Ampliar o módulo bilíngue de movimento e encaminhar a skill de performance web a ele quando essas cenas estiverem em escopo. Preservar os contratos existentes de acessibilidade e medição mobile/desktop. Não adotar código, recursos, biblioteca, taxa de quadros fixa ou política universal de escalonamento.
+
+### Consequências
+
+Equipes podem avaliar essas opções com traces e restrições reais sem acrescentar uma fase obrigatória. A fonte inspecionada, suas limitações e evidências estão em `docs/evaluations/TH1AGX_PORTFOLIO_2026-12-02.md`.

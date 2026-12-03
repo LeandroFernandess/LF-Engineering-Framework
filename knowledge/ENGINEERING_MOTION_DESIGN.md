@@ -1,6 +1,6 @@
 # Engineering Motion Design
 
-Version: 1.1.0
+Version: 1.2.0
 Status: Stable
 Category: Operational
 Applicability: Conditional for projects that plan, implement or evaluate motion in a visual experience, or explicitly need an interactive model-driven visual simulator or explainer.
@@ -166,6 +166,36 @@ preference or usability validation.
 
 ## Optional Tooling and Specialized Visual Capabilities
 
+### Resource-heavy visual scenes
+
+When the project actually needs GPU-heavy or scroll-linked scenes, investigate
+initialization and interaction traces before choosing optimizations:
+
+- Stage scene initialization and expensive resource uploads around the user's
+  journey when evidence warrants it. A proximity-triggered task can bypass an
+  idle queue, so define and test concurrency, cancellation, timeouts, errors and
+  what happens when the visitor scrolls rapidly or the scene never becomes ready.
+  Do not wait indefinitely or block essential content on decorative readiness.
+- Where supported by the chosen renderer, evaluate shader precompilation and
+  incremental texture preparation for the actual rendering configuration. Measure
+  first-visible frames and total work; asynchronous compilation does not guarantee
+  zero main-thread or GPU contention.
+- A worker with OffscreenCanvas can move compatible work off the main thread;
+  feature-detect support, provide a usable fallback, handle transfer and worker
+  failure, clean up resources, and measure on representative devices. A worker
+  does not remove GPU or memory costs or guarantee a frame rate.
+- Plan for unavailable, lost or restored graphics contexts: preserve a useful
+  non-graphics experience, rebuild only the required resources and test repeated
+  loss, restoration, teardown and navigation. Do not claim recovery from source
+  inspection alone.
+- When consecutive scenes must join, define shared state, coordinate space,
+  clock and ownership explicitly; validate forward and reverse navigation,
+  resizing, reduced motion and interruption. Use adaptive quality only with
+  measured thresholds and safeguards against oscillation or illegibility.
+
+These are conditional options, not prescribed libraries, thresholds or new
+workflow phases. Keep accessible content and actions independent of the scene.
+
 The project selects implementation tools through its architecture and existing
 constraints. GSAP, CSS, Web Animations API and framework-specific systems are
 implementation choices, not Framework defaults. When a project selects GSAP,
@@ -286,6 +316,8 @@ not adopted as Framework requirements:
 
 ## Version History
 
+- `1.2.0` — 2026-12-02: Added conditional guidance for resource scheduling,
+  rendering recovery and continuity of GPU-heavy visual scenes.
 - `1.1.0` — 2026-11-04: Added optional, model-driven interactive simulation
   guidance for evidence, state consistency, numerical and visual review, user
   control and performance without adopting a tool or fixed target.
