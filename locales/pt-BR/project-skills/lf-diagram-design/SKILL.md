@@ -1,0 +1,17 @@
+---
+name: lf-diagram-design
+description: Planeje, crie ou revise diagramas e explicações visuais com relações corretas, alternativas acessíveis e evidência de qualidade renderizada.
+---
+
+# LF Diagram Design
+
+Use quando um diagrama ou explicação visual for solicitado ou esclarecer materialmente a tarefa. Leia as instruções do projeto e `.ai/contracts.md`, localize o Framework por `LF_ENGINEERING.md` e consulte `knowledge/INDEX.md` e as orientações pertinentes de qualidade e design. Preserve o formato solicitado e os tokens do projeto; siga `knowledge/ENGINEERING_QUALITY.md` para revisão visual. Markdown continua o padrão LF para explicações; crie explicações visuais em HTML quando solicitadas explicitamente.
+
+1. Defina público, objetivo, mensagem principal, escopo e fonte da verdade. Separe fatos observados, inferências e propostas. Não invente componentes, interações, fronteiras, quantidades ou resultados; sinalize o que é desconhecido.
+2. Escolha a representação mais simples que cumpra o objetivo: prosa ou tabela para comparações simples; sequência para mensagens no tempo, fluxograma para decisões, diagrama de estados para transições, arquitetura para componentes e fronteiras, ou outro tipo adequado à relação. Preserve a notação solicitada e a fonte editável. Use visão geral e detalhes quando necessário à compreensão; nunca omita fatos essenciais para cumprir um limite fixo de nós.
+3. Estabeleça direção, extremidades identificadas, relações e significado das setas de forma consistente. Distinga componentes reais de propostas, fluxos síncronos de assíncronos ou estados quando relevante. Identifique unidades, escala, proveniência e agregação em gráficos numéricos. Evite codificações visuais que sugiram precisão ou causalidade não sustentadas pela evidência.
+4. Use hierarquia, espaçamento e alinhamento para tornar caminhos e agrupamentos legíveis; encaminhe conexões evitando cruzamentos ambíguos, rótulos e nós não relacionados. Preserve cores e tipografia aprovadas; use destaque intencionalmente e comunique significado também por meios além da cor. Confira contraste do texto e dos elementos gráficos necessários contra as superfícies adjacentes reais, incluindo transparência e temas pertinentes.
+5. Dê aos diagramas informativos um nome acessível e uma alternativa textual que transmita as relações, valores e conclusões essenciais; forneça descrição longa ou dados estruturados quando um rótulo curto não bastar. Não dependa de hover, cor ou animação para informações essenciais. Se houver movimento solicitado, siga `knowledge/ENGINEERING_MOTION_DESIGN.md` e preserve estado estático ou reduzido significativo e controles acessíveis.
+6. Confira a fonte contra os fatos e inspecione o resultado renderizado em tamanhos e zoom relevantes: rótulos, cortes, sobreposição, conexões, ordem, legibilidade e contraste. Revise exportações ou impressão separadamente quando solicitadas. Verificações automáticas ajudam, mas não substituem revisão visual e semântica; relate verificações não realizadas e limitações. Não busque recursos externos, instale ferramentas ou substitua o sistema visual do projeto apenas para criar um diagrama.
+
+Para alternativas de imagens complexas e contraste, consulte [imagens complexas do W3C WAI](https://www.w3.org/WAI/tutorials/images/complex/), [contraste não textual](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) e [uso da cor](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html).

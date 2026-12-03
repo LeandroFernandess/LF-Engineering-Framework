@@ -17,7 +17,29 @@ foram migrados para este repositório público limpo.
 
 # Não lançado
 
+## Adicionado
+
+* Adicionadas uma explicação em português e uma ilustração SVG interativa de agentes, LLMs, RAG, MCP e skills, com cenário fictício de suporte.
+
+* Adicionado um mapa conciso de navegação do Framework para agentes.
+
+* Adicionada a skill bilíngue `lf-diagram-design` para diagramas corretos e acessíveis, com revisão do resultado renderizado.
+
+* Adicionada a skill bilíngue `lf-system-design-learning` para lições e explicações visuais de system design acessíveis e baseadas em evidências.
+
+* Adicionada a skill de projeto bilíngue `lf-web-performance` para diagnóstico e melhoria de desempenho web com evidências em mobile e desktop.
+
 ## Alterado
+
+* Incluídos o mapa do Framework e guias visuais nos pacotes de instalação e adicionada uma explicação de agentes em inglês; os guias interativos permanecem em português.
+
+* Redesenhada a explicação de agentes e adicionado um mapa visual interativo do Framework, com cenas SVG progressivas, repetição de etapa e controles de reprodução.
+
+* Ampliadas as orientações bilíngues de movimento e desempenho web sobre cenas pesadas, alternativas, recuperação e continuidade a partir de uma análise delimitada de portfólio.
+
+* Ampliadas as orientações bilíngues de design e a `lf-design` com revisão contextual de navegação, rodapé, CTA, estilos de referência e movimento na rolagem.
+
+* Organizadas as pesquisas sobre PageSpeed e Designed to Scale como referências datadas e não normativas vinculadas às suas avaliações.
 
 * Atualizadas as orientações da release publicada e ignorados artefatos locais de desenvolvimento na raiz do Framework.
 

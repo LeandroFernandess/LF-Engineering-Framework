@@ -1,6 +1,6 @@
 # Engineering Design Performance
 
-Version: 1.2.0
+Version: 1.3.0
 Status: Stable<br>
 Category: Operational<br>
 Source: `docs/reference/LF_DESIGN_PERFORMANCE_GUIDE.md` (reviewed 2026-10-18; detailed non-normative reference); adopted operational requirements are defined here, in `protocols/PERFORMANCE_VALIDATION.md` and related canonical artifacts. Selective design-direction guidance is recorded in ADR-008 (2026-10-31).
@@ -159,6 +159,37 @@ swatches and must remain legible in limited color modes.
 ## Interaction and Content Review
 
 Review press feedback, tooltip timing and popover origin in context, including keyboard and touch. Exercise long, missing and localized values, large counts and narrow viewports. Prefer representative project data and record failures; do not introduce permanent demo controls unless requested. Mobile emulation does not establish real-device behavior.
+
+### Contextual patterns for web surfaces
+
+Select patterns for the product's actual content and journeys; these are review
+prompts, not required components or proof of usability or conversion.
+
+- **Navigation:** compare static, disclosure, mega-menu and mobile patterns only
+  when they fit the information architecture. Preserve identifiable navigation,
+  link/button semantics and visible focus. Exercise open/closed states, keyboard,
+  touch, dismissal, long labels, zoom and narrow widths; a fixed header must not
+  obscure content or focus. Do not assign ARIA menu roles to ordinary site
+  navigation without implementing the corresponding widget behavior.
+- **Footer:** group only useful destinations and information, make labels and
+  headings clear, and preserve reading and focus order as columns reflow. Verify
+  links, contrast and long localized content; do not invent contact or legal text.
+- **Calls to action:** align the label and destination with the user's intended
+  outcome and the page context. Differentiate primary and secondary actions;
+  verify focus, touch, disabled/loading/error/success states and the actual
+  destination or form behavior. A gallery example does not establish conversion.
+- **Reference styles:** record the reference URL, date, inspected scope, tokens
+  and states actually observed; classify inferred or generated values as
+  unverified. Reconcile any candidate palette, typography, spacing and component
+  rules with approved project tokens and contrast; never replace the project's
+  design system or copy proprietary assets merely because a catalog suggests it.
+- **Scroll effects and rich media:** select motion for a communicative purpose,
+  not by default. Preserve content and navigation when motion is reduced or
+  unavailable; follow the motion contract and profile actual cost separately on
+  representative mobile and desktop routes.
+
+References are optional inspiration, not required integrations, user research
+or production validation.
 
 ## Visual Direction and Recommendation Governance
 
@@ -378,6 +409,8 @@ evidence that the entire application is optimized.
 
 ## Version History
 
+- `1.3.0` — 2026-12-02: Added contextual review prompts for navigation, footer,
+  calls to action, reference styles and scroll effects.
 - `1.2.0` — 2026-11-01: Added a conditional relationship to the motion-design
   module for projects that include animation or other intentional motion.
 - `1.1.0` — 2026-10-31: Added optional, explicitly requested visual-direction

@@ -1,13 +1,13 @@
 {
-  "review_date": "2026-11-25",
-  "source_baseline": "Working tree: palette, design and security skills maintenance",
+  "review_date": "2026-12-02",
+  "source_baseline": "Working tree: resource-heavy scene guidance",
   "reviewed_pairs": [
     {
       "source": "CHANGELOG.md",
       "translation": "locales/pt-BR/public-docs/CHANGELOG.md",
-      "source_sha256": "b1beab7ad82eb330d5c28558e04d16beeb89f343e70e9fb83cd6595d12e3b2d2",
-      "translation_sha256": "e8698660b7a520d15c717349b5759cef91d90c7ee3a0d0f71c7e80268d3d7edd",
-      "scope": "Unreleased bilingual installers, versioned machine-independent source records, localized guides, owned project skills and delivery boundaries compared with PT-BR. Release v1.6.0 heading or package availability wording compared. Published v1.6.0 references and current maintenance wording compared."
+      "source_sha256": "9c620bea3a365da7ce56377ebcd07be4bc9c1ce58c037e5bf1b1af8c0c36541d",
+      "translation_sha256": "5d93f4ab855271b6fee3ea05658e8cbfe4d754b7323e871fbe83065a8b4f30b2",
+      "scope": "Unreleased bilingual installers, versioned machine-independent source records, localized guides, owned project skills and delivery boundaries compared with PT-BR. Release v1.6.0 heading or package availability wording compared. Published v1.6.0 references and current maintenance wording compared. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared. Framework navigation map changelog entry compared. Research reference organization entry compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared. Resource-heavy scene scheduling, recovery and handoff changes compared. AI agent explainer changelog entry compared. Interactive diagram redesign changelog entry compared. Progressive scenes and replay wording compared. Map package and English explainer availability compared."
     },
     {
       "source": "CONTRIBUTING.md",
@@ -187,9 +187,9 @@
     {
       "source": "README.md",
       "translation": "README.pt-BR.md",
-      "source_sha256": "ea006cd7c42189c8f2401d645615c968bf6dfbf4ebd97a31787b1718885fd52b",
-      "translation_sha256": "2c970ca8a3ad36316f7ccead9a8b5695976a25c5ea64e4334254943fd459267f",
-      "scope": "Project guides, four owned skills, adapter-specific skill destinations, package language scope and versioned public source record compared with PT-BR. Published v1.6.0 references and current maintenance wording compared."
+      "source_sha256": "cc2e2e93278e3e11d7340b9acabc844222ed2064a3534b1101f6e8f591dbb882",
+      "translation_sha256": "697f259f276ed4a86c999f73526edaf38ed5e24d738fdb1702de0e7a11d033f4",
+      "scope": "Project guides, four owned skills, adapter-specific skill destinations, package language scope and versioned public source record compared with PT-BR. Published v1.6.0 references and current maintenance wording compared. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared."
     },
     {
       "source": "ROADMAP.md",
@@ -208,9 +208,9 @@
     {
       "source": "START_PROJECTS.en-US.md",
       "translation": "locales/pt-BR/public-docs/START_PROJECTS.md",
-      "source_sha256": "33b7d499d515f1ce043faf19fce149a4cc772e5850e5f8b8622cfb4a747cf384",
-      "translation_sha256": "8b3132834e3f99e6d57112806f9307a8a1e196edce4c90ca14db0e6f8bf3ad33",
-      "scope": "Localized project guide, versioned public Framework source, four adapter-routed skills, package behavior and project boundaries compared with PT-BR."
+      "source_sha256": "d1287532bfe2283bdba031149a8be1eb14f30a9e445fee3aeac722c22ee7f402",
+      "translation_sha256": "ed6add6b3da4c1284199b807ff9e1d71f0e7b9b6727f395aafb374a2178a7cee",
+      "scope": "Localized project guide, versioned public Framework source, four adapter-routed skills, package behavior and project boundaries compared with PT-BR. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared."
     },
     {
       "source": "TESTING.md",
@@ -698,9 +698,9 @@
     {
       "source": "docs/ADR.md",
       "translation": "locales/pt-BR/docs/ADR.md",
-      "source_sha256": "091d329205daa5436de753a97313acb8f1ba0af53061e8137412294f1b0789a1",
-      "translation_sha256": "1c58c4717726fb942facd7c3a4b6d7b7e6855cdb37bc9b6221a09d8a38337034",
-      "scope": "ADR-026 localized guides and routing skills, plus ADR-027 machine-independent versioned Framework references, compared with PT-BR. ADR-028 and ADR-029 index, palette policy, skills and context compared."
+      "source_sha256": "c8f0ac76c15cbb82141ba996bfda61b28ddee13f507377abd6b6505474c6623d",
+      "translation_sha256": "232276cd200be0664338094451629cd2f6d36c20662c1afc082bd5697b84a84a",
+      "scope": "ADR-026 localized guides and routing skills, plus ADR-027 machine-independent versioned Framework references, compared with PT-BR. ADR-028 and ADR-029 index, palette policy, skills and context compared. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared. Resource-heavy scene scheduling, recovery and handoff changes compared."
     },
     {
       "source": "docs/security-audit/README.md",
@@ -754,9 +754,9 @@
     {
       "source": "knowledge/ENGINEERING_DESIGN_PERFORMANCE.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_DESIGN_PERFORMANCE.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "e251b8f6392644462568310f767e7ede5bd853abe5db6106102b2196510ffa22",
-      "translation_sha256": "2d7d057f360ed921cecfd5402604a247f228dec70e43c8944aef1062a0ae951b"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared.",
+      "source_sha256": "208327e17cc49391fa56df92cd6f2488c54adf01849938db98ca30032bfbbe22",
+      "translation_sha256": "d535be8770279059de31295cdf62190742bba87e7dccb8c7b03104449868b5d9"
     },
     {
       "source": "knowledge/ENGINEERING_ELEPHANT_GOLDFISH.md",
@@ -789,9 +789,9 @@
     {
       "source": "knowledge/ENGINEERING_MOTION_DESIGN.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_MOTION_DESIGN.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "0f3ac154555b94fd42938db5ec315210938371674dd9b4bb70d13c16594eaf4a",
-      "translation_sha256": "680cd76bd0b99e41fd3f4ef6791fa8aa24594eaeafa752391f323b1a9957368d"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Resource-heavy scene scheduling, recovery and handoff changes compared.",
+      "source_sha256": "8f3ec9fdf12c8174c25549bff391db7db586e936122bbb796a79335165a6c0b4",
+      "translation_sha256": "f7b34085ac5bfa6e5d1f78448ee2b0228db770df8a36190bbba5727da0489abf"
     },
     {
       "source": "knowledge/ENGINEERING_QUALITY.md",
@@ -1034,9 +1034,9 @@
     {
       "source": "project-skills/en-US/lf-design/SKILL.md",
       "translation": "locales/pt-BR/project-skills/lf-design/SKILL.md",
-      "scope": "Design skill activation, source routing, palette precedence, conditional motion, review evidence and project boundaries compared.",
-      "source_sha256": "82f79213dcfa62d2017c1718e91b86d39b3e9c345984a841a9adb895b4adf139",
-      "translation_sha256": "25937922596d7e093f5f42b99217f2bd09b7ead531730b783690a8070acd2359"
+      "scope": "Design skill activation, source routing, palette precedence, conditional motion, review evidence and project boundaries compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared.",
+      "source_sha256": "2989382cb82a999d85b208ad209fd77ad94688ac7862435c8c2931404a08c9bc",
+      "translation_sha256": "7b1aaa670ba8a3f793d0b5102fa6ff61566ed348e13646ec65b3a5585204c598"
     },
     {
       "source": "project-skills/en-US/lf-security-review/SKILL.md",
@@ -1044,6 +1044,34 @@
       "scope": "Scope, trust boundaries, applicable controls, nonintrusive review and evidence-based reporting compared.",
       "source_sha256": "9ac2e93264f320ec8fd9ca4f23e06b4acc1aabf721af5a6c5443d2553194202f",
       "translation_sha256": "a7f34884ae3323338717d91bd3007297ff8beb0d475668258ab9e44306b0ca1b"
+    },
+    {
+      "source": "project-skills/en-US/lf-web-performance/SKILL.md",
+      "translation": "locales/pt-BR/project-skills/lf-web-performance/SKILL.md",
+      "source_sha256": "0b4150462ad587eda16957f737e5df45bc7afaa75e5ae113158e06544ca8c61f",
+      "translation_sha256": "9878fe45f5f07decb2099407f6513fb9981010c239da9210c6ea9327525c3408",
+      "scope": "Diagnostic workflow, metric distinctions, implementation patterns, privacy, validation and source links compared. Resource-heavy scene scheduling, recovery and handoff changes compared."
+    },
+    {
+      "source": "project-skills/en-US/lf-system-design-learning/SKILL.md",
+      "translation": "locales/pt-BR/project-skills/lf-system-design-learning/SKILL.md",
+      "source_sha256": "e8e193b29801b44d134650f461c5324afccb663b4ab217717cb3187300b873bb",
+      "translation_sha256": "20eb903dd361eb0c75e17b92c0f0351175d6bd515bb1828329ab425d3684d420",
+      "scope": "Scope, evidence provenance, teaching model, scene integrity, accessibility and validation compared."
+    },
+    {
+      "source": "project-skills/en-US/lf-diagram-design/SKILL.md",
+      "translation": "locales/pt-BR/project-skills/lf-diagram-design/SKILL.md",
+      "source_sha256": "0ee98d0f7374ec99f4bccf911e9113b2179b00311a2b295b18ccdcb3df44aab9",
+      "translation_sha256": "b1f1663b5349e141e53dd87affc1776ad2c323093db576a1b0479086572a00ea",
+      "scope": "Purpose, format boundaries, semantic accuracy, accessibility and rendered review compared."
+    },
+    {
+      "source": "docs/AI_AGENT_EXPLAINER_EN-US.md",
+      "translation": "docs/AI_AGENT_EXPLAINER_PT-BR.md",
+      "source_sha256": "124db3132cdf89476be3fcfecc7324ab50766fb15703ee64390072030f4034ad",
+      "translation_sha256": "8f9b0595717a2a285e03ec7419d4833f875c020eb303d735ca7feaa54c05b83f",
+      "scope": "Concept definitions, fictional support sequence, authorization boundaries and LF mapping compared; visual guide is Portuguese."
     }
   ]
 }

@@ -23,6 +23,7 @@ Use the canonical agent definitions from the LF Engineering System:
 ## Operating Rules
 
 - Consult `knowledge/INDEX.md` before loading specific knowledge modules.
+- Use `docs/FRAMEWORK_MAP.md` as a navigation aid; consult canonical sources for decisions.
 - In client projects, consult `.ai/contracts.md` before creating, updating or validating project artifacts.
 - Client projects must keep `.ai/` and `.ai/state/` current during work; the public Framework root keeps maintainer history outside the publication surface.
 - Keep decisions traceable to `docs/ADR.md` when they affect architecture, scope or delivery risk.

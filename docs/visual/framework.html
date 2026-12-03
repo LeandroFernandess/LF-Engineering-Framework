@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Explore o LF Engineering Framework · LF Engineering</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="diagramas.css" />
+  </head>
+  <body data-diagram="framework">
+    <header>
+      <strong
+        ><span>◆</span> LF Engineering
+        <span style="color: #927967; font-weight: 400"> / </span> Guias
+        visuais</strong
+      ><a href="../FRAMEWORK_MAP.md">Mapa e fontes do projeto ↗</a>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <div class="index">Um mapa para navegar pelo framework</div>
+          <h1>Explore o LF Engineering Framework</h1>
+          <p>
+            Veja como instruções, conhecimento, fluxos e agentes apoiam o
+            trabalho dentro de um projeto.
+          </p>
+        </div>
+        <aside>
+          UM GUIA PARA EXPLORAR<br /><strong
+            >Seis etapas · controle no seu ritmo</strong
+          >
+        </aside>
+      </section>
+      <section class="experience" aria-label="Diagrama interativo">
+        <div class="stage">
+          <div class="hint">
+            Deslize o diagrama para os lados para explorar toda a cena.
+          </div>
+          <div
+            class="canvas"
+            tabindex="0"
+            role="region"
+            aria-label="Diagrama. Role horizontalmente se necessário"
+          >
+            <svg
+              id="scene"
+              viewBox="0 0 740 510"
+              role="group"
+              aria-labelledby="scene-title scene-desc"
+            >
+              <title id="scene-title">Explore o LF Engineering Framework</title>
+              <desc id="scene-desc">
+                Pedido e instruções conduzem a fontes de conhecimento, escolha
+                de workflows e agentes, e trabalho no projeto cliente. Os
+                detalhes de cada etapa aparecem no painel ao lado. O diagrama é
+                ilustrativo.
+              </desc>
+            </svg>
+          </div>
+          <div class="panel" aria-live="polite" aria-atomic="true">
+            <div id="counter" class="panel-top">ETAPA 01 / 06</div>
+            <h2 id="title">Comece pelo objetivo</h2>
+            <p id="description">
+              O trabalho começa com o pedido e as restrições definidos pela
+              pessoa.
+            </p>
+            <p class="detail">
+              <strong>Por que isso importa</strong
+              ><span id="detail-text"
+                >O mapa facilita a navegação, mas não substitui as fontes
+                canônicas.</span
+              >
+            </p>
+          </div>
+        </div>
+        <noscript
+          ><style>
+            .controls {
+              display: none;
+            }
+          </style>
+          <p>
+            Ative JavaScript para explorar o diagrama. A explicação textual está
+            disponível no link acima.
+          </p></noscript
+        >
+        <div class="controls">
+          <button id="play" class="round" aria-label="Reproduzir" type="button">
+            ▶
+          </button>
+          <div id="timeline" class="timeline" aria-label="Etapas"></div>
+          <div class="nav">
+            <button id="replay" type="button">↻ Repetir etapa</button>
+            <button id="reset" type="button">Recomeçar</button
+            ><button id="prev" type="button">← Anterior</button
+            ><button id="next" class="next" type="button">Próxima →</button>
+          </div>
+        </div>
+      </section>
+      <section class="below" aria-label="Pontos importantes">
+        <article>
+          <h3>Biblioteca de conhecimento</h3>
+          <p>
+            Índice e registro ajudam a localizar módulos, responsabilidades e
+            orientações pertinentes.
+          </p>
+        </article>
+        <article>
+          <h3>Fluxos e contratos</h3>
+          <p>
+            Workflows, protocolos e schemas orientam tarefas e artefatos
+            conforme o contexto.
+          </p>
+        </article>
+        <article>
+          <h3>Limites do projeto</h3>
+          <p>
+            O projeto cliente mantém seu estado e consulta o framework como
+            biblioteca externa somente leitura.
+          </p>
+        </article>
+      </section>
+      <p class="status">
+        Mapa de navegação simplificado: os documentos canônicos definem as
+        regras aplicáveis.
+      </p>
+    </main>
+    <script src="diagramas.js"></script>
+  </body>
+</html>

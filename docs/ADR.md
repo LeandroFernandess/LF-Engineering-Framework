@@ -1909,3 +1909,97 @@ Add bilingual LF-owned design and security-review skills to existing adapter boo
 ### Consequences
 
 Projects receive two additional routing skills. Both native bootstraps, documentation and tests must remain aligned across languages and adapters.
+
+## ADR-030 - Evidence-based web performance skill
+
+### Status
+
+Accepted for implementation.
+
+### Date
+
+2026-12-02
+
+### Context
+
+The existing design-performance module and validation protocol define strong targets and evidence requirements. The PageSpeed reference identifies a need for a concise, reusable diagnostic workflow across web routes and profiles.
+
+### Decision
+
+Distribute the bilingual `lf-web-performance` project skill through existing adapters. Route to the canonical module and protocol; add metric-specific causal diagnosis, measured optimization patterns and primary sources without changing LF gates or mandating tools.
+
+### Consequences
+
+Both bootstrap implementations, installer packages, translations and tests must include the skill. Laboratory and field evidence remain separate, and no fixed result is promised. See `docs/evaluations/PAGESPEED_FOUNDATIONS_2026-12-02.md`.
+
+## ADR-031 - System-design learning skill
+
+### Status
+
+Accepted for implementation.
+
+### Date
+
+2026-12-02
+
+### Context and decision
+
+Existing motion and simulation guidance addresses fidelity and validation but does not provide a focused route from researched system-design concepts to an accessible, step-based lesson. Distribute bilingual `lf-system-design-learning` project guidance through existing adapters. Treat the Designed to Scale study as inspiration, preserve evidence provenance and use original, adaptable models. Do not require a visual style, renderer, new phase or simulation.
+
+### Consequences
+
+Both bootstraps, packaging, documentation and translations must remain aligned; existing motion, accessibility, performance and domain-validation contracts continue to apply. See `docs/evaluations/DESIGNED_TO_SCALE_2026-12-02.md`.
+
+## ADR-032 - General diagram design skill
+
+### Status
+
+Accepted for implementation.
+
+### Date
+
+2026-12-02
+
+### Context and decision
+
+The Diagram Design repository suggests useful evidence-based practices for diagram selection, semantics, accessible alternatives and rendered review. Existing LF quality and design contracts cover general visual quality, but do not route general diagram work. Add the bilingual `lf-diagram-design` project skill as a selective entry point; preserve requested formats, approved tokens and the Markdown/HTML boundary. Adopt independently expressed principles, not the external tool, its visual identity or fixed layout rules.
+
+### Consequences
+
+Maintain both bootstrap implementations, packages, translations and tests. The skill adds no mandatory phase or dependency and does not replace human visual or semantic validation. See `docs/evaluations/DIAGRAM_DESIGN_2026-12-02.md`.
+
+## ADR-033 - Contextual web design reference guidance
+
+### Status
+
+Accepted for implementation.
+
+### Date
+
+2026-12-02
+
+### Context and decision
+
+Five requested web reference catalogs cover scroll effects, navigation, footers, calls to action and design-system descriptions. Add selective review prompts to the bilingual design-performance module and route `lf-design` to them. Preserve approved project tokens, evidence classification, conditional motion guidance and existing accessibility and performance contracts. Gallery patterns are inspiration, not user research or proof of conversion; no external integration or template is required.
+
+### Consequences
+
+Agents get actionable surface-specific review without a new mandatory phase or tool. The dated source assessment and its inspection limits are recorded in `docs/evaluations/WEB_DESIGN_REFERENCES_2026-12-02.md`.
+
+## ADR-034 - Conditional resource-heavy scene guidance
+
+### Status
+
+Accepted for implementation.
+
+### Date
+
+2026-12-02
+
+### Context and decision
+
+A scoped review of an interactive portfolio revealed useful considerations for scheduling graphics work, worker fallback, context recovery and continuity between scenes. Extend the bilingual motion module and route the web-performance skill to it when such scenes are in scope. Preserve existing accessibility and mobile/desktop measurement contracts. Adopt no code, assets, library, fixed frame rate or universal scheduling policy.
+
+### Consequences
+
+Teams can evaluate these options against traces and real constraints without adding a mandatory phase. The inspected source, its limitations and evidence are documented in `docs/evaluations/TH1AGX_PORTFOLIO_2026-12-02.md`.

@@ -402,7 +402,7 @@ function Install-ProjectSkills {
   }
   if ($Adapter -eq 'claude') { $destinationRoot = '.claude/skills' }
   else { $destinationRoot = '.agents/skills' }
-  foreach ($skill in @('lf-project-onboarding', 'lf-project-planning', 'lf-approved-implementation', 'lf-delivery-review', 'lf-design', 'lf-security-review')) {
+  foreach ($skill in @('lf-project-onboarding', 'lf-project-planning', 'lf-approved-implementation', 'lf-delivery-review', 'lf-design', 'lf-security-review', 'lf-web-performance', 'lf-system-design-learning', 'lf-diagram-design')) {
     Copy-ProjectFile (Join-Path $sourceRoot "$skill/SKILL.md") (Join-Path $destinationRoot "$skill/SKILL.md")
   }
 }

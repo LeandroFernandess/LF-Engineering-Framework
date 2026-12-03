@@ -234,6 +234,9 @@ class BootstrapSafety(unittest.TestCase):
                             "lf-delivery-review",
                             "lf-design",
                             "lf-security-review",
+                            "lf-web-performance",
+                            "lf-system-design-learning",
+                            "lf-diagram-design",
                         ):
                             self.assertIn(
                                 "ADD " + expected_skill_root + "/" + skill + "/SKILL.md",
@@ -296,7 +299,7 @@ class BootstrapSafety(unittest.TestCase):
                         for directory in ("agents", "knowledge", "workflows", "protocols", "schemas"):
                             self.assertFalse((target / directory).exists(), directory)
                         skill_files = sorted((target / expected_skill_root).rglob("SKILL.md"))
-                        self.assertEqual(len(skill_files), 6)
+                        self.assertEqual(len(skill_files), 9)
                         self.assertFalse((target / "project-skills").exists())
                         localized_skills = [path.read_text(encoding="utf-8") for path in skill_files]
                         self.assertEqual(
@@ -308,6 +311,9 @@ class BootstrapSafety(unittest.TestCase):
                                 "lf-delivery-review",
                             "lf-design",
                             "lf-security-review",
+                            "lf-web-performance",
+                            "lf-system-design-learning",
+                            "lf-diagram-design",
                             },
                         )
                         for skill_file, content in zip(skill_files, localized_skills):
@@ -333,18 +339,24 @@ class BootstrapSafety(unittest.TestCase):
                                 "# LF Approved Implementation",
                                 "# LF Delivery Review",
                                 "# LF Design",
+                                "# LF Diagram Design",
                                 "# LF Project Onboarding",
                                 "# LF Project Planning",
                                 "# LF Security Review",
+                                "# LF System Design Learning",
+                                "# LF Web Performance",
                             ]
                             if language == "en-US"
                             else [
                                 "# Implementação aprovada LF",
                                 "# Revisão de entrega LF",
                                 "# LF Design",
+                                "# LF Diagram Design",
                                 "# Integração inicial de projeto LF",
                                 "# Planejamento de projeto LF",
                                 "# Revisão de segurança LF",
+                                "# LF System Design Learning",
+                                "# LF Web Performance",
                             ]
                         )
                         self.assertEqual(

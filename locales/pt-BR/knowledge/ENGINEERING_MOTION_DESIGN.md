@@ -1,6 +1,6 @@
 # Motion design de engenharia
 
-Versão: 1.1.0
+Versão: 1.2.0
 Status: Estável
 Categoria: Operacional
 Aplicabilidade: Condicional para projetos que planejam, implementam ou avaliam movimento em uma experiência visual, ou que precisam explicitamente de um simulador ou explicador visual interativo orientado por modelo.
@@ -173,6 +173,36 @@ proposta não é evidência de preferência do usuário nem validação de usabi
 
 ## Ferramentas opcionais e capacidades visuais especializadas
 
+### Cenas visuais com alto custo de recursos
+
+Quando o projeto realmente precisar de cenas pesadas em GPU ou vinculadas à
+rolagem, investigue traces de inicialização e interação antes de otimizar:
+
+- Escalone inicialização e envio de recursos conforme a jornada quando a
+  evidência justificar. Uma tarefa antecipada por proximidade pode contornar uma
+  fila ociosa: defina e teste concorrência, cancelamento, limites de tempo, erros
+  e rolagem rápida ou cena que nunca fique pronta. Não aguarde indefinidamente
+  nem bloqueie conteúdo essencial por preparação decorativa.
+- Quando o renderizador suportar, avalie pré-compilação de shaders e preparação
+  incremental de texturas na configuração real de renderização. Meça os primeiros
+  quadros visíveis e o trabalho total; compilação assíncrona não garante ausência
+  de contenção na thread principal ou GPU.
+- Worker com OffscreenCanvas pode deslocar trabalho compatível da thread principal;
+  detecte suporte, ofereça alternativa útil, trate falha de transferência e worker,
+  libere recursos e meça em dispositivos representativos. Worker não elimina
+  custo de GPU ou memória nem garante taxa de quadros.
+- Planeje indisponibilidade, perda e restauração do contexto gráfico: preserve
+  experiência útil sem gráficos, reconstrua apenas recursos necessários e teste
+  perda repetida, restauração, desmontagem e navegação. Inspeção de código não
+  comprova recuperação funcional.
+- Quando cenas consecutivas precisarem se conectar, defina estado compartilhado,
+  coordenadas, relógio e responsável; valide navegação nos dois sentidos,
+  redimensionamento, movimento reduzido e interrupção. Use qualidade adaptativa
+  apenas com limites medidos e proteção contra oscilação ou perda de legibilidade.
+
+São opções condicionais, não bibliotecas, limites ou fases obrigatórias. Mantenha
+conteúdo e ações acessíveis independentes da cena.
+
 O projeto seleciona ferramentas de implementação conforme sua arquitetura e
 restrições existentes. GSAP, CSS, Web Animations API e sistemas específicos de
 framework são escolhas de implementação, não padrões do Framework. Quando um
@@ -298,6 +328,8 @@ adotadas como requisitos do Framework:
 
 ## Histórico de versões
 
+- `1.2.0` — 2026-12-02: Adicionadas orientações condicionais para escalonamento
+  de recursos, recuperação gráfica e continuidade de cenas pesadas em GPU.
 - `1.1.0` — 2026-11-04: Adicionadas orientações opcionais para simulações
   interativas orientadas por modelo, cobrindo evidências, consistência de estado,
   revisão numérica e visual, controle do usuário e performance sem adotar uma

@@ -174,9 +174,9 @@ project rules.
 
 The installed project contains the local coordination base, the selected
 adapter entrypoint, and localized copies of `START_PROJECTS.md` and
-`FIRST_PROMPT_TEMPLATE.md`. It also receives six short project skills:
+`FIRST_PROMPT_TEMPLATE.md`. It also receives nine short project skills:
 `lf-project-onboarding`, `lf-project-planning`, `lf-approved-implementation`,
-`lf-delivery-review`, `lf-design` and `lf-security-review`. Claude stores them in `.claude/skills/`; Codex, Gemini and
+`lf-delivery-review`, `lf-design`, `lf-diagram-design`, `lf-security-review`, `lf-system-design-learning` and `lf-web-performance`. Claude stores them in `.claude/skills/`; Codex, Gemini and
 OpenCode use `.agents/skills/`.
 
 The skills route to canonical agents, knowledge, workflows, protocols and

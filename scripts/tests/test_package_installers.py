@@ -53,6 +53,9 @@ class InstallerPackages(unittest.TestCase):
         self.assertIn("scripts/bootstrap.sh", mac_files)
         self.assertIn("setup.sh", mac_files)
         self.assertIn("docs/ADR.md", mac_files)
+        self.assertIn("docs/AI_AGENT_EXPLAINER_EN-US.md", mac_files)
+        for path in ("docs/FRAMEWORK_MAP.md", "docs/FRAMEWORK_MAP.svg", "docs/AI_AGENT_EXPLAINER_PT-BR.md", "docs/visual/framework.html", "docs/visual/agente-ia.html", "docs/visual/diagramas.css", "docs/visual/diagramas.js"):
+            self.assertIn(path, mac_files)
         self.assertIn("docs/reference/palettes/lf-default-palette.css", mac_files)
         self.assertIn("docs/reference/palettes/lf-default-palette.csv", mac_files)
         self.assertIn("docs/reference/palettes/lf-default-palette-source.png", mac_files)
@@ -71,6 +74,9 @@ class InstallerPackages(unittest.TestCase):
         self.assertNotIn("setup.sh", windows_files)
         self.assertIn("locales/pt-BR/PROJECT_TEMPLATE/AGENTS.md", windows_files)
         self.assertIn("locales/pt-BR/docs/ADR.md", windows_files)
+        self.assertIn("docs/AI_AGENT_EXPLAINER_EN-US.md", windows_files)
+        for path in ("docs/FRAMEWORK_MAP.md", "docs/FRAMEWORK_MAP.svg", "docs/AI_AGENT_EXPLAINER_PT-BR.md", "docs/visual/framework.html", "docs/visual/agente-ia.html", "docs/visual/diagramas.css", "docs/visual/diagramas.js"):
+            self.assertIn(path, windows_files)
         self.assertIn("locales/pt-BR/public-docs/GET_STARTED.md", windows_files)
         self.assertIn("locales/pt-BR/public-docs/FIRST_PROMPT_TEMPLATE.md", windows_files)
         self.assertIn("locales/pt-BR/public-docs/START_PROJECTS.md", windows_files)
@@ -245,7 +251,7 @@ class InstallerPackages(unittest.TestCase):
                     self.assertNotIn("file://", guide)
                     skill_root = ".claude/skills" if adapter == "claude" else ".agents/skills"
                     skill_files = sorted((target / skill_root).rglob("SKILL.md"))
-                    self.assertEqual(len(skill_files), 6)
+                    self.assertEqual(len(skill_files), 9)
                     self.assertEqual(
                         {path.parent.name for path in skill_files},
                         {
@@ -255,6 +261,9 @@ class InstallerPackages(unittest.TestCase):
                             "lf-delivery-review",
                             "lf-design",
                             "lf-security-review",
+                            "lf-web-performance",
+                            "lf-system-design-learning",
+                            "lf-diagram-design",
                         },
                     )
                     for skill_file in skill_files:
@@ -315,6 +324,9 @@ class InstallerPackages(unittest.TestCase):
             (root / "START_PROJECTS.en-US.md").write_text("manual", encoding="utf-8")
             (root / "docs/reference").mkdir(parents=True)
             (root / "docs/ADR.md").write_text("decisions", encoding="utf-8")
+            for filename in ("FRAMEWORK_MAP.md", "FRAMEWORK_MAP.svg", "AI_AGENT_EXPLAINER_PT-BR.md", "AI_AGENT_EXPLAINER_EN-US.md"):
+                shutil.copy2(ROOT / "docs" / filename, root / "docs" / filename)
+            shutil.copytree(ROOT / "docs/visual", root / "docs/visual")
             (root / "docs/reference/LF_DESIGN_PERFORMANCE_GUIDE.md").write_text("reference", encoding="utf-8")
             palette_dir = root / "docs/reference/palettes"
             palette_dir.mkdir()

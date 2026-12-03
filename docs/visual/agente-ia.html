@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Como um agente transforma pedidos em ações · LF Engineering</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="diagramas.css" />
+  </head>
+  <body data-diagram="agent">
+    <header>
+      <strong
+        ><span>◆</span> LF Engineering
+        <span style="color: #927967; font-weight: 400"> / </span> Guias
+        visuais</strong
+      ><a href="../AI_AGENT_EXPLAINER_PT-BR.md">Explicação e fontes ↗</a>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <div class="index">Agente de IA · uma jornada possível</div>
+          <h1>Como um agente transforma pedidos em ações</h1>
+          <p>
+            Acompanhe um chamado fictício e descubra como modelo, instruções,
+            busca e ferramentas podem trabalhar juntos.
+          </p>
+        </div>
+        <aside>
+          UM GUIA PARA EXPLORAR<br /><strong
+            >Seis etapas · controle no seu ritmo</strong
+          >
+        </aside>
+      </section>
+      <section class="experience" aria-label="Diagrama interativo">
+        <div class="stage">
+          <div class="hint">
+            Deslize o diagrama para os lados para explorar toda a cena.
+          </div>
+          <div
+            class="canvas"
+            tabindex="0"
+            role="region"
+            aria-label="Diagrama. Role horizontalmente se necessário"
+          >
+            <svg
+              id="scene"
+              viewBox="0 0 740 510"
+              role="group"
+              aria-labelledby="scene-title scene-desc"
+            >
+              <title id="scene-title">
+                Como um agente transforma pedidos em ações
+              </title>
+              <desc id="scene-desc">
+                Uma pessoa envia um pedido a um agente, que pode usar uma skill,
+                buscar contexto por RAG e consultar um chamado por MCP. Os
+                detalhes de cada etapa aparecem no painel ao lado. O diagrama é
+                ilustrativo.
+              </desc>
+            </svg>
+          </div>
+          <div class="panel" aria-live="polite" aria-atomic="true">
+            <div id="counter" class="panel-top">ETAPA 01 / 06</div>
+            <h2 id="title">O pedido chega</h2>
+            <p id="description">
+              A pessoa pede a análise e atualização de um chamado. O agente
+              identifica o objetivo e os limites.
+            </p>
+            <p class="detail">
+              <strong>Por que isso importa</strong
+              ><span id="detail-text"
+                >O LLM interpreta o contexto; a aplicação coordena a
+                execução.</span
+              >
+            </p>
+          </div>
+        </div>
+        <noscript
+          ><style>
+            .controls {
+              display: none;
+            }
+          </style>
+          <p>
+            Ative JavaScript para explorar o diagrama. A explicação textual está
+            disponível no link acima.
+          </p></noscript
+        >
+        <div class="controls">
+          <button id="play" class="round" aria-label="Reproduzir" type="button">
+            ▶
+          </button>
+          <div id="timeline" class="timeline" aria-label="Etapas"></div>
+          <div class="nav">
+            <button id="replay" type="button">↻ Repetir etapa</button>
+            <button id="reset" type="button">Recomeçar</button
+            ><button id="prev" type="button">← Anterior</button
+            ><button id="next" class="next" type="button">Próxima →</button>
+          </div>
+        </div>
+      </section>
+      <section class="below" aria-label="Pontos importantes">
+        <article>
+          <h3>Modelo e agente</h3>
+          <p>
+            O LLM interpreta e gera respostas; o agente combina modelo, controle
+            e ferramentas disponíveis.
+          </p>
+        </article>
+        <article>
+          <h3>RAG e MCP</h3>
+          <p>
+            RAG recupera contexto. MCP padroniza integrações. Um não depende
+            obrigatoriamente do outro.
+          </p>
+        </article>
+        <article>
+          <h3>Permissão e resultado</h3>
+          <p>
+            Antes da escrita, verificam-se as permissões e a aprovação
+            aplicável. A resposta da ferramenta confirma o resultado.
+          </p>
+        </article>
+      </section>
+      <p class="status">
+        Exemplo ilustrativo. Nenhum chamado é consultado ou alterado.
+      </p>
+    </main>
+    <script src="diagramas.js"></script>
+  </body>
+</html>

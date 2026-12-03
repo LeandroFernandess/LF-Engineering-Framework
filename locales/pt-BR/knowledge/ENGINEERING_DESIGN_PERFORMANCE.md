@@ -1,6 +1,6 @@
 # Performance de design de engenharia
 
-Versão: 1.2.0
+Versão: 1.3.0
 Status: Estável
 Categoria: Operacional
 Fonte: `docs/reference/LF_DESIGN_PERFORMANCE_GUIDE.md` (revisado em 2026-10-18; referência detalhada não normativa); os requisitos operacionais adotados são definidos aqui, em `protocols/PERFORMANCE_VALIDATION.md` e nos artefatos canônicos relacionados. A orientação seletiva de direção visual está registrada no ADR-008 (2026-10-31).
@@ -165,6 +165,38 @@ aproximações e devem permanecer legíveis em modos de cor limitados.
 ## Revisão de interação e conteúdo
 
 Revise feedback de acionamento, tempo de tooltips e origem de popovers no contexto, incluindo teclado e toque. Exercite valores longos, ausentes e localizados, grandes contagens e telas estreitas. Prefira dados representativos e registre falhas; não adicione controles permanentes de demonstração sem solicitação. Emulação mobile não comprova comportamento em dispositivo real.
+
+### Padrões contextuais para superfícies web
+
+Selecione padrões conforme o conteúdo e as jornadas reais do produto; são
+orientações de revisão, não componentes obrigatórios nem prova de usabilidade ou conversão.
+
+- **Navegação:** compare padrões estáticos, disclosure, mega menu e mobile
+  apenas quando fizerem sentido para a arquitetura da informação. Preserve
+  navegação identificável, semântica de links e botões e foco visível. Exercite
+  estados aberto/fechado, teclado, toque, fechamento, rótulos longos, zoom e
+  telas estreitas; cabeçalhos fixos não devem encobrir conteúdo ou foco. Não
+  atribua papéis ARIA de menu à navegação comum sem implementar o comportamento
+  correspondente do widget.
+- **Rodapé:** agrupe apenas destinos e informações úteis, com rótulos e títulos
+  claros, preservando ordem de leitura e foco no rearranjo das colunas. Confira
+  links, contraste e textos localizados longos; não invente contatos ou textos legais.
+- **Chamadas para ação:** alinhe o rótulo e o destino ao resultado pretendido
+  pelo usuário e ao contexto da página. Diferencie ações principais e secundárias;
+  confira foco, toque, estados desabilitado/carregando/erro/sucesso e o destino
+  ou comportamento real do formulário. Um exemplo em galeria não comprova conversão.
+- **Estilos de referência:** registre URL, data, escopo inspecionado, tokens e
+  estados efetivamente observados; classifique valores inferidos ou gerados como
+  não verificados. Concilie paleta, tipografia, espaçamento e regras candidatas
+  com tokens aprovados e contraste; não substitua o sistema visual do projeto
+  nem copie recursos proprietários apenas por sugestão de catálogo.
+- **Efeitos de rolagem e mídia rica:** selecione movimento por um propósito de
+  comunicação, não por padrão. Preserve conteúdo e navegação com movimento
+  reduzido ou indisponível; siga o contrato de movimento e meça o custo em rotas
+  representativas mobile e desktop separadamente.
+
+Referências são inspiração opcional, não integrações obrigatórias, pesquisa de
+usuários ou validação em produção.
 
 ## Governança de direção visual e recomendações
 
@@ -398,6 +430,8 @@ testado; não é evidência de que toda a aplicação foi otimizada.
 
 ## Histórico de versões
 
+- `1.3.0` — 2026-12-02: Adicionadas orientações contextuais de revisão para
+  navegação, rodapé, chamadas para ação, estilos de referência e efeitos de rolagem.
 - `1.2.0` — 2026-11-01: Adicionada relação condicional com o módulo de motion
   design para projetos que incluem animações ou outros movimentos intencionais.
 - `1.1.0` — 2026-10-31: Adicionadas propostas opcionais de direção visual,
