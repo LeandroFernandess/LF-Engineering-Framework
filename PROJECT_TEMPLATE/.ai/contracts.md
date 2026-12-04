@@ -19,16 +19,16 @@ The goal is to keep project work traceable from the original prompt through fina
 | Artifact Or Activity | Depends On | Reason |
 | --- | --- | --- |
 | `PROJECT_BRIEF.md` | Original prompt | The brief must preserve the user's initial intent, constraints and assumptions. |
-| `PRD.md` | `PROJECT_BRIEF.md` | Product requirements must derive from structured project context. |
+| `PRD.md` | `PROJECT_BRIEF.md` when applicable, or approved structured product requirements | Product requirements must derive from traceable structured context. When the brief is not applicable, identify the approved source and rationale in `.ai/decisions.md`. |
 | `DESIGN.md` | Visual references for analysis, or an explicit user/Product Owner request for an initial direction; approved `PRD.md` or `PROJECT_BRIEF.md` product context | Conditional for visual products. Without references, create only the optional, explicitly requested proposal; label it `Proposed`, separate it from observations and require approval before adoption. Skip when neither references nor a proposal request exist. |
 | `ARCHITECTURE.md` | `PRD.md`, `DESIGN.md` (when available) | Technical design must satisfy approved product requirements and, when applicable, documented design specifications. |
 | `SPRINTS.md` | `ARCHITECTURE.md` | Execution planning must be based on approved technical architecture. |
 | Implementation | `SPRINTS.md` | Code changes must follow approved sprint scope and acceptance criteria. |
 | Code Review | Implementation | Review must evaluate actual code changes and implementation evidence. |
-| `PERFORMANCE_VALIDATION_REPORT.md` | `PRD.md`, `DESIGN.md` (when applicable), `ARCHITECTURE.md`, `SPRINTS.md`, implementation and Code Review | Conditional web/interface validation must use approved routes, budgets, production evidence and separate mobile/desktop profiles; include a Motion Review when motion is in scope and an Interactive Model Review when a model-driven simulator is in scope. |
+| `PERFORMANCE_VALIDATION_REPORT.md` | `PRD.md`, `DESIGN.md` (when applicable), `ARCHITECTURE.md`, `SPRINTS.md`, implementation and Code Review | Conditional validation uses approved journeys and evidence: web surfaces require routes, budgets and separate mobile/desktop profiles; non-web visual surfaces require project-specific criteria and measurements. Include a Motion Review when motion is in scope and an Interactive Model Review when a model-driven simulator is in scope. |
 | `QA_SECURITY_REPORT.md` | Implementation and Code Review | Quality and security validation must consider both the changed system and review findings. |
 | Tech Lead | Final reports | Governance must consolidate review, QA/security and documentation evidence before approval. |
-| `PROJECT_KNOWLEDGE.md` | All project artifacts | Knowledge extraction requires complete project context. Runs after delivery approval. |
+| `PROJECT_KNOWLEDGE.md` | Available applicable project artifacts, delivery approval and manual validation | Optional post-delivery extraction uses available evidence and records gaps; it is not a delivery gate. |
 
 ---
 
@@ -68,4 +68,7 @@ The Tech Lead should treat the following as final report inputs when available:
 
 ## Post-Delivery
 
-After Tech Lead approval, the Engineering Knowledge Extractor Agent may be invoked to produce `PROJECT_KNOWLEDGE.md`. This artifact is not a delivery gate but feeds into Framework evolution through human review.
+After Tech Lead approval and manual validation, the Engineering Knowledge
+Extractor may be invoked when the user requests it or the approved scope includes
+it. `PROJECT_KNOWLEDGE.md` is not a delivery gate; recommendations require human
+review. Record evidence gaps instead of inventing missing artifacts.

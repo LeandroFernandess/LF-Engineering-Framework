@@ -42,7 +42,7 @@ Cada sprint deve ser:
 
 Sempre considerar:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 
@@ -87,8 +87,7 @@ Garantir que cada sprint possua:
 * Escopo fechado
 * Critério de término
 
-Quando a sprint envolve web ou interface visual, incluir tarefas verificáveis
-para:
+Para interfaces visuais não web, planeje medições e evidências de aceite específicas conforme o protocolo de performance. Quando a sprint envolver interface web, inclua tarefas verificáveis para:
 
 * baseline em build de produção antes de refinamentos tardios;
 * rotas críticas e perfis mobile/desktop;
@@ -104,6 +103,10 @@ nota fixa nem aceitar apenas a home como evidência do sistema inteiro.
 ---
 
 # Estrutura Obrigatória
+
+Siga `schemas/SPRINT.schema.md`, incluindo campos das tarefas, plano de
+validação e notas de handoff. Cubra também os detalhes de planejamento a seguir
+e obtenha a aprovação necessária do plano antes da implementação:
 
 # Sprint
 
@@ -133,7 +136,8 @@ nota fixa nem aceitar apenas a home como evidência do sistema inteiro.
 
 # Regras para Construção das Sprints
 
-Sempre seguir:
+Use estas categorias somente quando forem relevantes ao escopo aprovado; ordene
+as tarefas pelas dependências reais, sem exigir todas as categorias:
 
 1. Infraestrutura
 2. Fundação
@@ -147,6 +151,11 @@ Sempre seguir:
 ---
 
 # Ordem Recomendada
+
+O exemplo a seguir é ilustrativo, não um plano obrigatório de oito sprints.
+Banco de dados, autenticação, integrações e UI aplicam-se apenas quando exigidos
+pelo projeto. Valide cada incremento e use o ciclo test-first quando houver
+suporte; não adie todos os testes para a Sprint 07.
 
 ## Sprint 01
 

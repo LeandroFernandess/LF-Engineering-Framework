@@ -10,6 +10,10 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Aligned architecture guidance with its schema and the approved design input when available.
+
+- Clarified the conditional brief and traceable approved requirements source.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

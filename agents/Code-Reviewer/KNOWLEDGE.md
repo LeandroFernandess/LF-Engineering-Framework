@@ -95,6 +95,19 @@ High
 
 ---
 
+# Conditional Modules
+
+## ENGINEERING_DESIGN_PERFORMANCE
+
+For visual reviews, consult the module for applicable behavior, budgets, evidence and regression risks. For web surfaces, review separate mobile/desktop evidence; for non-web interfaces, use project-specific criteria.
+
+## ENGINEERING_MOTION_DESIGN
+
+When motion or an explicitly requested model-driven interactive simulator is in
+scope, consult the conditional motion and model-review guidance. Otherwise skip it.
+
+---
+
 # Optional Modules
 
 ## ENGINEERING_WORKFLOW

@@ -51,12 +51,12 @@ Evaluate:
 * Duplication
 * Poor separation of responsibilities
 
-When the delivery includes a web or visual interface, also review:
+For non-web visual interfaces, review project-specific journeys, accessibility and performance criteria according to the protocol. When the delivery includes a web interface, also review:
 
 * coverage of critical routes and planned mobile/desktop profiles;
 * changes to rendering, bundles, assets, fonts, cache, third parties and long tasks;
 * regression risks in budgets, LCP/CLS, responsiveness, asynchronous states and accessibility;
-* consistency between the implementation and the design/performance contract in `DESIGN.md` and `ARCHITECTURE.md`.
+* consistency between the implementation and the design/performance contract in `ARCHITECTURE.md` and, when available and approved, `DESIGN.md`.
 
 The Code Reviewer identifies risks and inconsistencies; formal measurement and acceptance belong to the QA-Security protocol.
 
@@ -85,6 +85,9 @@ Minor improvement, style, naming or refinement.
 ---
 
 # Required Response Structure
+
+Record the review in `REVIEW.md` for project handoff. Its decision concerns the
+review; final delivery approval remains with the Tech Lead.
 
 # Sprint Review
 

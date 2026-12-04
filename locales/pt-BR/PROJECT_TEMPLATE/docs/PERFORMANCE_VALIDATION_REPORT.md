@@ -6,6 +6,10 @@
 > decisão de aplicabilidade em `.ai/decisions.md` e no relatório de QA, sem
 > inventar medições de navegador.
 
+> Para interfaces não web, registre jornadas, ambientes, critérios, medições e
+> evidências específicos do projeto; marque campos exclusivos de navegador como
+> não aplicáveis. Em projetos mistos, relate as superfícies separadamente.
+
 ## Escopo
 
 - Rotas/templates:

@@ -1,8 +1,18 @@
 # Product Requirements Document
 
+This is a starter outline, not an approved PRD. Complete it against
+`schemas/PRD.schema.md` and the applicable Product Owner guidance; record
+unavailable information and justified non-applicability without inventing facts.
+
 ## Product Overview
 
-Describe the problem, target users and desired outcome.
+Summarize the product and its desired outcome; detail the problem and users below.
+
+---
+
+## Problem Statement
+
+Describe the problem and the evidence supporting it.
 
 ---
 
@@ -20,9 +30,29 @@ List measurable product goals.
 
 ---
 
+## Non-Goals
+
+Identify outcomes explicitly outside this product scope.
+
+---
+
 ## Requirements
 
 List functional and non-functional requirements with source or rationale.
+
+### Functional Requirements
+
+Describe testable product behaviors and their identifiers.
+
+### Non-Functional Requirements
+
+Describe testable quality and operational constraints and their identifiers.
+
+---
+
+## MVP Scope
+
+Record the boundaries of the first delivery and its exclusions.
 
 ---
 
@@ -34,7 +64,7 @@ Write observable acceptance criteria for the first delivery.
 
 ## Performance and Responsive Experience (when applicable)
 
-For web or visual projects, record critical routes, target audiences, mobile
+For non-web visual interfaces, record project-specific journeys, environments and acceptance criteria. For web projects, record critical routes, target audiences, mobile
 and desktop profiles, representative journeys, experience targets and accepted
 exceptions. Use `knowledge/ENGINEERING_DESIGN_PERFORMANCE.md` as the reference.
 When motion is in scope, state its user-facing purpose, important states,
@@ -62,3 +92,9 @@ separate mandatory research artifact.
 
 List unresolved questions that could affect product scope, priorities or
 acceptance criteria.
+
+---
+
+## Handoff Notes
+
+Identify the next owner, decisions, open questions and evidence needed to proceed.

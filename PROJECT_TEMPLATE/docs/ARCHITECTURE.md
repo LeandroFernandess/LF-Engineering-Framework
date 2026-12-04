@@ -1,5 +1,9 @@
 # Architecture
 
+This is a starter outline, not an approved architecture. Complete it against
+`schemas/ARCHITECTURE.schema.md` and the applicable Software Architect guidance;
+record missing information and justified non-applicability without inventing facts.
+
 ## Overview
 
 Describe the proposed solution and its boundaries.
@@ -15,9 +19,34 @@ simulator, identify the authoritative model state and how geometry, labels,
 gauges, charts and schematics derive from it; record important sources, units,
 assumptions and implementation boundaries in the existing architecture sections.
 
+## Data Model
+
+Describe relevant data, ownership and integrity constraints, or mark this not applicable.
+
+## Integrations
+
+Describe external interfaces, boundaries and dependencies, or mark this not applicable.
+
+## Security Model
+
+Describe applicable trust boundaries, controls and unresolved risks.
+
+## Performance Considerations
+
+Identify relevant performance constraints and evidence; use the web-specific
+section below only when applicable.
+
+## Operational Considerations
+
+Describe deployment, observability, recovery and operational constraints as applicable.
+
 ## Decisions
 
 Link significant decisions to `docs/ADR.md`.
+
+## Risks and Trade-Offs
+
+Record risks, alternatives, trade-offs and mitigation or escalation paths.
 
 ## Validation Strategy
 
@@ -39,3 +68,7 @@ For motion in scope, record the selected implementation system and rationale,
 existing dependencies or proposed additions, reduced-motion integration,
 component/route lifecycle and cleanup, and any rendering or performance risks.
 Do not select a library solely because it appears in Framework guidance.
+
+## Handoff Notes
+
+Identify the next owner, open decisions and evidence needed to proceed.

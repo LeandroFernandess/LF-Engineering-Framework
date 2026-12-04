@@ -29,5 +29,6 @@ This project uses the LF Engineering System for agent-assisted planning,
 documentation, review and delivery validation. The Framework is CLI-neutral;
 OpenCode, Codex, Claude Code, Gemini CLI and other compatible assistants can use
 the same project documents through adapters. The bootstrap requires selecting
-one explicitly. Web or visual projects additionally use the design-performance
-module and validate mobile and desktop separately before approval.
+one explicitly. Visual projects use the design-performance module. Web surfaces
+validate mobile and desktop separately; non-web visual surfaces use the
+project-specific evidence process in the performance protocol.

@@ -422,7 +422,7 @@ decisao_aceite: ""
 
 ## 19. Fontes oficiais e manutenção
 
-Referências consultadas em 18/10/2026. As políticas LF, budgets, modelos e procedimentos propostos são recomendações deste guia. Não representam regras oficiais do Google ou integração já implementada no repositório.
+Referências consultadas em 18/10/2026. As políticas LF, budgets, modelos e procedimentos propostos são recomendações deste guia. Não representam regras oficiais do Google. Para a incorporação posterior e seus limites, consulte a seção 14 e os documentos canônicos.
 
 1. Google — [About PageSpeed Insights](https://developers.google.com/speed/docs/insights/v5/about).
 2. Chrome Developers — [Lighthouse performance scoring](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring).

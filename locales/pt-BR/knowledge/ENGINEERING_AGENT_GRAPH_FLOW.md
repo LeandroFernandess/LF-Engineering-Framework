@@ -399,6 +399,9 @@ O grafo, memórias, manifestos de sessão, configurações de provedores e ledge
 
 # Avaliação local no workspace LF
 
+As observações desta seção descrevem o workspace e o grafo na época da
+avaliação; elas não descrevem o checkout atual nem o estado ativo das tarefas.
+
 ## Inicialização no escopo errado
 
 Os primeiros comandos `agf dashboard` e `agf init` foram executados no diretório home do usuário, não no workspace LF. O guard de segurança detectou um `$HOME/workflow-graph/graph.db` existente sem âncora `.git` ou `package.json` e recusou a operação até que `AGF_ALLOW_NO_ANCHOR=1` fosse definido.
@@ -407,7 +410,7 @@ A inicialização subsequente no diretório home criou um projeto chamado `local
 
 ## Inicialização do grafo LF
 
-Como o próprio workspace LF não tem âncora Git ou de pacote, o grafo local foi inicializado intencionalmente com:
+Como o workspace LF avaliado não tinha âncora Git ou de pacote naquela época, o grafo local foi inicializado intencionalmente com:
 
 ```bash
 AGF_ALLOW_NO_ANCHOR=1 agf init --graph-only --no-serve --skip-neural --no-open

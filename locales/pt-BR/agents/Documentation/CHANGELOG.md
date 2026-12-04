@@ -11,6 +11,12 @@ O formato segue a estratégia de versionamento do LF Engineering System.
 
 ## Alterado
 
+- Esclarecidos comportamento planejado versus implementado e os campos canônicos de ADR.
+
+- Esclarecidas as entradas condicionais de `PROJECT_BRIEF.md` e sua alternativa aprovada e registrada.
+
+- Adicionadas orientações condicionais de design/performance e movimento para documentação aplicável.
+
 - Especificação e perfil de execução do agente tornados independentes de fornecedor e
   harness; a seleção de modelo fica a cargo do ambiente consumidor.
 

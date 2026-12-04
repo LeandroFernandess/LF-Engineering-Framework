@@ -73,11 +73,11 @@ Liderança técnica
 
 ↓
 
-Extração de conhecimento
+Validação manual / Entrega
 
 ↓
 
-Entrega
+Extração de conhecimento (opcional após a entrega)
 
 ---
 

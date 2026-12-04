@@ -10,6 +10,10 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Aligned optional post-delivery execution, available evidence and no-findings outcomes across agent guidance.
+
+- Clarified conditional `PROJECT_BRIEF.md` inputs and their recorded approved alternative.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

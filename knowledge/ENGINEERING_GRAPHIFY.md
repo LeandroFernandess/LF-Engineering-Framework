@@ -384,10 +384,9 @@ pilot with exact file ownership, rollback and review processes.
 
 ## Query Surface
 
-The public examples include:
-
-```bash
-```
+Public materials describe query, path and explanation operations. Their syntax
+depends on the selected version; consult its documentation before an approved
+pilot.
 
 These operations should be treated as context discovery. The answer must still
 be checked against current source, tests and approved LF artifacts before it is

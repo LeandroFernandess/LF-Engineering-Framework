@@ -66,7 +66,7 @@ Relacionadas:
 
 # Fonte
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework
 
@@ -90,7 +90,9 @@ Este módulo define:
 
 # Ciclo de vida de engenharia
 
-Todo projeto segue o mesmo ciclo de vida:
+O ciclo de desenvolvimento padrão está resumido abaixo. Selecione o workflow
+aplicável à solicitação; etapas condicionais e auditorias de escopo separado não
+exigem que todo projeto ou tarefa execute todas as fases:
 
 1. Descoberta
 2. Refinamento
@@ -129,6 +131,9 @@ Engineering Manager / Prompt Architect Agent quando necessário
 ---
 
 ## Refinamento
+
+Use Prompt Architect quando o contexto inicial for bruto, ambíguo, incompleto ou
+precisar ser preservado como brief; caso contrário, use entradas estruturadas aprovadas.
 
 Objetivo:
 
@@ -284,13 +289,12 @@ Desenvolvedor
 
 Objetivo:
 
-Publicar a versão aprovada.
+Entregar o incremento validado. Publique uma release ou tag somente quando houver
+autorização separada e isso for aplicável ao projeto.
 
 Saída:
 
-Release
-
-Tag de versão
+Entrega validada; release e tag de versão quando aplicáveis e autorizadas.
 
 ---
 
@@ -344,15 +348,17 @@ estiverem ausentes.
 
 ## Trilha condicional de performance web e de interfaces
 
-Quando um projeto tiver interface web ou visual, a performance é projetada e
-validada durante todo o ciclo de vida, em vez de ser adiada para a auditoria
-final:
+Para interfaces web, a performance é projetada e validada durante todo o ciclo
+de vida. Para interfaces visuais não web, siga o processo de evidências não web
+do protocolo durante o mesmo ciclo de vida. As etapas de rotas e navegador a
+seguir aplicam-se às superfícies web:
 
 1. **Descoberta e definição do produto:** identifique rotas críticas, público,
    perfis mobile/desktop, jornadas representativas e metas de experiência.
 2. **Design:** documente composição responsiva, estados de carregamento,
    contratos de assets/fontes, elementos LCP candidatos, acessibilidade e estados
-   de movimento reduzido.
+   de movimento reduzido nos artefatos aplicáveis de produto e arquitetura; use
+   `DESIGN.md` somente quando sua condição de criação se aplicar.
 3. **Arquitetura:** defina estratégias de renderização, bundle, rede, servidor,
    cache, terceiros e observabilidade, além de orçamentos por rota.
 4. **Planejamento de sprint:** crie tarefas mensuráveis de performance e um
@@ -382,7 +388,8 @@ Crítica
 
 Regra 02
 
-Toda implementação exige PRD e Arquitetura aprovados.
+Toda implementação exige PRD e Arquitetura aprovados ou uma exceção justificada
+registrada conforme os contratos de artefatos do projeto.
 
 Prioridade:
 Crítica
@@ -490,7 +497,7 @@ Versão: 0.3.0
 
 Status: Rascunho
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework
 

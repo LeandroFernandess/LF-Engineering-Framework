@@ -38,7 +38,7 @@ identificado em `LF_ENGINEERING.md`:
 - Em projetos web ou visuais, use
   `knowledge/ENGINEERING_DESIGN_PERFORMANCE.md` e
   `protocols/PERFORMANCE_VALIDATION.md` para manter separadas as evidências
-  mobile e desktop.
+  web mobile e desktop e registrar evidências adequadas para interfaces visuais não web.
 - Quando houver movimento ou um simulador visual interativo orientado por modelo
   explicitamente solicitado no escopo, carregue também
   `knowledge/ENGINEERING_MOTION_DESIGN.md` e registre a revisão condicional

@@ -22,6 +22,8 @@ Na raiz do repositório, execute:
 ./scripts/validate-framework.sh
 ./scripts/test-bootstrap.sh
 python3 -m unittest discover -s docs/security-audit -p 'test_*.py' -v
+python3 scripts/check-docs.py
+python3 -m unittest discover -s scripts/tests -v
 ```
 
 No Windows PowerShell:
@@ -30,6 +32,8 @@ No Windows PowerShell:
 .\scripts\validate-framework.ps1
 .\scripts\test-bootstrap.ps1
 python -m unittest discover -s docs/security-audit -p 'test_*.py' -v
+python scripts/check-docs.py
+python -m unittest discover -s scripts/tests -v
 ```
 
 A suíte de regressão do inspetor de segurança exige Python 3.10+ e usa somente a

@@ -35,13 +35,16 @@ This module does not define workflows, technical standards or implementation det
 Primary Consumers:
 
 - Prompt Architect Agent
+- Engineering Manager Agent
 - Product Owner Agent
+- Design System Analyst Agent
 - Software Architect Agent
 - Sprint Planner Agent
 - Code Reviewer Agent
 - QA & Security Agent
 - Documentation Agent
 - Tech Lead Agent
+- Engineering Knowledge Extractor Agent
 
 ---
 
@@ -55,7 +58,7 @@ This is the root module of the LF Engineering Knowledge.
 
 # Source
 
-Derived from:
+Historical origin:
 
 LF Engineering Framework
 
@@ -151,7 +154,7 @@ AI Agents should:
 
 Rule 01
 
-The LF Engineering Framework is the single source of truth.
+The LF Engineering Framework's canonical collection is the source of truth for Framework guidance; project facts and decisions remain in project records.
 
 Priority:
 Critical
@@ -267,7 +270,7 @@ Version: 0.1.0
 
 Status: Draft
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework
 

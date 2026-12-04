@@ -58,7 +58,7 @@ Related:
 
 # Source
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework
 
@@ -102,6 +102,10 @@ Potential improvements may originate from:
 ---
 
 # Improvement Workflow
+
+For client projects, capture evidence and recommendations in project records;
+do not modify the external Framework. A maintainer reviews and authorizes any
+Framework change separately. Publication is conditional on explicit authorization.
 
 Identify
 
@@ -243,6 +247,6 @@ Version: 0.1.0
 
 Status: Draft
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework

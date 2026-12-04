@@ -3,7 +3,7 @@
 Versão: 0.6.0
 Status: Rascunho
 Responsável: Leandro Fernandes
-Derivado de: LF Engineering Framework 1.3.0; manutenção pós-tag
+Origem histórica: LF Engineering Framework 1.3.0; manutenção pós-tag
 
 ---
 
@@ -19,7 +19,7 @@ tornem fontes concorrentes da verdade.
 
 ```text
 Prompt original
-  -> PROJECT_BRIEF.md
+  -> PROJECT_BRIEF.md (quando aplicável) ou requisitos estruturados aprovados
   -> docs/PRD.md
   -> docs/DESIGN.md (quando houver referências ou solicitação explícita de direção inicial)
   -> docs/ARCHITECTURE.md
@@ -30,7 +30,7 @@ Prompt original
   -> QA_SECURITY_REPORT.md
   -> auditoria de documentação
   -> decisão do Tech Lead
-  -> PROJECT_KNOWLEDGE.md
+  -> PROJECT_KNOWLEDGE.md (opcional após aprovação da entrega e validação manual)
 ```
 
 Cada artefato tem um responsável autorizado. Artefatos downstream podem
@@ -54,7 +54,7 @@ referenciar decisões upstream, mas não devem redefini-las silenciosamente.
 | `QA_SECURITY_REPORT.md` | QA-Security | Existem evidências de revisão e implementação |
 | Auditoria de documentação | Documentation | A documentação precisa ser sincronizada |
 | `docs/ADR.md` | Architect / Tech Lead | Existem decisões de arquitetura, escopo ou risco de entrega |
-| `PROJECT_KNOWLEDGE.md` | Knowledge Extractor | A entrega foi aprovada |
+| `PROJECT_KNOWLEDGE.md` | Knowledge Extractor | Opcional: solicitado ou incluído no escopo aprovado, após aprovação da entrega e validação manual |
 
 ---
 

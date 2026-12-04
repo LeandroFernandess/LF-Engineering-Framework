@@ -7,9 +7,15 @@ produzido por QA-Security para projetos web e visuais.
 
 ## Aplicabilidade
 
-- Obrigatório para projetos com rotas visuais públicas ou autenticadas.
+- Obrigatório para projetos com interfaces web ou outras interfaces visuais.
 - Não aplicável a sistemas não visuais quando a dispensa e a superfície
   inspecionada estiverem registradas em `.ai/decisions.md` e no relatório de QA.
+
+Para interfaces visuais não web, registre jornadas críticas, ambientes,
+critérios de aceite específicos do projeto, medições, evidências, limitações e
+decisão. Marque campos exclusivos de navegador como não aplicáveis com a
+superfície inspecionada. Projetos mistos relatam as superfícies web e não web
+separadamente; os requisitos web abaixo continuam aplicáveis às rotas web.
 
 ## Seções obrigatórias
 
@@ -26,7 +32,7 @@ produzido por QA-Security para projetos web e visuais.
 
 ## Campos obrigatórios dos resultados
 
-Todo resultado de rota/perfil deve identificar:
+Para superfícies web, todo resultado de rota/perfil deve identificar:
 
 - rota ou template;
 - perfil `mobile` ou `desktop`;
@@ -71,8 +77,8 @@ de modelo interativo deve identificar adicionalmente:
 
 ## Regras de validação
 
-- Resultados mobile e desktop são separados.
-- A mediana do Performance score deve ser `>= 91` por rota/perfil crítico, salvo
+- Para superfícies web, resultados mobile e desktop são separados.
+- Para superfícies web, a mediana do Performance score deve ser `>= 91` por rota/perfil crítico, salvo
   exceção aprovada pelo Tech Lead.
 - Uma execução válida abaixo de `90` exige investigação e decisão.
 - Dados CrUX/RUM ausentes são reportados como evidência insuficiente.

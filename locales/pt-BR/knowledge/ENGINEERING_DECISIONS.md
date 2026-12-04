@@ -39,12 +39,14 @@ Principais:
 * Software Architect Agent
 * Code Reviewer Agent
 * Tech Lead Agent
+* Engineering Knowledge Extractor Agent
 
 Secundários:
 
 * Product Owner Agent
 * QA & Security Agent
 * Prompt Architect Agent
+* Sprint Planner Agent
 
 ---
 
@@ -64,7 +66,7 @@ Relacionadas:
 
 # Fonte
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework
 
@@ -129,8 +131,8 @@ Ordem de prioridade:
 5. Experiência do usuário
 6. Elegância da implementação
 
-Prioridades superiores não devem ser sacrificadas para otimizar prioridades
-inferiores sem justificativa explícita.
+Prioridades superiores nunca devem ser sacrificadas para otimizar prioridades
+inferiores, conforme `ENGINEERING_FOUNDATIONS`.
 
 ---
 
@@ -266,6 +268,6 @@ Versão: 0.1.0
 
 Status: Rascunho
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework

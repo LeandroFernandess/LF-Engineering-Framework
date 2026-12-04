@@ -23,26 +23,19 @@ documentação permanece independente de plataforma.
 
 # Arquitetura
 
-O LF Engineering System é organizado em três camadas complementares:
+O LF Engineering Framework é a coleção canônica de orientações de agentes,
+knowledge, workflows, protocolos e schemas. Dentro dela, knowledge e agentes
+têm responsabilidades complementares:
 
 ```text
 LF Engineering Framework
-            │
-            ▼
-LF Engineering Knowledge
-            │
-            ▼
-LF Engineering Agents
+├── Knowledge: orientações de engenharia por domínio
+└── Agentes: responsabilidades especializadas que consomem essas orientações
 ```
 
-Cada camada tem uma responsabilidade distinta.
-
-O Framework define a filosofia de engenharia.
-
-O Knowledge estrutura o conhecimento de engenharia.
-
-Os Agents aplicam esse conhecimento por meio de responsabilidades
-especializadas.
+Os módulos de Knowledge estruturam orientações de engenharia; as especificações
+dos agentes as aplicam por meio de responsabilidades especializadas, ao lado
+das demais fontes canônicas.
 
 ---
 
@@ -148,7 +141,7 @@ Todo agente deve:
 * respeitar o LF Engineering Framework;
 * consumir os módulos oficiais de Knowledge;
 * operar somente dentro de sua especialização;
-* produzir saídas determinísticas e estruturadas;
+* produzir saídas rastreáveis e estruturadas;
 * preservar a consistência de engenharia.
 
 ---
@@ -203,11 +196,13 @@ Todo agente novo deve seguir estas etapas:
 
 # Relação com o Knowledge
 
-Os agentes nunca duplicam conhecimento de engenharia.
+Os agentes devem evitar duplicação desnecessária de orientações de engenharia.
 
 O Knowledge permanece centralizado no diretório `knowledge/`.
 
-Cada agente apenas declara quais módulos consome.
+Cada agente declara os módulos que consome e pode resumir orientações necessárias
+à sua responsabilidade; os módulos canônicos continuam sendo a referência para
+as regras de domínio.
 
 Essa arquitetura minimiza duplicação e simplifica a manutenção futura.
 

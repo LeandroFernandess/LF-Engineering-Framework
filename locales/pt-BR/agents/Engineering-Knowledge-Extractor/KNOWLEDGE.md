@@ -26,7 +26,7 @@ Todo projeto concluído contém conhecimento de engenharia.
 
 Parte desse conhecimento já está representada no Framework.
 
-Outra parte é nova.
+Outra parte pode ser nova; a revisão também pode não identificar novo conhecimento.
 
 O agente Engineering Knowledge Extractor distingue os dois, garantindo que o
 Framework evolua com base em experiência real, não em premissas.
@@ -181,9 +181,9 @@ Baixa
 
 Quando disponíveis, o agente Engineering Knowledge Extractor deve priorizar:
 
-Obrigatórios
+Considere quando disponíveis e aplicáveis
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * SPRINTS.md

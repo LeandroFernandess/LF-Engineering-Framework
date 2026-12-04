@@ -11,6 +11,10 @@ O formato segue a estratégia de versionamento do LF Engineering System.
 
 ## Alterado
 
+- Alinhadas as seções do PRD ao schema e distinguidas propostas de sequenciamento de produto do planejamento de sprints executáveis.
+
+- Esclarecidos o brief condicional e a fonte rastreável de requisitos aprovados.
+
 - Especificação e perfil de execução do agente tornados independentes de fornecedor e
   harness; a seleção de modelo fica a cargo do ambiente consumidor.
 

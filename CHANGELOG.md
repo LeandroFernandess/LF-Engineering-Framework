@@ -8,11 +8,16 @@ This project follows a structured versioning strategy where every release repres
 
 Versions before `v1.5.0` below are historical records from the predecessor
 private repository. Its Git history, branches, tags and release assets were not
-migrated to this clean public repository.
+migrated to this clean public repository. The checked-in security PDF was generated in a test run and is not audit
+evidence; references to earlier assessments below are historical.
 
 # Unreleased
 
 ## Added
+
+* Defined web and non-web performance evidence and integrated contextual security inspection into the security-review skill.
+
+
 
 * Added a Portuguese explanation and interactive SVG illustration of agents, LLMs, RAG, MCP and skills, using a fictional support scenario.
 
@@ -25,6 +30,103 @@ migrated to this clean public repository.
 * Added bilingual `lf-web-performance` project guidance for evidence-based web performance diagnosis and improvement across mobile and desktop.
 
 ## Changed
+
+* Documented SVG label compatibility and the source fallback for the Framework map.
+
+* Fixed bootstrap boundary tests to select a valid adapter and assert the intended rejection reason.
+
+* Corrected the retained security PDF date and separated it from the earlier audit referenced by historical records.
+
+* Clarified that the preliminary security inspector overwrites its selected PDF output while leaving inspected files unchanged.
+
+* Build installer packages from the committed release archive so ignored local files cannot enter the distribution.
+
+* Clarified superseded adapter and packaging decisions in the ADR index and corrected the packaging decision reference.
+
+* Marked ADR-011 as superseded by ADR-023 in both decision indexes and records.
+
+* Identified the Elephant-Goldfish gap analysis as baseline-specific and linked the subsequent pilot results.
+
+* Qualified RTK environment and workspace observations as historical.
+
+* Marked the AGF evaluation workspace and task state as historical observations.
+
+* Clarified origin-level measurement and the status of integration in the historical performance references.
+
+* Clarified the optional Graphify query surface and removed an empty example.
+
+
+* Corrected the TBT/INP example and clarified optional knowledge-extraction handoff in design-performance guidance.
+
+* Clarified the historical v1.3.0 roadmap entry and scoped the nine-skill bootstrap description to this checkout.
+
+* Clarified that the Knowledge index sequence is a reading aid and does not impose dependencies between adjacent modules.
+
+* Clarified optional knowledge extraction and separate debt-audit inputs in the agent registry.
+
+* Clarified that templates do not invent project facts while applicable schema requirements remain in force.
+
+* Clarified the client-project boundary and publication authorization in continuous improvement guidance.
+
+* Clarified conditional lifecycle stages, visual design documentation and authorization for publishing a release or tag.
+
+* Clarified the bootstrap's default language and the predecessor origin of the v1.3.0 release in the overview.
+
+* Completed the agent interaction map's responsibility table for intake and the conditional design proposal.
+
+* Corrected the locale index's published baseline for the motion-design module.
+
+* Corrected the client contract location and distinguished current skill inventory from release v1.6.0 in the setup guide.
+
+* Clarified that the static Windows installer command is an alternative execution block.
+
+* Aligned the LF Design skill's conditional simulator guidance with project instructions.
+
+* Corrected the Portuguese design-schema applicability condition and aligned task status names with the task schema.
+
+* Aligned the quality applicability matrix with QA-Security's control-gap classification.
+
+* Aligned the Decisions module's priority rule with Foundations and completed its consumer list.
+
+* Completed the Foundations consumer list and clarified the boundary between Framework guidance and project records.
+
+* Aligned agent Knowledge consumption and output guidance, and corrected the agent-guidelines version footer.
+
+* Corrected the Knowledge directory map and clarified how module guidance and release versions relate to the Framework.
+
+* Aligned the agents index with the Framework's canonical collection and clarified traceability and guidance reuse.
+
+* Clarified the conditional design artifact's initial state and restored its architectural dependency rationale in Portuguese.
+
+* Clarified Tech Lead review scope, QA input and conditional motion/model evidence.
+
+* Clarified documentation of planned behavior and aligned ADR guidance with the canonical schema.
+
+* Clarified the QA delivery report and its distinction from a separate technical-debt audit.
+
+* Clarified Code Reviewer handoff and conditional design input, and corrected the Portuguese translation of user feedback.
+
+* Aligned Sprint Planner output and schema guidance with the implementation approval checkpoint.
+
+* Aligned Software Architect guidance with the architecture schema and applicable approved design input.
+
+* Aligned Knowledge Extractor guidance and schema with optional post-delivery execution, available evidence and no-findings outcomes.
+
+* Aligned Design System Analyst guidance with the design schema and the optional post-delivery extraction sequence.
+
+* Aligned Product Owner PRD guidance and provisional delivery sequencing with the artifact contracts and Sprint Planner.
+
+* Clarified Prompt Architect handling of missing critical requirements and unresolved ambiguity.
+
+* Aligned Engineering Manager escalation for high-risk effects with its authorization rule.
+
+* Added the documentation and installer regression checks to the contribution instructions and pull-request checklist, matching CI.
+
+* Aligned initial agent state with the Engineering Manager and completed the PRD, architecture and sprint starter structures against their canonical schemas.
+
+* Clarified orchestration ownership, optional post-delivery knowledge extraction, traceable PRD inputs and read-only technical-debt intake. Aligned conditional agent knowledge, generated artifact tracking, illustrative sprint sequencing and historical provenance.
+
+* Clarified published-release and checkout guidance, the Knowledge authority, roadmap history, translation status and package navigation. EN-US packages link to the matching version of the PT-BR changelog and ADR.
 
 * Included the Framework map and visual guides in installer packages and added an English agent explainer; interactive guides remain in Portuguese.
 

@@ -103,6 +103,20 @@ Alta
 
 ---
 
+# Módulos condicionais
+
+## ENGINEERING_DESIGN_PERFORMANCE
+
+Em revisões visuais, consulte o módulo para comportamento, orçamentos, evidências e riscos de regressão aplicáveis. Para superfícies web, revise evidências mobile/desktop separadas; para interfaces não web, use critérios específicos do projeto.
+
+## ENGINEERING_MOTION_DESIGN
+
+Quando movimento ou um simulador visual interativo orientado por modelo
+explicitamente solicitado estiver no escopo, consulte as orientações condicionais
+de movimento e revisão do modelo. Caso contrário, ignore o módulo.
+
+---
+
 # Módulos opcionais
 
 ## ENGINEERING_WORKFLOW

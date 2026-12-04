@@ -7,9 +7,15 @@ produced by QA-Security for web and visual projects.
 
 ## Applicability
 
-- Required for projects with public or authenticated visual routes.
+- Required for projects with web or other visual interfaces.
 - Not applicable for non-visual systems when the skip and inspected scope are
   recorded in `.ai/decisions.md` and the QA report.
+
+For non-web visual interfaces, record critical journeys, environments,
+project-specific acceptance criteria, measurements, evidence, limitations and
+decision. Mark browser-only fields not applicable with the inspected scope.
+Mixed projects report web and non-web surfaces separately; the web requirements
+below remain applicable to web routes.
 
 ## Required Sections
 
@@ -26,7 +32,7 @@ produced by QA-Security for web and visual projects.
 
 ## Required Result Fields
 
-Every route/profile result must identify:
+For web surfaces, every route/profile result must identify:
 
 - route or template;
 - `mobile` or `desktop` profile;
@@ -67,8 +73,8 @@ Review must additionally identify:
 
 ## Validation Rules
 
-- Mobile and desktop results are separate.
-- Median Performance score must be `>= 91` per critical route/profile unless a
+- For web surfaces, mobile and desktop results are separate.
+- For web surfaces, median Performance score must be `>= 91` per critical route/profile unless a
   Tech Lead-approved exception is recorded.
 - A valid run below `90` requires investigation and a decision.
 - Missing CrUX/RUM data is reported as insufficient evidence.

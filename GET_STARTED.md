@@ -88,9 +88,11 @@ previews project changes before asking whether to apply them. Answer `y` in
 English or `s` in Português (Brasil); the default is no. Existing project files
 are preserved.
 
-For a static interface, add `-NoAnimation -NoColor` after the script path:
+For a static interface, use this block instead of the preceding execution block,
+after downloading the launcher:
 
 ```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 try { & $installer -NoAnimation -NoColor } finally { Remove-Item -LiteralPath $installer -Force -ErrorAction SilentlyContinue }
 ```
 

@@ -57,7 +57,7 @@ System Analyst Agent.
   e riscos de handoff quando aplicável; não deve alegar resultados de performance
   medidos.
 - Não crie `DESIGN.md` para um projeto sem interface visual nem quando não houver
-  referências visuais ou solicitação explícita de direção inicial.
+  referências visuais nem solicitação explícita de direção inicial.
 
 - O fallback da paleta padrão, por si só, não exige a criação de DESIGN.md.
 ## Seções condicionais

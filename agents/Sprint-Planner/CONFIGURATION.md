@@ -88,8 +88,7 @@ Structure
 
 Typical deliverables include:
 
-* SPRINT-01.md
-* SPRINT-02.md
+* `docs/SPRINTS.md`
 * Sprint Planning Report
 * Sprint Backlog
 * Dependency Analysis

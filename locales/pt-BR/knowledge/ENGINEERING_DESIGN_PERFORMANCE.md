@@ -4,7 +4,7 @@ Versão: 1.3.0
 Status: Estável
 Categoria: Operacional
 Fonte: `docs/reference/LF_DESIGN_PERFORMANCE_GUIDE.md` (revisado em 2026-10-18; referência detalhada não normativa); os requisitos operacionais adotados são definidos aqui, em `protocols/PERFORMANCE_VALIDATION.md` e nos artefatos canônicos relacionados. A orientação seletiva de direção visual está registrada no ADR-008 (2026-10-31).
-Derivado de: LF Engineering Framework 1.3.0; manutenção pós-tag
+Origem histórica: LF Engineering Framework 1.3.0; manutenção pós-tag
 
 ---
 
@@ -19,8 +19,16 @@ Ele é condicional para projetos com interface web ou visual. APIs, CLIs,
 workers e outros sistemas não visuais devem registrar a dispensa condicional e
 não precisam inventar medições mobile ou desktop.
 
-O módulo é independente de framework. Ele não prescreve um framework frontend,
+O módulo é independente de framework frontend. Ele não prescreve um framework frontend,
 provedor de hospedagem ou resultado fixo do PageSpeed.
+
+---
+
+Para interfaces nativas e de terminal, use as orientações pertinentes de design
+e acessibilidade e o processo de evidências não web do protocolo de performance.
+Scores, orçamentos e perfis específicos de navegador aplicam-se somente às
+superfícies web. Uma ferramenta de linha de comando sem interface visual continua
+não visual; uma interface de terminal é uma superfície visual.
 
 ---
 
@@ -85,6 +93,8 @@ insuficiente, não aprovação.
 
 ## Metas de experiência
 
+As metas numéricas e métricas de navegador a seguir aplicam-se às superfícies web.
+
 | Dimensão | Política de baseline | Interpretação |
 | --- | --- | --- |
 | Performance score | Mediana `>= 91` por rota crítica e perfil; meta `>= 95` | Execute mobile e desktop de forma independente. |
@@ -108,7 +118,7 @@ ferramenta/modelo e não trate um score como garantia permanente ou universal.
 
 ## Contrato de design
 
-Antes da implementação, o projeto deve identificar:
+Para superfícies web, antes da implementação o projeto deve identificar os itens abaixo. Para superfícies visuais não web, identifique jornadas, estados, acessibilidade e critérios específicos aplicáveis:
 
 - rotas críticas e templates representativos;
 - usuários-alvo, dispositivos, tamanhos de viewport e condições de rede
@@ -376,7 +386,7 @@ experiência e ser revisitada após a mudança do baseline.
 | QA-Security | Executar o protocolo de performance, revisão manual de acessibilidade, jornadas representativas e status dos dados de campo. |
 | Documentation | Manter metas, exceções, relatório e notas de release sincronizados. |
 | Tech Lead | Aceitar, bloquear ou registrar uma exceção justificada usando evidências dos dois perfis. |
-| Knowledge Extractor | Capturar medições reproduzíveis antes/depois, trade-offs e recomendações futuras para o Framework. |
+| Knowledge Extractor | Quando a extração opcional pós-entrega for solicitada ou estiver no escopo aprovado, registre medições reproduzíveis disponíveis, trade-offs e recomendações. |
 
 ---
 
@@ -391,7 +401,7 @@ O workflow deve rejeitar ou escalar explicitamente:
 - fazer lazy-load do hero crítico;
 - carregar bibliotecas completas de ícones, animação ou terceiros por conveniência;
 - transformar todo recurso em preload ou alta prioridade;
-- usar um bom resultado de TBT como prova de bom INP;
+- usar um TBT baixo como prova de bom INP;
 - tratar dados CrUX ausentes como aprovação;
 - reduzir acessibilidade ou funcionalidade para melhorar uma métrica.
 

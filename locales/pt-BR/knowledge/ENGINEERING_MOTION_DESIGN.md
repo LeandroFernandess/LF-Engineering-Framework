@@ -4,7 +4,7 @@ Versão: 1.2.0
 Status: Estável
 Categoria: Operacional
 Aplicabilidade: Condicional para projetos que planejam, implementam ou avaliam movimento em uma experiência visual, ou que precisam explicitamente de um simulador ou explicador visual interativo orientado por modelo.
-Derivado de: LF Engineering Framework 1.3.0; manutenção pós-tag
+Origem histórica: LF Engineering Framework 1.3.0; manutenção pós-tag
 
 ---
 

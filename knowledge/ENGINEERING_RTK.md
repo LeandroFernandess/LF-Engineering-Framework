@@ -85,7 +85,8 @@ This module does not:
 - Installation page: <https://www.rtk-ai.app/docs/getting-started/installation/>
 - Supported agents: <https://www.rtk-ai.app/docs/getting-started/supported-agents/>
 
-Consulted: 2026-09-03.
+Consulted: 2026-09-03. Local installation, configuration and workspace observations
+below describe that evaluation, not the current checkout or user environment.
 
 The user-installed release reported itself as `rtk 0.47.0`.
 
@@ -577,8 +578,8 @@ enablement or project-local filter trust operation was performed.
 
 ## Scope Limitation
 
-The LF root is a documentation Framework and has no Git metadata or application
-test runner. The local checks prove installation, rewrite and configuration
+The evaluated LF root was a documentation Framework without Git metadata or an
+application test runner at that time. The local checks prove installation, rewrite and configuration
 observations only. They do not establish savings, semantic equivalence,
 performance overhead or agent behavior in a real client project.
 

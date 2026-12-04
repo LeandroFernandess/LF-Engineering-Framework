@@ -64,7 +64,7 @@ Related:
 
 # Source
 
-Derived from:
+Historical origin:
 
 LF Engineering Framework
 
@@ -88,7 +88,9 @@ This module defines:
 
 # Engineering Lifecycle
 
-Every project follows the same lifecycle:
+The standard development lifecycle is summarized below. Select the applicable
+workflow for the request; conditional stages and separately scoped audits do not
+imply that every project or task executes every stage:
 
 1. Discovery
 2. Refinement
@@ -126,6 +128,9 @@ Engineering Manager / Prompt Architect Agent when needed
 ---
 
 ## Refinement
+
+Use Prompt Architect when the initial context is raw, ambiguous, incomplete or
+must be preserved as a project brief; otherwise use approved structured inputs.
 
 Objective:
 
@@ -281,13 +286,12 @@ Developer
 
 Objective:
 
-Publish the approved version.
+Hand off the validated increment. Publish a release or tag only when separately
+authorized and applicable to the project.
 
 Output:
 
-Release
-
-Version Tag
+Validated delivery; release and version tag when applicable and authorized.
 
 ---
 
@@ -329,13 +333,17 @@ Every handoff records the current phase, owner, artifact status, decisions, risk
 
 ## Conditional Web and Interface Performance Track
 
-When a project has a web or visual interface, performance is designed and
-validated throughout the lifecycle rather than deferred to the final audit:
+For web interfaces, performance is designed and validated throughout the
+lifecycle rather than deferred to the final audit. For non-web visual interfaces,
+follow the protocol’s non-web evidence process throughout the same lifecycle.
+The following route and browser steps apply to web surfaces:
 
 1. **Discovery and Product Definition:** identify critical routes, audience,
    mobile/desktop profiles, representative journeys and experience targets.
 2. **Design:** document responsive composition, loading states, asset/font
-   contracts, candidate LCP elements, accessibility and reduced-motion states.
+   contracts, candidate LCP elements, accessibility and reduced-motion states in
+   applicable product and architecture artifacts; use `DESIGN.md` only when its
+   conditional trigger applies.
 3. **Architecture:** define rendering, bundle, network, server, cache,
    third-party and observability strategies plus route-specific budgets.
 4. **Sprint Planning:** create measurable performance tasks and an early
@@ -364,7 +372,8 @@ Critical
 
 Rule 02
 
-Every implementation requires an approved PRD and Architecture.
+Every implementation requires an approved PRD and Architecture, or a justified
+exception recorded according to the project artifact contracts.
 
 Priority:
 Critical
@@ -472,7 +481,7 @@ Version: 0.3.0
 
 Status: Draft
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework
 

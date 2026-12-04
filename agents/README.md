@@ -20,25 +20,18 @@ The documentation itself remains platform-independent.
 
 # Architecture
 
-The LF Engineering System is organized into three complementary layers:
+The LF Engineering Framework is the canonical collection of agent,
+knowledge, workflow, protocol and schema guidance. Within it, knowledge and
+agents have complementary responsibilities:
 
 ```text
 LF Engineering Framework
-            │
-            ▼
-LF Engineering Knowledge
-            │
-            ▼
-LF Engineering Agents
+├── Knowledge: engineering guidance by domain
+└── Agents: specialized responsibilities consuming that guidance
 ```
 
-Each layer has a distinct responsibility.
-
-The Framework defines engineering philosophy.
-
-The Knowledge structures engineering knowledge.
-
-The Agents apply that knowledge through specialized responsibilities.
+Knowledge modules structure engineering guidance; agent specifications apply it
+through specialized responsibilities alongside the other canonical sources.
 
 ---
 
@@ -144,7 +137,7 @@ Every Agent must:
 * Respect the LF Engineering Framework.
 * Consume the official Knowledge modules.
 * Operate only within its specialization.
-* Produce deterministic and structured outputs.
+* Produce traceable and structured outputs.
 * Preserve engineering consistency.
 
 ---
@@ -199,11 +192,12 @@ Every new Agent should follow these steps:
 
 # Relationship with Knowledge
 
-Agents never duplicate engineering knowledge.
+Agents should avoid unnecessary duplication of engineering guidance.
 
 Knowledge remains centralized inside the `knowledge/` directory.
 
-Each Agent only declares which modules it consumes.
+Each Agent declares which modules it consumes and may summarize guidance needed
+for its responsibility; canonical modules remain the reference for domain rules.
 
 This architecture minimizes duplication and simplifies future maintenance.
 

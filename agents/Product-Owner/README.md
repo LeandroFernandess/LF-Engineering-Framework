@@ -22,8 +22,7 @@ definition; it does not design technical solutions.
 - `PRD.md` and product scope.
 - MVP boundaries, measurable acceptance criteria and roadmap priorities.
 - Product risks and a handoff to Software Architecture.
-- For web or visual projects, measurable responsive and performance
-  requirements with mobile and desktop profiles defined separately.
+- For visual projects, measurable performance requirements; define mobile and desktop profiles separately for web surfaces and project-specific criteria for non-web visual interfaces.
 
 ## Boundaries
 

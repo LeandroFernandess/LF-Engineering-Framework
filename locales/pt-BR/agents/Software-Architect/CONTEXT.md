@@ -89,8 +89,9 @@ O agente Software Architect é responsável por:
 
 Obrigatórias
 
-- PROJECT_BRIEF.md
+- PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada de requisitos estruturados registrada em `.ai/decisions.md`
 - PRD.md
+- DESIGN.md aprovado quando disponível
 
 Recomendadas
 

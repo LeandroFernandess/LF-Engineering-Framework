@@ -39,10 +39,14 @@ Os diretórios canônicos do Framework são:
 Use Engineering Manager e Orchestrator para classificar a demanda e selecionar
 o workflow. Use agentes especializados quando necessário e encaminhe revisão,
 QA/segurança, documentação e prontidão de entrega ao Tech Lead.
+Orchestrator é um papel que o assistente ativo pode assumir quando não houver
+orquestrador dedicado; isso não exige criar agentes nem instalar ferramentas.
+Consulte `knowledge/REGISTRY.md` para o papel e seus limites.
 
-Em projetos web ou visuais, use o módulo de design/performance e valide as
-evidências mobile e desktop separadamente. Em projetos não visuais, registre a
-validação de performance como não aplicável em vez de inventar métricas.
+Em projetos visuais, use o módulo de design/performance e o protocolo de
+performance. Para superfícies web, valide mobile e desktop separadamente; para
+superfícies visuais não web, registre evidências específicas conforme o protocolo.
+Em projetos não visuais, registre a não aplicabilidade sem inventar métricas.
 
 Quando houver movimento ou um simulador visual interativo orientado por modelo
 explicitamente solicitado no escopo, use também

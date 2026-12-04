@@ -195,7 +195,7 @@ Quando disponíveis, o agente Product Owner deve priorizar:
 
 Obrigatório
 
-* PROJECT_BRIEF.md
+* Contexto de produto estruturado e aprovado: `PROJECT_BRIEF.md` quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`.
 
 Recomendados
 
@@ -213,7 +213,7 @@ Recomendados
 Ordem recomendada:
 
 1. Contexto de negócio
-2. PROJECT_BRIEF.md
+2. PROJECT_BRIEF.md quando aplicável, ou a fonte registrada dos requisitos aprovados
 3. ENGINEERING_FOUNDATIONS
 4. ENGINEERING_WORKFLOW
 5. ENGINEERING_ARTIFACTS

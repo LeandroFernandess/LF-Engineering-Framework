@@ -61,7 +61,7 @@ Relacionada:
 
 # Fonte
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework 1.3.0; manutenção pós-tag
 
@@ -212,7 +212,7 @@ Versão: 0.2.0
 
 Status: Rascunho
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework 1.3.0; manutenção pós-tag
 

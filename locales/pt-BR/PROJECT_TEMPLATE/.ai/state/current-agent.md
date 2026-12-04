@@ -10,7 +10,7 @@ Nenhum.
 
 ## Próximo agente
 
-Prompt Architect.
+Engineering Manager.
 
 ## Notas
 

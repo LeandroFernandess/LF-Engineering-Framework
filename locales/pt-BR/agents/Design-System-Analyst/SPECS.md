@@ -148,7 +148,7 @@ Extrair:
 
 ### Contrato de design e performance
 
-Quando houver interface web ou visual, documentar no `DESIGN.md`:
+Para superfícies web, documentar no `DESIGN.md` quando aplicável. Para interfaces visuais não web, registre jornadas, acessibilidade, estados e evidências específicas aplicáveis em vez de campos exclusivos de navegador:
 
 * rotas/templates críticos e jornadas representativas;
 * composição mobile e desktop, breakpoints orientados pelo conteúdo e estados
@@ -167,7 +167,9 @@ O contrato orienta a implementação; não substitui a medição do protocolo
 
 # Estrutura Obrigatoria do DESIGN.md
 
-Sempre utilizar:
+Siga `schemas/DESIGN.schema.md`, incluindo origem e status da direção, baseline
+e overrides específicos de página e as regras para seções condicionais. Cubra
+os detalhes abaixo quando aplicáveis:
 
 # Identidade Visual
 
@@ -240,7 +242,7 @@ Sempre documentar:
 - Familia tipografica
 - Tamanhos
 - Pesos
-- Hierarquia (H1, H2, H3, body, caption)
+- Hierarquia (H1–H6, body, caption)
 - Line height
 - Letter spacing
 

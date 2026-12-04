@@ -110,6 +110,11 @@ is unavailable, use the source-checkout fallback in GET_STARTED.md. The full
 walkthrough for manual setup and automation remains in
 [START_PROJECTS.en-US.md](START_PROJECTS.en-US.md).
 
+The installer uses the latest published release, whose contents can differ from
+this checkout. Release `v1.6.0` includes six project skills; this checkout has
+nine, including three listed under `Unreleased` in the changelog. Consult the
+release notes for the version being installed.
+
 The assistant requires no Node.js or Python runtime. `--no-animation` and
 `--no-color` (PowerShell: `-NoAnimation` and `-NoColor`) select a static
 presentation, and `NO_COLOR` disables colors. Native `scripts/bootstrap.sh` and
@@ -119,7 +124,7 @@ technical output in English.
 The generated `.gitignore` excludes `.ai/state/`; existing projects keep their
 own `.gitignore` and must adopt this rule manually if desired.
 
-The bootstrap also copies localized `START_PROJECTS.md` and
+The bootstrap in this checkout also copies localized `START_PROJECTS.md` and
 `FIRST_PROMPT_TEMPLATE.md` guides to the project root, plus nine project skills:
 `lf-project-onboarding`, `lf-project-planning`, `lf-approved-implementation`,
 `lf-delivery-review`, `lf-design`, `lf-diagram-design`, `lf-security-review`, `lf-system-design-learning` and `lf-web-performance`. Claude receives them under `.claude/skills/`; Codex,
@@ -136,7 +141,7 @@ or copy full Framework directories into the project.
 - Keep `knowledge/INDEX.md` and `knowledge/REGISTRY.md` aligned with available knowledge modules and agents.
 - Keep `PROJECT_TEMPLATE/` aligned with the official startup workflow.
 - Prefer incremental framework evolution based on real project evidence.
-- For web or visual projects, keep performance evidence separate for mobile and desktop; do not treat automated scores as guarantees.
+- For web surfaces, keep mobile and desktop performance evidence separate. For non-web visual interfaces, record project-specific evidence according to the performance protocol; automated scores are not guarantees.
 - When motion or an explicitly requested model-driven interactive visual simulator is in scope, use the conditional guidance; no animation library, 3D pipeline or simulator is a Framework default.
 
 ## CLI compatibility

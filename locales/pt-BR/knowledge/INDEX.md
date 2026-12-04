@@ -21,17 +21,17 @@ Cada módulo representa um domínio específico de engenharia.
 Os módulos devem ser consumidos de acordo com as responsabilidades de cada
 agente de IA.
 
-O LF Engineering Framework continua sendo a fonte única da verdade.
-
-Os módulos de Knowledge são representações otimizadas do Framework para consumo
-por IA.
+O LF Engineering Framework é o conjunto canônico atual de `agents/`,
+`knowledge/`, `workflows/`, `protocols/` e `schemas/`. Os módulos de Knowledge
+fazem parte desse conjunto e fornecem orientações por domínio para pessoas e IA.
+O manuscrito histórico substituído não é uma autoridade operacional separada.
 
 ---
 
 # Fluxo do Knowledge
 
 ```text
-LF Engineering Framework
+Solicitação e contexto aplicável do projeto
         ↓
 LF Engineering Knowledge
         ↓
@@ -77,6 +77,11 @@ ativar ferramentas externas.
 ---
 
 # Grafo de dependências
+
+A sequência abaixo sugere uma ordem de leitura, não um grafo completo de
+dependências: uma seta não torna o módulo anterior um pré-requisito. Consulte as
+dependências declaradas em cada módulo e o `KNOWLEDGE.md` do agente selecionado;
+ignore módulos condicionais quando suas condições de aplicação não forem atendidas.
 
 ENGINEERING_FOUNDATIONS
 
@@ -137,12 +142,12 @@ fase de workflow.
 
 # Princípios do Knowledge
 
-* O Framework é a única fonte da verdade.
-* Os módulos de Knowledge derivam do Framework.
+* O conjunto canônico do Framework é a fonte da verdade para suas orientações.
+* Os módulos de Knowledge são orientações canônicas do Framework, junto com agentes, workflows, protocolos e schemas.
 * Os módulos não devem duplicar informação.
 * Cada módulo tem uma única responsabilidade.
 * O Knowledge é otimizado para consumo por IA.
-* Explicações legíveis por humanos pertencem ao Framework.
+* As orientações devem ser compreensíveis para pessoas e agentes de IA.
 
 ---
 

@@ -46,7 +46,7 @@ Para perseguir uma nota Lighthouse próxima de 100:
 
 O relatório de campo usa CrUX, um conjunto agregado de experiências de navegação do Chrome. As métricas principais dos Core Web Vitals são avaliadas no p75: pelo menos 75% das experiências observadas precisam ficar dentro do limite “Good” para aquela métrica.
 
-O PSI pode apresentar dados para a URL exata ou, quando não há amostra suficiente, recorrer aos dados da origem. A origem é o domínio como um todo. Confira sempre se o relatório está falando da URL ou da origem; não atribua uma média do domínio a uma rota específica.
+O PSI pode apresentar dados para a URL exata ou, quando não há amostra suficiente, recorrer aos dados da origem. Uma origem é definida pelo esquema, host e porta; seus dados agregados não representam necessariamente cada rota. Confira sempre se o relatório está falando da URL ou da origem; não atribua uma média do domínio a uma rota específica.
 
 A ausência de dados não significa que a página seja rápida ou lenta. Pode indicar amostra insuficiente. CrUX também não oferece, sozinho, o detalhamento necessário para identificar a interação ou recurso específico que causou o problema. Para isso, complemente com telemetria própria de usuários reais (RUM).
 

@@ -69,6 +69,7 @@ Valores permitidos:
 * `BUG_FIX`
 * `REFACTOR`
 * `DOCUMENTATION`
+* `TECH_DEBT_AUDIT`
 * `UNKNOWN`
 
 Use `UNKNOWN` quando o prompt não fornecer informação suficiente para escolher
@@ -139,7 +140,7 @@ O agente Engineering Manager não deve:
 
 ## Work Type
 
-NEW_PROJECT | STANDARD_DEVELOPMENT | BUG_FIX | REFACTOR | DOCUMENTATION | UNKNOWN
+NEW_PROJECT | STANDARD_DEVELOPMENT | BUG_FIX | REFACTOR | DOCUMENTATION | TECH_DEBT_AUDIT | UNKNOWN
 
 ## Confidence
 
@@ -185,8 +186,8 @@ PROCEED | NEEDS_CLARIFICATION
 Peça esclarecimento quando:
 
 * o tipo de trabalho não puder ser classificado com confiança razoável;
-* a solicitação puder afetar produção, segurança, integridade de dados ou escopo
-  crítico do negócio;
+* um efeito de alto risco sobre produção, segurança, integridade de dados ou
+  escopo crítico do negócio não tiver autorização explícita;
 * o prompt entrar em conflito com regras de fronteira do Framework ou do
   projeto;
 * o usuário solicitar ações destrutivas sem confirmação explícita;

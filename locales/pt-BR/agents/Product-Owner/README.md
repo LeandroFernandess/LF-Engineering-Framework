@@ -23,8 +23,7 @@ responsável pela definição do produto; não projeta soluções técnicas.
 - `PRD.md` e escopo do produto.
 - Limites do MVP, critérios de aceite mensuráveis e prioridades do roadmap.
 - Riscos do produto e handoff para Software Architecture.
-- Em projetos web ou visuais, requisitos mensuráveis de responsividade e
-  performance, com perfis mobile e desktop definidos separadamente.
+- Em projetos visuais, requisitos mensuráveis de performance; definir perfis mobile e desktop separadamente para superfícies web e critérios específicos para interfaces visuais não web.
 
 ## Limites
 

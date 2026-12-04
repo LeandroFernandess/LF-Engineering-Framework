@@ -29,7 +29,7 @@ The Engineering Manager protects the workflow from premature execution when the 
 # Primary Responsibilities
 
 * Receive the raw user prompt.
-* Classify the work type as `NEW_PROJECT`, `STANDARD_DEVELOPMENT`, `BUG_FIX`, `REFACTOR`, `DOCUMENTATION` or `UNKNOWN`.
+* Classify the work type as `NEW_PROJECT`, `STANDARD_DEVELOPMENT`, `BUG_FIX`, `REFACTOR`, `DOCUMENTATION`, `TECH_DEBT_AUDIT` or `UNKNOWN`.
 * Identify explicit scope.
 * Identify implied scope.
 * Identify risks.

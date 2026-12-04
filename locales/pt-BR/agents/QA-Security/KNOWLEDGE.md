@@ -176,7 +176,7 @@ Baixa
 
 # Artefatos do projeto
 
-Obrigatórios
+Obrigatórios para validação de entrega; a auditoria separada de dívida técnica usa as entradas do seu workflow
 
 - PRD.md
 - ARCHITECTURE.md
@@ -184,7 +184,7 @@ Obrigatórios
 
 Recomendados
 
-- PROJECT_BRIEF.md
+- PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 - CHANGELOG.md
 - documentação da Sprint
 - código-fonte

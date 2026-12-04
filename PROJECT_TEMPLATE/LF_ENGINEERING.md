@@ -39,11 +39,14 @@ The canonical Framework directories are:
 Use the Engineering Manager and Orchestrator to classify work and select the
 workflow. Use specialized agents as needed, then route review, QA/security,
 documentation and delivery readiness through the Tech Lead.
+The Orchestrator is a role that the active assistant can assume when no
+dedicated orchestrator is available; it does not require spawning agents or
+installing tools. See `knowledge/REGISTRY.md` for the role and boundaries.
 
-For web or visual projects, use the design-performance knowledge module and
-validate mobile and desktop evidence separately. For non-visual projects,
-record performance validation as not applicable instead of inventing browser
-metrics.
+For visual projects, use the design-performance module and performance protocol.
+For web surfaces validate mobile and desktop separately; for non-web visual
+surfaces record project-specific evidence as defined by the protocol. For
+non-visual projects, record non-applicability without inventing browser metrics.
 
 When motion or an explicitly requested model-driven interactive visual simulator
 is in scope, also use `knowledge/ENGINEERING_MOTION_DESIGN.md` for the relevant

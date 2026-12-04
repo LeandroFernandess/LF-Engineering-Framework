@@ -11,6 +11,12 @@ O formato segue a estratégia de versionamento do LF Engineering System.
 
 ## Alterado
 
+- Alinhados a saída canônica do plano de sprints e o schema ao checkpoint de aprovação.
+
+- Tornada a sequência de sprints ilustrativa e condicional ao escopo e às dependências reais, mantendo validação contínua.
+
+- Esclarecidas as entradas condicionais de `PROJECT_BRIEF.md` e sua alternativa aprovada e registrada.
+
 - Especificação e perfil de execução do agente tornados independentes de fornecedor e
   harness; a seleção de modelo fica a cargo do ambiente consumidor.
 

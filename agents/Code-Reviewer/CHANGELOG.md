@@ -10,6 +10,10 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Clarified the review artifact, delivery authority and conditional design input.
+
+- Added conditional design-performance and motion guidance for applicable reviews.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

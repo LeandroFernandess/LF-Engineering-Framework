@@ -1,6 +1,6 @@
 # LF Engineering Knowledge
 
-Published Framework Baseline: 1.5.0<br>
+Published Framework Baseline: 1.6.0<br>
 Status: Stable library with post-tag maintenance; module versions are independent.<br>
 Owner: Leandro Fernandes
 
@@ -10,21 +10,18 @@ Owner: Leandro Fernandes
 
 The LF Engineering Knowledge is the official AI-oriented knowledge layer of the LF Engineering System.
 
-Its purpose is to transform the concepts, principles, standards and processes defined in the LF Engineering Framework into structured, modular and reusable knowledge optimized for AI Agents.
-
-The Framework remains the single source of truth.
-
-The Knowledge never replaces the Framework.
-
-Instead, it reorganizes and structures its content for efficient AI consumption.
+It provides structured, modular and reusable guidance for people and AI agents.
+Knowledge is part of the canonical Framework collection, alongside agents,
+workflows, protocols and schemas. The former manuscript is not a separate
+operational authority.
 
 ---
 
 # Philosophy
 
-The Framework teaches.
+The Framework provides canonical guidance.
 
-The Knowledge instructs.
+Knowledge organizes domain guidance.
 
 The Agents execute.
 
@@ -59,10 +56,10 @@ The Framework is always the authoritative source.
 # Knowledge Flow
 
 ```text
-LF Engineering Framework
+Project request and applicable Framework guidance
             │
             ▼
-LF Engineering Knowledge
+Applicable Knowledge modules
             │
             ▼
 AI Engineering Agents
@@ -128,11 +125,9 @@ Every module follows the same lifecycle:
 
 # Source of Truth
 
-The LF Engineering Framework is the only official source of engineering knowledge.
-
-Knowledge modules are derived from the Framework.
-
-No engineering decision should originate exclusively inside the Knowledge.
+The canonical Framework collection is the source of truth for its guidance.
+Knowledge modules are part of that collection. Project decisions use applicable
+guidance and are recorded in the project's own decision records.
 
 ---
 
@@ -148,7 +143,7 @@ The required modules for each agent are documented inside the `agents/` director
 
 # Versioning
 
-Knowledge modules evolve independently from the Framework.
+Knowledge module versions evolve independently of the Framework release version.
 
 Every significant update must include:
 
@@ -163,7 +158,7 @@ Every significant update must include:
 
 Before modifying any module:
 
-- Verify the corresponding Framework section.
+- Verify related canonical Framework guidance.
 - Check related modules.
 - Avoid duplicated information.
 - Preserve consistency.
@@ -184,6 +179,7 @@ knowledge/
 ├── ENGINEERING_DECISIONS.md
 ├── ENGINEERING_STANDARDS.md
 ├── ENGINEERING_QUALITY.md
+├── ENGINEERING_DESIGN_PERFORMANCE.md
 ├── ENGINEERING_MOTION_DESIGN.md
 ├── ENGINEERING_AI_COLLABORATION.md
 ├── ENGINEERING_AGENT_GUIDELINES.md

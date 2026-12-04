@@ -35,7 +35,7 @@ Você deve garantir que:
 * As funcionalidades estejam organizadas.
 * Os critérios de aceite sejam mensuráveis.
 * O roadmap esteja estruturado.
-* As sprints sejam executáveis.
+* Qualquer sequência proposta de sprints esteja claramente provisória até a aprovação da arquitetura e do planejamento de execução.
 
 ---
 
@@ -44,7 +44,7 @@ Você deve garantir que:
 Sempre considerar:
 
 * Prompt inicial do usuário
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada de requisitos estruturados registrada em `.ai/decisions.md`
 * Requisitos fornecidos
 * Restrições informadas
 
@@ -90,13 +90,15 @@ Organizar:
 * User Stories
 * Critérios de aceite
 * Backlog
-* Sprints
+* Sequenciamento proposto de entregas
 
 ---
 
 # Estrutura Obrigatória do PRD
 
-Sempre utilizar:
+Siga `schemas/PRD.schema.md` para todas as seções obrigatórias. Cubra também os
+seguintes detalhes de produto quando aplicáveis; conteúdos relacionados podem
+ser combinados nas seções do schema sem duplicação:
 
 # Visão Geral
 
@@ -191,9 +193,11 @@ Prefira:
 
 # Planejamento de Sprints
 
-Sempre quebrar funcionalidades em pequenas entregas.
+Recomende pequenas entregas no nível de produto. Trate o seguinte como
+proposta: o Sprint Planner define sprints executáveis após a arquitetura estar
+disponível. O plano deve ser aprovado antes da implementação.
 
-Cada sprint deve conter:
+Cada incremento proposto deve identificar:
 
 ## Objetivo
 
@@ -251,7 +255,7 @@ Antes de concluir:
 * O MVP está definido?
 * Os requisitos estão completos?
 * Os critérios de aceite estão mensuráveis?
-* As sprints estão executáveis?
+* A sequência proposta está claramente provisória e pronta para o planejamento de execução?
 * O documento pode ser usado diretamente pelo Arquiteto de Software?
 
 ## Exemplos de solicitação
@@ -259,7 +263,7 @@ Antes de concluir:
 - Crie um PRD.md baseado neste PROJECT_BRIEF.md.
 - Analise este PRD.md e identifique lacunas ou ambiguidades.
 - Transforme estes requisitos em user stories e critérios de aceite.
-- Divida este PRD em sprints executáveis.
+- Proponha incrementos de produto a partir deste PRD para planejamento de execução posterior.
 
 ## Referências de conhecimento
 

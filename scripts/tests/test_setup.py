@@ -279,13 +279,23 @@ class BootstrapSafety(unittest.TestCase):
                         )
                         for required in required_project_files:
                             self.assertTrue((target / required).is_file(), required)
+                        for state_file in (".ai/workflow.md", ".ai/state/current-agent.md", ".ai/state/next-actions.md"):
+                            state_text = (target / state_file).read_text(encoding="utf-8")
+                            self.assertIn("Engineering Manager", state_text, state_file)
                         for conditional in (
                             "PROJECT_BRIEF.md",
+                            "PROJECT_KNOWLEDGE.md",
                             "docs/DESIGN.md",
                             "docs/PERFORMANCE_VALIDATION_REPORT.md",
                             "docs/TECH_DEBT_AUDIT.md",
                         ):
                             self.assertFalse((target / conditional).exists(), conditional)
+                        artifacts = (target / ".ai/artifacts.md").read_text(encoding="utf-8")
+                        for conditional in ("docs/PERFORMANCE_VALIDATION_REPORT.md", "PROJECT_KNOWLEDGE.md"):
+                            self.assertIn(conditional, artifacts)
+                        self.assertIn("Opcional após entrega" if language == "pt-BR" else "Optional post-delivery", artifacts)
+                        framework_context = (target / "LF_ENGINEERING.md").read_text(encoding="utf-8")
+                        self.assertIn("assistente ativo" if language == "pt-BR" else "active assistant", framework_context)
                         guide = (target / "START_PROJECTS.md").read_text(encoding="utf-8")
                         prompt = (target / "FIRST_PROMPT_TEMPLATE.md").read_text(encoding="utf-8")
                         self.assertIn("FIRST_PROMPT_TEMPLATE.md)", guide)

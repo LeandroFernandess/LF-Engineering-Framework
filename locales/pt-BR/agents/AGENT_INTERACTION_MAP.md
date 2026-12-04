@@ -18,6 +18,11 @@ Este documento não define a configuração individual dos agentes.
 
 A configuração individual pertence ao diretório de cada agente.
 
+Orchestrator é um papel de coordenação, não um agente separado obrigatório. O
+assistente ativo pode assumi-lo quando não houver orquestrador dedicado; consulte
+as regras de seleção em `knowledge/REGISTRY.md`. O diagrama não autoriza, por si
+só, delegação nem instalação de ferramentas.
+
 ---
 
 # Pipeline de agentes
@@ -65,10 +70,10 @@ Agente Documentation & Technical Writer
 Agente Tech Lead
     │
     ▼
-Agente Engineering Knowledge Extractor
+Validação manual / Entrega
     │
     ▼
-Entrega
+Agente Engineering Knowledge Extractor (opcional após entrega)
 ```
 
 ---
@@ -90,9 +95,10 @@ Entrega
 
 | Agent | Verbo principal | Responsabilidade central |
 | --- | --- | --- |
+| Engineering Manager Agent | Classificar | Classificar demanda, escopo, riscos e prontidão para orquestração. |
 | Prompt Architect Agent | Refinar | Transformar ideias brutas em contexto de engenharia estruturado. |
 | Product Owner Agent | Definir | Transformar necessidades de negócio em PRD e requisitos de produto. |
-| Design System Analyst Agent | Analisar | Transformar referências visuais em documentação de engenharia estruturada. |
+| Design System Analyst Agent | Analisar | Documentar referências visuais ou uma proposta de direção inicial explicitamente solicitada. |
 | Software Architect Agent | Projetar | Transformar requisitos em arquitetura técnica. |
 | Sprint Planner Agent | Planejar | Transformar arquitetura em sprints executáveis. |
 | Implementation / selected CLI | Construir | Implementar o escopo aprovado da Sprint. |
@@ -154,8 +160,7 @@ Handoff esperado:
 * critérios de aceite;
 * escopo do produto;
 * roadmap;
-* rotas críticas, perfis-alvo e requisitos de experiência quando o projeto tiver
-  interface web ou visual.
+* jornadas críticas, ambientes-alvo e requisitos de experiência para interfaces visuais; inclua rotas e perfis críticos para superfícies web.
 
 ---
 
@@ -195,8 +200,7 @@ Handoff esperado:
 * documentação de padrões de interação;
 * tokens de design;
 * considerações de acessibilidade;
-* estados responsivos, contratos de assets/fontes e elementos LCP candidatos
-  quando o projeto tiver interface web ou visual;
+* estados pertinentes, acessibilidade e contratos visuais para interfaces visuais; inclua estados responsivos, assets e candidatos a LCP para superfícies web;
 * considerações de implementação frontend.
 
 Quando não existirem referências visuais nem solicitação explícita de direção
@@ -303,13 +307,14 @@ Handoff esperado:
 
 ## Tech Lead → Engineering Knowledge Extractor
 
-O agente Tech Lead deve fornecer o contexto completo do projeto para extração de
-conhecimento.
+Quando a extração opcional pós-entrega for solicitada ou estiver no escopo
+aprovado, o Tech Lead fornece o contexto aplicável disponível após a aprovação
+da entrega e a validação manual. Registre evidências ausentes sem inventá-las.
 
 Handoff esperado:
 
 * relatório de governança;
-* todos os artefatos do projeto (PRD, DESIGN, ARCHITECTURE, SPRINTS);
+* artefatos aplicáveis disponíveis do projeto (PRD, DESIGN, ARCHITECTURE, SPRINTS);
 * código-fonte;
 * REVIEW.md;
 * relatório de QA;

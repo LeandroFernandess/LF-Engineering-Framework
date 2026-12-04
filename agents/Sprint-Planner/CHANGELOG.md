@@ -10,6 +10,12 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Aligned the canonical sprint-plan output and schema with the approval checkpoint.
+
+- Made the example sprint sequence conditional on actual scope and dependencies, while keeping validation continuous.
+
+- Clarified conditional `PROJECT_BRIEF.md` inputs and their recorded approved alternative.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

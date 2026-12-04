@@ -79,7 +79,7 @@ Code Reviewer Agent
 
 The agent expects:
 
-- PROJECT_BRIEF.md
+- PROJECT_BRIEF.md when applicable, or the recorded approved requirements source
 - PRD.md
 - Technical constraints
 - Approved technology stack

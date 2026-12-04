@@ -184,7 +184,7 @@ Low
 
 Mandatory
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 
@@ -199,7 +199,7 @@ Recommended
 
 # Knowledge Consumption Priority
 
-1. PROJECT_BRIEF.md
+1. PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 
 2. PRD.md
 

@@ -10,6 +10,12 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Clarified planned versus implemented behavior and the canonical ADR fields.
+
+- Clarified conditional `PROJECT_BRIEF.md` inputs and their recorded approved alternative.
+
+- Added conditional design-performance and motion guidance for applicable documentation.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

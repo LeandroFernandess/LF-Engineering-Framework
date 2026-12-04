@@ -93,8 +93,7 @@ Estrutura
 
 Entregáveis típicos incluem:
 
-* SPRINT-01.md;
-* SPRINT-02.md;
+* `docs/SPRINTS.md`;
 * relatório de planejamento de Sprint;
 * backlog da Sprint;
 * análise de dependências;

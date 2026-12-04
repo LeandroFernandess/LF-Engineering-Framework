@@ -1,6 +1,6 @@
 # Knowledge de engenharia LF
 
-Baseline publicada do Framework: 1.5.0
+Baseline publicada do Framework: 1.6.0
 Status: Biblioteca estável com manutenção pós-tag; versões dos módulos são independentes.
 Responsável: Leandro Fernandes
 
@@ -11,23 +11,18 @@ Responsável: Leandro Fernandes
 O LF Engineering Knowledge é a camada oficial de conhecimento orientada a IA
 do LF Engineering System.
 
-Seu objetivo é transformar os conceitos, princípios, padrões e processos
-definidos no LF Engineering Framework em conhecimento estruturado, modular e
-reutilizável, otimizado para agentes de IA.
-
-O Framework permanece como fonte única da verdade.
-
-O Knowledge nunca substitui o Framework.
-
-Em vez disso, reorganiza e estrutura seu conteúdo para consumo eficiente por IA.
+Ele fornece orientações estruturadas, modulares e reutilizáveis para pessoas e
+agentes de IA. O Knowledge faz parte do conjunto canônico do Framework, junto
+com agentes, workflows, protocolos e schemas. O antigo manuscrito não é uma
+autoridade operacional separada.
 
 ---
 
 # Filosofia
 
-O Framework ensina.
+O Framework fornece orientações canônicas.
 
-O Knowledge instrui.
+O Knowledge organiza orientações por domínio.
 
 Os Agents executam.
 
@@ -63,10 +58,10 @@ O Framework é sempre a fonte autorizada.
 # Fluxo do conhecimento
 
 ```text
-LF Engineering Framework
+Solicitação do projeto e orientações aplicáveis do Framework
             │
             ▼
-LF Engineering Knowledge
+Módulos de Knowledge aplicáveis
             │
             ▼
 Agentes de engenharia de IA
@@ -133,13 +128,9 @@ Todo módulo segue o mesmo ciclo de vida:
 
 # Fonte da verdade
 
-O LF Engineering Framework é a única fonte oficial de conhecimento de
-engenharia.
-
-Os módulos de Knowledge derivam do Framework.
-
-Nenhuma decisão de engenharia deve se originar exclusivamente dentro do
-Knowledge.
+O conjunto canônico do Framework é a fonte da verdade para suas orientações.
+Os módulos de Knowledge fazem parte desse conjunto. As decisões de projeto usam
+as orientações aplicáveis e são registradas nos próprios registros de decisão do projeto.
 
 ---
 
@@ -157,7 +148,7 @@ Os módulos necessários para cada agente estão documentados no diretório
 
 # Versionamento
 
-Os módulos de Knowledge evoluem independentemente do Framework.
+As versões dos módulos de Knowledge evoluem independentemente da versão de release do Framework.
 
 Toda atualização significativa deve incluir:
 
@@ -172,7 +163,7 @@ Toda atualização significativa deve incluir:
 
 Antes de modificar qualquer módulo:
 
-- verifique a seção correspondente do Framework;
+- verifique as orientações canônicas relacionadas do Framework;
 - confira os módulos relacionados;
 - evite informação duplicada;
 - preserve a consistência;
@@ -193,6 +184,7 @@ knowledge/
 ├── ENGINEERING_DECISIONS.md
 ├── ENGINEERING_STANDARDS.md
 ├── ENGINEERING_QUALITY.md
+├── ENGINEERING_DESIGN_PERFORMANCE.md
 ├── ENGINEERING_MOTION_DESIGN.md
 ├── ENGINEERING_AI_COLLABORATION.md
 ├── ENGINEERING_AGENT_GUIDELINES.md

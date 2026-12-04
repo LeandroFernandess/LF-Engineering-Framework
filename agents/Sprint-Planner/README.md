@@ -40,7 +40,7 @@ Every sprint should have a clear objective, explicit scope and measurable comple
 * Define expected deliverables.
 * Identify execution risks.
 * Optimize engineering workflow.
-* Plan measurable performance baselines, budgets and mobile/desktop validation tasks for web or visual projects.
+* Plan measurable performance criteria and evidence for visual projects, including separate mobile/desktop validation for web surfaces.
 
 ---
 
@@ -77,7 +77,7 @@ Code Reviewer Agent
 
 The agent expects:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * Technical constraints
@@ -89,8 +89,7 @@ The agent expects:
 
 Typical deliverables:
 
-* SPRINT-01.md
-* SPRINT-02.md
+* `docs/SPRINTS.md`
 * Sprint Backlog
 * Dependency Analysis
 * Implementation Roadmap

@@ -15,8 +15,8 @@ Supported languages:
 The canonical EN-US source is authored in root `agents/`, `knowledge/`,
 `workflows/`, `protocols/`, `schemas/` and `PROJECT_TEMPLATE/`. Stable agents,
 workflows, protocols, schemas and Knowledge modules have PT-BR mirrors. The conditional
-`ENGINEERING_MOTION_DESIGN` module and its mirror are post-tag maintenance and do
-not change the published `v1.3.0` baseline. The four approved optional
+`ENGINEERING_MOTION_DESIGN` module and its mirror are present in published release
+`v1.6.0`; see the changelog for subsequent checkout changes. The four approved optional
 supplemental modules also have PT-BR mirrors in the current checkout and are
 validated as a separate group; they remain outside the mandatory dependency
 graph and agent knowledge. Their approval does not authorize external-tool

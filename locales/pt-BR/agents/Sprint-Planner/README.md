@@ -47,8 +47,7 @@ mensuráveis.
 * Definir entregáveis esperados.
 * Identificar riscos de execução.
 * Otimizar o workflow de engenharia.
-* Planejar baselines e orçamentos de performance mensuráveis e tarefas de
-  validação mobile/desktop para projetos web ou visuais.
+* Planejar critérios e evidências de performance mensuráveis para projetos visuais, incluindo validação mobile/desktop separada para superfícies web.
 
 ---
 
@@ -85,7 +84,7 @@ Code Reviewer Agent
 
 O agente espera:
 
-* PROJECT_BRIEF.md;
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`;
 * PRD.md;
 * ARCHITECTURE.md;
 * restrições técnicas;
@@ -97,8 +96,7 @@ O agente espera:
 
 Entregáveis típicos:
 
-* SPRINT-01.md;
-* SPRINT-02.md;
+* `docs/SPRINTS.md`;
 * backlog da Sprint;
 * análise de dependências;
 * roadmap de implementação;

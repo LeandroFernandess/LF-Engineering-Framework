@@ -179,7 +179,7 @@ Whenever uncertainty exists, the uncertainty must be explicitly documented.
 
 A successful refinement is one that:
 
-- Eliminates ambiguity.
+- Resolves material ambiguity or records it as an open question.
 - Produces complete engineering context.
 - Enables Product Definition.
 - Enables Architecture.

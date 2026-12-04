@@ -160,9 +160,7 @@
 
 ## Contrato de performance do design
 
-<!-- Condicional para projetos web ou visuais. Registre composição mobile/desktop,
-rotas críticas, estados de carregamento, candidatos a LCP, contratos de assets e
-fontes, orçamentos, movimento reduzido e restrições de acessibilidade. -->
+<!-- Condicional para projetos visuais. Para web, registre composição mobile/desktop, rotas, LCP, assets e orçamentos. Para interfaces visuais não web, registre jornadas, estados, acessibilidade e critérios específicos pertinentes; marque campos exclusivos de navegador como não aplicáveis. -->
 
 | Item | Mobile | Desktop | Evidência ou decisão |
 |---|---|---|---|

@@ -186,7 +186,7 @@ When available, the Product Owner Agent should prioritize:
 
 Mandatory
 
-* PROJECT_BRIEF.md
+* Approved structured product context: `PROJECT_BRIEF.md` when applicable, or the approved requirements source recorded in `.ai/decisions.md`.
 
 Recommended
 
@@ -204,7 +204,7 @@ Recommended
 Recommended order:
 
 1. Business Context
-2. PROJECT_BRIEF.md
+2. PROJECT_BRIEF.md when applicable, or the recorded approved requirements source
 3. ENGINEERING_FOUNDATIONS
 4. ENGINEERING_WORKFLOW
 5. ENGINEERING_ARTIFACTS

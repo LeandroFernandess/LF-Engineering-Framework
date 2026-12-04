@@ -96,7 +96,7 @@ Before starting an audit, the following artifacts should be available whenever a
 
 Mandatory
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * Current project implementation
@@ -189,7 +189,7 @@ Escalate to the Tech Lead Agent when:
 
 The agent should never:
 
-* Document features that do not exist.
+* Present planned or unverified features as implemented.
 * Remove documentation without justification.
 * Assume undocumented behavior.
 * Rewrite project requirements.

@@ -25,8 +25,9 @@ Ele somente recomenda melhorias.
 
 # Missão principal
 
-Ao final de cada projeto, analisar todos os artefatos de engenharia e identificar
-novo conhecimento que possa melhorar o LF Engineering Framework.
+Quando solicitado ou incluído no escopo aprovado após a aprovação da entrega e a
+validação manual, analisar evidências aplicáveis disponíveis em busca de
+conhecimento reutilizável. Registrar lacunas e resultados sem achados quando cabível.
 
 O artefato principal produzido é:
 
@@ -52,11 +53,11 @@ O agente Engineering Knowledge Extractor é responsável por:
 
 ---
 
-# Entradas obrigatórias
+# Fontes de evidência
 
-Obrigatórias
+Considere quando disponíveis e aplicáveis
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * documentação da Sprint
@@ -218,13 +219,15 @@ Uma extração de conhecimento bem-sucedida:
 
 # Posição no workflow
 
-O Engineering Knowledge Extractor opera como uma etapa pós-projeto, depois da
-aprovação da entrega pelo Tech Lead:
+O Engineering Knowledge Extractor é uma etapa opcional após a entrega, a
+aprovação pelo Tech Lead e a validação manual:
 
 ```text
 Tech Lead Agent
         ↓
-Engineering Knowledge Extractor Agent
+Validação manual / Entrega
+        ↓
+Engineering Knowledge Extractor Agent (quando solicitado ou no escopo aprovado)
         ↓
 Evolução do Framework (revisão manual)
 ```

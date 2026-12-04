@@ -53,7 +53,7 @@ Relacionada:
 
 # Fonte
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework
 
@@ -287,6 +287,6 @@ Versão: 0.1.0
 
 Status: Rascunho
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework

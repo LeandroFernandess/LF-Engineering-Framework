@@ -45,9 +45,8 @@ python3 /path/to/LF-Engineering-Framework/docs/security-audit/gerar_relatorio.py
 
 The output defaults to `<project>/docs/security-audit/relatorio-auditoria-seguranca.pdf`
 and is overwritten on each run. This is a local, preliminary static inspection,
-not a complete QA-Security audit. The checked-in 2026-10-19 PDF is historical
-evidence retained in the first public snapshot; it is not a current audit and no
-predecessor tag was imported. A local run generates a current report.
+not a complete QA-Security audit. The checked-in PDF was generated in a test run and is not audit evidence.
+A local run generates a new preliminary report for the selected project.
 
 ## Covered scenarios
 
@@ -82,7 +81,8 @@ predecessor tag was imported. A local run generates a current report.
   authorize external-tool installation or integration.
 - Framework boundary rejection through directory symlinks/junctions, including
   nested linked directories that could redirect template writes outside the
-  selected target.
+  selected target. Boundary tests provide a valid adapter and check the specific
+  rejection reason, rather than accepting an unrelated setup error.
 - Dynamic inspector uses current project data, overwrites prior output, redacts
   credential-shaped values, reports documentation/state indicators and rejects
   symlinked paths.
@@ -93,7 +93,10 @@ predecessor tag was imported. A local run generates a current report.
 Release archive generation is not exercised by these local validators. The
 release workflow runs `scripts/package-release.sh` only after the exact tagged
 commit passes the cross-platform CI matrix; the packaging script requires a
-clean checkout.
+clean checkout. The Python suite also exercises the release packager in a
+temporary Git repository on POSIX and verifies that ignored local files do not
+enter any of its eight archives and recomputes their SHA-256 checksums; this
+isolated test does not publish a release.
 
 GitHub Actions repeats the validation on Ubuntu, macOS and Windows for every
 push and pull request. The public `main` branch requires pull requests and the
@@ -127,6 +130,19 @@ anchors outside fenced code. Literal template paths are not treated as links:
 they refer to generated projects or the external library. External URLs are not
 fetched. READMEs have different structures per language; their links and review
 are checked without requiring heading parity.
+
+The installer-package test extracts all six platform/language archives and checks
+their local Markdown links and anchors. It also checks the version-pinned PT-BR
+changelog and ADR URLs in EN-US packages against paths in the source checkout;
+it does not fetch those URLs or prove that a prospective tag is published.
+Package bootstraps run only on their native test platform. For a release, build
+all archives from the clean candidate commit, check manifests and checksums,
+and verify the published versioned URLs after the tag is available.
+
+Despite their `.tsv` names, `scripts/translation-pairs.tsv` and
+`scripts/public-document-pairs.tsv` contain `source|translation` rows;
+`scripts/i18n/setup.tsv` uses tab-separated fields. Preserve those formats when
+updating the inventories.
 
 `locales/translation-review.json` records reviewed-pair hashes. After changing
 one, compare source and translation, record renewed review and update the SHA-256

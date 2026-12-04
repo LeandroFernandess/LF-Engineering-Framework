@@ -79,7 +79,7 @@ Todos os agentes de engenharia
 
 O agente espera, quando aplicável:
 
-* PROJECT_BRIEF.md;
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`;
 * PRD.md;
 * ARCHITECTURE.md;
 * documentação da Sprint;

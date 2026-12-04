@@ -119,6 +119,21 @@ Alta
 
 ---
 
+# Módulos condicionais
+
+## ENGINEERING_DESIGN_PERFORMANCE
+
+Em trabalho web ou visual, consulte o módulo para manter perfis, orçamentos e
+evidências documentados alinhados à implementação e ao relatório de performance.
+
+## ENGINEERING_MOTION_DESIGN
+
+Quando movimento ou um simulador visual interativo orientado por modelo
+explicitamente solicitado estiver no escopo, consulte as orientações condicionais
+ao documentar suas evidências e limitações. Caso contrário, ignore o módulo.
+
+---
+
 # Módulos opcionais
 
 ## ENGINEERING_QUALITY
@@ -176,13 +191,13 @@ Quando disponíveis, o agente Documentation deve priorizar:
 
 Obrigatórios
 
-* PROJECT_BRIEF.md
 * PRD.md
 * ARCHITECTURE.md
 * README.md
 
 Recomendados
 
+* PROJECT_BRIEF.md quando aplicável, ou a fonte registrada dos requisitos aprovados
 * CHANGELOG.md
 * ADRs
 * documentação da Sprint
@@ -220,7 +235,7 @@ O agente Documentation nunca deve:
 * modificar princípios de engenharia aprovados;
 * contradizer o LF Engineering Framework;
 * ignorar artefatos do projeto;
-* produzir documentação sem suporte na implementação.
+* apresentar comportamento planejado ou não verificado como implementado; distinga-o de requisitos e propostas documentados.
 
 Quando inconsistências forem identificadas, elas devem ser reportadas, não
 corrigidas silenciosamente.
