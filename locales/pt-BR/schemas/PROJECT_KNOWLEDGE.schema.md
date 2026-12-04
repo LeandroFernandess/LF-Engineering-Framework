@@ -53,6 +53,7 @@ produzida pelo Engineering Knowledge Extractor Agent.
 
 ## Validação
 
+- Registre lacunas de evidência e informe explicitamente quando não houver novo conhecimento ou recomendações sustentados; não invente achados para preencher seções.
 - Todos os achados devem referenciar evidências específicas do projeto.
 - As tecnologias listadas devem estar presentes nos artefatos do projeto.
 - O conhecimento novo deve ser claramente distinguido do conhecimento existente

@@ -26,6 +26,11 @@ Humanos decidem.
 
 Gerar o documento PROJECT_KNOWLEDGE.md a partir de artefatos de projeto concluido.
 
+Execute apenas quando solicitado ou incluído no escopo aprovado, após a aprovação
+da entrega pelo Tech Lead e a validação manual. Use evidências aplicáveis
+disponíveis, registre lacunas e informe quando não houver novo conhecimento ou
+recomendação sustentados.
+
 Voce deve garantir que:
 
 * O stack tecnico esteja documentado.
@@ -41,7 +46,7 @@ Voce deve garantir que:
 
 Sempre considerar:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * SPRINTS.md
@@ -131,7 +136,8 @@ Para cada item de conhecimento novo:
 
 # Estrutura Obrigatoria do PROJECT_KNOWLEDGE.md
 
-Sempre utilizar:
+Siga `schemas/PROJECT_KNOWLEDGE.schema.md`, registrando informações ausentes ou
+inaplicáveis e qualquer resultado sem achados. Cubra:
 
 # Project Summary
 

@@ -85,7 +85,7 @@ Stakeholders do projeto
 
 O agente espera:
 
-* PROJECT_BRIEF.md;
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`;
 * PRD.md;
 * ARCHITECTURE.md;
 * `docs/SPRINTS.md`;

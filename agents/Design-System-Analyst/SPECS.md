@@ -133,7 +133,7 @@ Extract:
 
 ### Design and performance contract
 
-When a web or visual interface exists, document in `DESIGN.md`:
+For web surfaces, document in `DESIGN.md` when applicable. For non-web visual interfaces, record applicable journeys, accessibility, states and project-specific evidence instead of browser-only fields:
 
 * critical routes/templates and representative journeys;
 * mobile and desktop composition, content-driven breakpoints and loading, empty, success, error and high-volume states;
@@ -149,7 +149,9 @@ The contract guides implementation; it does not replace measurement under `proto
 
 # Required DESIGN.md Structure
 
-Always use:
+Follow `schemas/DESIGN.schema.md`, including direction source and status,
+baseline and page-specific overrides, and its conditional-section rules. Cover
+the following details when applicable:
 
 # Visual Identity
 
@@ -222,7 +224,7 @@ Always document:
 - Font family
 - Sizes
 - Weights
-- Hierarchy (H1, H2, H3, body, caption)
+- Hierarchy (H1–H6, body, caption)
 - Line height
 - Letter spacing
 

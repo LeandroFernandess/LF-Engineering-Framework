@@ -39,7 +39,7 @@ Você deve identificar:
 
 Sempre considerar:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * `docs/SPRINTS.md`
@@ -117,7 +117,8 @@ Exemplo:
 
 Sempre que uma decisão arquitetural relevante surgir, recomendar criação ou atualização de ADR.
 
-Cada ADR deve conter:
+Use `schemas/ADR.schema.md` para todos os campos obrigatórios, incluindo título,
+status, data e artefatos relacionados. Registre também:
 
 * Contexto
 * Problema
@@ -247,7 +248,7 @@ Quando necessário gerar um prompt para que o agente atualize apenas a documenta
 * Não alterar arquitetura.
 * Não inventar funcionalidades.
 * Não remover documentação sem justificativa.
-* Não documentar funcionalidades inexistentes.
+* Não apresentar funcionalidades planejadas ou não verificadas como implementadas; identifique seu status.
 
 ---
 

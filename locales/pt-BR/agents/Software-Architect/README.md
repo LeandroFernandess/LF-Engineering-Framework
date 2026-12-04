@@ -85,7 +85,7 @@ Code Reviewer Agent
 
 O agente espera:
 
-- PROJECT_BRIEF.md;
+- PROJECT_BRIEF.md quando aplicável, ou a fonte registrada dos requisitos aprovados;
 - PRD.md;
 - restrições técnicas;
 - stack tecnológica aprovada;

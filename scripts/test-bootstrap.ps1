@@ -311,7 +311,7 @@ try {
 
   $invalidLanguageBlocked = $false
   try {
-    & $bootstrap -FrameworkPath $FrameworkPath -TargetPath (Join-Path $testRoot "invalid-language") -Language xx-XX -DryRun *> $null
+    & $bootstrap -FrameworkPath $FrameworkPath -TargetPath (Join-Path $testRoot "invalid-language") -Language xx-XX -Adapter codex -DryRun *> $null
   } catch {
     $invalidLanguageBlocked = $true
   }
@@ -328,9 +328,9 @@ try {
   $insideFramework = Join-Path $FrameworkPath "inside"
   $boundaryBlocked = $false
   try {
-    & $bootstrap -FrameworkPath $FrameworkPath -TargetPath $insideFramework -DryRun *> $null
+    & $bootstrap -FrameworkPath $FrameworkPath -TargetPath $insideFramework -Adapter codex -DryRun *> $null
   } catch {
-    $boundaryBlocked = $true
+    $boundaryBlocked = $_.Exception.Message -match 'target project must be outside the Framework directory'
   }
   Assert-True $boundaryBlocked "Framework boundary protection failed"
 
@@ -340,9 +340,9 @@ try {
     $linkedTarget = Join-Path $frameworkLink "inside"
     $linkedTargetBlocked = $false
     try {
-      & $bootstrap -FrameworkPath $FrameworkPath -TargetPath $linkedTarget -DryRun *> $null
+      & $bootstrap -FrameworkPath $FrameworkPath -TargetPath $linkedTarget -Adapter codex -DryRun *> $null
     } catch {
-      $linkedTargetBlocked = $true
+      $linkedTargetBlocked = $_.Exception.Message -match 'target project must be outside the Framework directory'
     }
     Assert-True $linkedTargetBlocked "Framework boundary allowed a target through a directory link"
 
@@ -352,9 +352,9 @@ try {
     if ($aliasCreated) {
       $aliasBoundaryBlocked = $false
       try {
-        & $bootstrap -FrameworkPath $frameworkAlias -TargetPath $frameworkAliasTarget -DryRun *> $null
+        & $bootstrap -FrameworkPath $frameworkAlias -TargetPath $frameworkAliasTarget -Adapter codex -DryRun *> $null
       } catch {
-        $aliasBoundaryBlocked = $true
+        $aliasBoundaryBlocked = $_.Exception.Message -match 'target project must be outside the Framework directory'
       }
       Assert-True $aliasBoundaryBlocked "Framework boundary allowed a target when FrameworkPath was a link"
     }
@@ -372,9 +372,9 @@ try {
   if ($targetDocsLinkCreated) {
     $nestedLinkBlocked = $false
     try {
-      & $bootstrap -FrameworkPath $FrameworkPath -TargetPath $symlinkProject -Apply *> $null
+      & $bootstrap -FrameworkPath $FrameworkPath -TargetPath $symlinkProject -Adapter codex -Apply *> $null
     } catch {
-      $nestedLinkBlocked = $true
+      $nestedLinkBlocked = $_.Exception.Message -match 'Refusing to write through a linked target directory'
     }
     Assert-True $nestedLinkBlocked "Bootstrap followed a linked directory inside the target project"
 

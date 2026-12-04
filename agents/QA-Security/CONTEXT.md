@@ -82,7 +82,7 @@ The Quality Assurance & Security Agent is responsible for:
 
 # Required Inputs
 
-Mandatory
+Mandatory for delivery validation; the separate technical-debt audit uses its own workflow inputs
 
 - PRD.md
 - ARCHITECTURE.md
@@ -91,7 +91,7 @@ Mandatory
 
 Recommended
 
-- PROJECT_BRIEF.md
+- PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 - CHANGELOG.md
 - Documentation
 - Developer observations

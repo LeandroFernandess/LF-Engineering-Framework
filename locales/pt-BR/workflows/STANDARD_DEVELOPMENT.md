@@ -20,12 +20,13 @@ documentada e pronta para entrega.
    direção inicial sem referências e a registra em `DESIGN.md` como `Proposed`,
    aguardando aprovação. Ignore a etapa quando nenhuma condição se aplicar.
     Usar somente a paleta padrão do LF não aciona esta etapa opcional do analista.
-6. Em projetos web ou visuais, use
+6. Em projetos web, use
    `knowledge/ENGINEERING_DESIGN_PERFORMANCE.md` para definir rotas críticas,
    perfis mobile/desktop, estados responsivos, candidatos a LCP e metas de
    experiência. Product Owner é responsável pelos requisitos de produto; Design
    System Analyst contribui para `DESIGN.md` quando houver referências ou uma
    direção inicial tiver sido solicitada explicitamente.
+   Para interfaces visuais não web, defina jornadas, critérios e evidências específicas do projeto usando o protocolo de performance.
    Quando houver movimento ou um simulador visual interativo orientado por
    modelo explicitamente solicitado no escopo, use
    `knowledge/ENGINEERING_MOTION_DESIGN.md` para as orientações condicionais
@@ -58,8 +59,9 @@ documentada e pronta para entrega.
     os sincroniza com os resultados de revisão e QA.
 14. Tech Lead toma as decisões finais de engenharia e avalia a entrega usando
     evidências mobile e desktop separadas quando aplicável.
-15. Engineering Knowledge Extractor analisa o projeto concluído e produz
-    `PROJECT_KNOWLEDGE.md`.
+15. Após aprovação da entrega e validação manual, use opcionalmente Engineering
+    Knowledge Extractor para produzir `PROJECT_KNOWLEDGE.md` quando solicitado ou
+    incluído no escopo aprovado. Isso não é gate de entrega.
 
 ## Arquivos obrigatórios do projeto
 
@@ -83,7 +85,7 @@ documentada e pronta para entrega.
   do projeto.
 - Exija que cada plano não trivial identifique arquivos afetados, testes,
   critérios de aceite, riscos e não objetivos explícitos.
-- Em projetos web ou visuais, exija cobertura de rotas/perfis, evidência de
+- Em projetos web, exija cobertura de rotas/perfis, evidência de
   build de produção, orçamentos de performance e decisão de aceite mobile/desktop
   separada.
 - Trate afirmações desconhecidas ou não verificadas como questões abertas, não

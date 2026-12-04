@@ -61,7 +61,7 @@ Relacionadas:
 
 # Fonte
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework
 
@@ -106,6 +106,10 @@ Melhorias potenciais podem surgir de:
 ---
 
 # Workflow de melhoria
+
+Em projetos clientes, registre evidências e recomendações nos arquivos do
+projeto; não modifique o Framework externo. Uma mudança no Framework exige
+revisão e autorização separadas do mantenedor. A publicação depende de autorização explícita.
 
 Identificar
 
@@ -248,6 +252,6 @@ Versão: 0.1.0
 
 Status: Rascunho
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework

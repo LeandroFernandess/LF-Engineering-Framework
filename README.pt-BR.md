@@ -100,6 +100,11 @@ O guia detalhado de configuração
 manual e automação continua em
 [START_PROJECTS](locales/pt-BR/public-docs/START_PROJECTS.md).
 
+O instalador usa a release publicada mais recente, cujo conteúdo pode ser
+diferente deste checkout. A release `v1.6.0` inclui seis skills de projeto;
+este checkout tem nove, incluindo três listadas em `Não lançado` no changelog.
+Consulte as notas da versão que será instalada.
+
 O assistente não exige runtime Node.js ou Python. `--no-animation` e
 `--no-color` (PowerShell: `-NoAnimation` e `-NoColor`) selecionam uma
 apresentação estática, e `NO_COLOR` desativa as cores. Os comandos nativos
@@ -109,7 +114,7 @@ dry-run por padrão e mantêm a saída técnica em inglês.
 O `.gitignore` gerado exclui `.ai/state/`; projetos existentes preservam seu
 `.gitignore` e devem adotar essa regra manualmente, se desejado.
 
-O bootstrap também copia os guias localizados `START_PROJECTS.md` e
+O bootstrap deste checkout também copia os guias localizados `START_PROJECTS.md` e
 `FIRST_PROMPT_TEMPLATE.md` para a raiz do projeto e instala nove skills:
 `lf-project-onboarding`, `lf-project-planning`, `lf-approved-implementation`,
 `lf-delivery-review`, `lf-design`, `lf-diagram-design`, `lf-security-review`, `lf-system-design-learning` e `lf-web-performance`. Claude as recebe em `.claude/skills/`; Codex, Gemini e
@@ -126,8 +131,9 @@ recusa operar dentro do próprio Framework. Conflitos em arquivos de instrução
 configuração exigem revisão manual. A implementação deve ocorrer somente no
 projeto cliente.
 
-Para projetos web ou visuais, a validação de performance e acessibilidade é
-condicional, com evidências mobile e desktop separadas.
+Para projetos visuais, a validação de performance e acessibilidade é condicional.
+Em superfícies web, mantenha evidências mobile e desktop separadas; em interfaces
+visuais não web, registre evidências específicas conforme o protocolo.
 Quando houver movimento ou um simulador visual interativo orientado por modelo
 explicitamente solicitado, use as orientações condicionais; nenhuma biblioteca
 de animação, pipeline 3D ou simulador é padrão do Framework.

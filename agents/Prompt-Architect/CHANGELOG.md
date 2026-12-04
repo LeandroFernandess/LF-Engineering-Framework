@@ -10,6 +10,8 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Aligned missing critical requirements, assumptions and unresolved ambiguity across the specification and context.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

@@ -16,6 +16,8 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Aligned design structure and conditional sections with the schema, and corrected the optional post-delivery extraction sequence.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

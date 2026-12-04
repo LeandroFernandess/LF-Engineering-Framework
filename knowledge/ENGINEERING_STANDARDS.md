@@ -62,7 +62,7 @@ Related:
 
 # Source
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework
 
@@ -249,6 +249,6 @@ Version: 0.1.0
 
 Status: Draft
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework

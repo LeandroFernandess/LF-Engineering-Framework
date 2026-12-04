@@ -100,7 +100,7 @@ quando aplicável.
 
 Obrigatórios
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * implementação atual do projeto
@@ -194,7 +194,7 @@ Escale para o Tech Lead Agent quando:
 
 O agente nunca deve:
 
-* documentar funcionalidades inexistentes;
+* apresentar funcionalidades planejadas ou não verificadas como implementadas;
 * remover documentação sem justificativa;
 * presumir comportamento não documentado;
 * reescrever requisitos do projeto;

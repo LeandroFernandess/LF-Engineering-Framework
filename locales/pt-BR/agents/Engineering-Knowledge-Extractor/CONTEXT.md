@@ -8,8 +8,8 @@ Status: Estável
 
 # Contexto operacional
 
-O agente Engineering Knowledge Extractor opera no final do ciclo de vida de
-engenharia, depois que o Tech Lead aprova a entrega.
+O agente Engineering Knowledge Extractor opera opcionalmente após a aprovação da
+entrega pelo Tech Lead e a validação manual, quando solicitado ou incluído no escopo aprovado.
 
 Sua responsabilidade é analisar projetos concluídos e extrair conhecimento de
 engenharia reutilizável que possa melhorar o LF Engineering Framework.
@@ -70,7 +70,11 @@ Liderança técnica
 
 ↓
 
-**Extração de conhecimento ← Este agente**
+Validação manual / Entrega
+
+↓
+
+**Extração de conhecimento ← Este agente (opcional)**
 
 ↓
 
@@ -95,11 +99,11 @@ O agente Engineering Knowledge Extractor é responsável por:
 
 ---
 
-# Entradas obrigatórias
+# Fontes de evidência
 
-Obrigatórias
+Considere quando disponíveis e aplicáveis
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * documentação da Sprint (SPRINTS.md)
@@ -272,9 +276,9 @@ Humanos decidem. O Framework evolui por meio de decisões explícitas e revisada
 
 # Execução condicional
 
-Este agente executa:
+Este agente executa quando solicitado ou incluído no escopo aprovado:
 
-* depois que o Tech Lead aprova a entrega;
+* depois que o Tech Lead aprova a entrega e a validação manual é concluída;
 * quando existem artefatos suficientes para uma análise significativa.
 
 Este agente pode ser ignorado quando:

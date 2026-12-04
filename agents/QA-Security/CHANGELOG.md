@@ -10,6 +10,12 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Distinguished the delivery validation report and inputs from the separate technical-debt audit.
+
+- Clarified conditional `PROJECT_BRIEF.md` inputs and their recorded approved alternative.
+
+- Clarified that a separate technical-debt assessment is scoped, read-only and does not require a preceding sprint review.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

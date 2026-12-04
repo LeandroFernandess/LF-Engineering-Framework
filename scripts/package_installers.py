@@ -34,6 +34,7 @@ CORE_FILES = (
     "docs/FRAMEWORK_MAP.svg",
     "docs/AI_AGENT_EXPLAINER_PT-BR.md",
     "docs/AI_AGENT_EXPLAINER_EN-US.md",
+    "docs/security-audit/gerar_relatorio.py",
     "docs/visual",
     "docs/reference/LF_DESIGN_PERFORMANCE_GUIDE.md",
     "docs/reference/palettes/lf-default-palette.css",
@@ -45,9 +46,11 @@ CORE_FILES = (
     "PROJECT_TEMPLATE", *CORE_DIRECTORIES[1:],
 )
 LOCALIZED_PUBLIC_DOCS = {
-    "GET_STARTED.md": "locales/pt-BR/public-docs/GET_STARTED.md",
-    "FIRST_PROMPT_TEMPLATE.md": "locales/pt-BR/public-docs/FIRST_PROMPT_TEMPLATE.md",
-    "START_PROJECTS.en-US.md": "locales/pt-BR/public-docs/START_PROJECTS.md",
+    "GET_STARTED.md": ("locales/pt-BR/public-docs/GET_STARTED.md", "locales/pt-BR/public-docs/GET_STARTED.md"),
+    "FIRST_PROMPT_TEMPLATE.md": ("locales/pt-BR/public-docs/FIRST_PROMPT_TEMPLATE.md", "locales/pt-BR/public-docs/FIRST_PROMPT_TEMPLATE.md"),
+    "START_PROJECTS.en-US.md": ("locales/pt-BR/public-docs/START_PROJECTS.md", "locales/pt-BR/public-docs/START_PROJECTS.md"),
+    "CHANGELOG.md": ("locales/pt-BR/public-docs/CHANGELOG.md", "locales/pt-BR/public-docs/CHANGELOG.md"),
+    "docs/ADR.md": ("../locales/pt-BR/docs/ADR.md", "locales/pt-BR/docs/ADR.md"),
 }
 
 
@@ -108,16 +111,17 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def copy_package_file(source: Path, destination: Path, version: str, language: str) -> None:
+def copy_package_file(source: Path, destination: Path, relative: Path, version: str, language: str) -> None:
     shutil.copy2(source, destination)
     if language != "en-US":
         return
-    localized_path = LOCALIZED_PUBLIC_DOCS.get(source.name)
-    if localized_path is None:
+    localized_link = LOCALIZED_PUBLIC_DOCS.get(relative.as_posix())
+    if localized_link is None:
         return
+    original_link, localized_path = localized_link
     content = destination.read_text(encoding="utf-8")
     localized_url = f"{REPOSITORY_URL}/blob/{version}/{localized_path}"
-    content = content.replace(f"]({localized_path})", f"]({localized_url})")
+    content = content.replace(f"]({original_link})", f"]({localized_url})")
     destination.write_text(content, encoding="utf-8")
 
 
@@ -142,7 +146,7 @@ def build_archive(root: Path, output: Path, version: str, platform: str, languag
             relative = source.relative_to(root)
             destination = staging / relative
             destination.parent.mkdir(parents=True, exist_ok=True)
-            copy_package_file(source, destination, tag, language)
+            copy_package_file(source, destination, relative, tag, language)
 
         manifest = {
             "format_version": 1,

@@ -643,7 +643,7 @@ def build_document(inspection: Inspection) -> Document:
         "[ ] Segredos, permissões e estado local foram revisados sem copiar valores sensíveis para o relatório.",
         "[ ] Fluxos de autenticação/autorização, efeitos externos e workflows de IA foram testados quando aplicáveis.",
         "[ ] Interfaces foram validadas manualmente e com evidências mobile/desktop quando aplicável.",
-        "[ ] Nenhum arquivo foi removido ou alterado automaticamente pelo inspetor.",
+        "[ ] Nenhum arquivo do projeto, exceto o PDF de saída escolhido, foi removido ou alterado automaticamente pelo inspetor.",
     ]:
         document.bullet(item)
     document.paragraph("Conclusão: este relatório é uma coleta dinâmica e limitada de evidências locais. A decisão técnica final pertence ao QA-Security e ao responsável pelo projeto.")

@@ -60,7 +60,7 @@ Related:
 
 # Source
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework 1.3.0; post-tag maintenance
 
@@ -189,7 +189,9 @@ High
 
 Rule 02
 
-Templates provide structure, not mandatory content.
+Templates provide structure, not invented project facts. Applicable schema
+requirements remain mandatory; identify unavailable information and justified
+non-applicability explicitly.
 
 Type
 
@@ -311,6 +313,6 @@ Version: 0.2.0
 
 Status: Draft
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework 1.3.0; post-tag maintenance

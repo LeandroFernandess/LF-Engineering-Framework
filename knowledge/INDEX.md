@@ -18,16 +18,17 @@ Each module represents a specific engineering domain.
 
 Modules should be consumed according to the responsibilities of each AI Agent.
 
-The LF Engineering Framework remains the single source of truth.
-
-Knowledge modules are optimized representations of the Framework intended for AI consumption.
+The LF Engineering Framework is the current canonical collection of `agents/`,
+`knowledge/`, `workflows/`, `protocols/` and `schemas/`. Knowledge modules are
+part of that collection and provide domain guidance for human and AI use. The
+superseded historical manuscript is not a separate operational authority.
 
 ---
 
 # Knowledge Flow
 
 ```text
-LF Engineering Framework
+Project request and applicable context
         ↓
 LF Engineering Knowledge
         ↓
@@ -72,6 +73,11 @@ Approval does not authorize installation or activation of external tools.
 ---
 
 # Dependency Graph
+
+The sequence below is a suggested reading order, not a complete dependency graph:
+an arrow does not make the preceding module a prerequisite. Consult each module's
+declared dependencies and the selected agent's `KNOWLEDGE.md`; skip conditional
+modules when their applicability conditions are not met.
 
 ENGINEERING_FOUNDATIONS
 
@@ -131,12 +137,12 @@ dependency to the mandatory Knowledge flow or a workflow phase.
 
 # Knowledge Principles
 
-* The Framework is the only source of truth.
-* Knowledge modules derive from the Framework.
+* The canonical Framework collection is the source of truth for Framework guidance.
+* Knowledge modules are canonical Framework guidance, alongside agents, workflows, protocols and schemas.
 * Modules should not duplicate information.
 * Every module has a single responsibility.
 * Knowledge is optimized for AI consumption.
-* Human-readable explanations belong to the Framework.
+* Guidance should be understandable by both people and AI agents.
 
 ---
 

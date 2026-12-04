@@ -90,10 +90,11 @@ prévia antes de perguntar se deve aplicar as mudanças. Responda `s` em Portugu
 (Brasil) ou `y` em inglês; a resposta padrão é não. Arquivos existentes do
 projeto são preservados.
 
-Para uma interface estática, acrescente `-NoAnimation -NoColor` depois do
-caminho do script:
+Para uma interface estática, use este bloco no lugar do bloco de execução
+anterior, após baixar o inicializador:
 
 ```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 try { & $installer -NoAnimation -NoColor } finally { Remove-Item -LiteralPath $installer -Force -ErrorAction SilentlyContinue }
 ```
 

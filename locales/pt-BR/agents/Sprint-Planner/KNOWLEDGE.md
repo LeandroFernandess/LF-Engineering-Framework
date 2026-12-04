@@ -193,7 +193,7 @@ Baixa
 
 Obrigatórios
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 
@@ -208,7 +208,7 @@ Recomendados
 
 # Prioridade de consumo do Knowledge
 
-1. PROJECT_BRIEF.md
+1. PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 
 2. PRD.md
 

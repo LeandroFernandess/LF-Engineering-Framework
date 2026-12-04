@@ -23,7 +23,10 @@ independent-comprehension work.
 
 Approval of this module does not make its recommendations Framework rules,
 workflow gates, mandatory agent instructions or required artifacts. Each such
-change requires a separate human decision.
+change requires a separate human decision. The gap analysis and proposed agent
+mapping below reflect the evaluation baseline and may differ from current
+canonical guidance. The subsequent pilot and its limited results are recorded in
+`docs/evaluations/ELEPHANT_GOLDFISH_MOTION_DESIGN_2026-11-01.md`.
 
 ---
 

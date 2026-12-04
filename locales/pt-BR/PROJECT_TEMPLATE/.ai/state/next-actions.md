@@ -6,7 +6,7 @@
 
 ## Responsável
 
-Prompt Architect.
+Engineering Manager.
 
 ## Dependências
 

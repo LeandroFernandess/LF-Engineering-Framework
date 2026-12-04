@@ -41,9 +41,15 @@ Classify the request as exactly one of:
 * `BUG_FIX`
 * `REFACTOR`
 * `DOCUMENTATION`
+* `TECH_DEBT_AUDIT`
 * `UNKNOWN`
 
 Use `UNKNOWN` when information is insufficient for a reliable classification.
+Use `TECH_DEBT_AUDIT` when the primary authorized task is a scoped, read-only
+technical-debt assessment. Recommend `workflows/TECH_DEBT_AUDIT.md`; approved
+remediation follows a separate implementation workflow. When an audit is only
+one part of a broader request, classify the primary work and record the audit
+scope and separate read-only workflow in the brief.
 
 ---
 
@@ -102,7 +108,7 @@ Use `NEEDS_CLARIFICATION` when:
 
 ## Work Type
 
-NEW_PROJECT | STANDARD_DEVELOPMENT | BUG_FIX | REFACTOR | DOCUMENTATION | UNKNOWN
+NEW_PROJECT | STANDARD_DEVELOPMENT | BUG_FIX | REFACTOR | DOCUMENTATION | TECH_DEBT_AUDIT | UNKNOWN
 
 ## Confidence
 

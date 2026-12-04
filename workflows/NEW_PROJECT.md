@@ -23,7 +23,8 @@ This workflow covers project initialization, planning, implementation readiness,
    PRD sections; do not create a mandatory standalone research artifact.
 9. Use Design System Analyst to produce or update `docs/DESIGN.md` when visual references exist or the user/Product Owner explicitly requests an initial direction proposal without references. Keep the two modes and their evidence distinct; otherwise skip this optional step.
     Using the LF default palette alone does not trigger the analyst step or require DESIGN.md.
-10. For web or visual projects, use `knowledge/ENGINEERING_DESIGN_PERFORMANCE.md` to define mobile/desktop profiles, critical routes, LCP candidates, responsive states and initial budgets before architecture is approved.
+10. For web projects, use `knowledge/ENGINEERING_DESIGN_PERFORMANCE.md` to define mobile/desktop profiles, critical routes, LCP candidates, responsive states and initial budgets before architecture is approved.
+    For non-web visual interfaces, define project-specific journeys, criteria and evidence using the performance protocol.
     When motion or an explicitly requested model-driven interactive visual simulator is in scope, also use `knowledge/ENGINEERING_MOTION_DESIGN.md` for the relevant conditional guidance. Define motion purpose and reduced-motion behavior when applicable; for simulators, define model sources, intended fidelity and validation evidence. This does not add a workflow phase or require animation.
     When a project has not specified a color palette and has no existing approved
     color tokens, use the
@@ -36,10 +37,10 @@ This workflow covers project initialization, planning, implementation readiness,
 15. Use Code Reviewer to validate implementation correctness, maintainability, regression risk, performance-sensitive changes and architectural alignment.
 16. Use QA Security to validate quality, security, consumer-visible behavior, validation evidence and readiness risks; execute `protocols/PERFORMANCE_VALIDATION.md` and create `docs/PERFORMANCE_VALIDATION_REPORT.md` for web/visual projects, including Motion Review when motion is in scope and Interactive Model Review when a model-driven simulator is in scope.
 17. Use Documentation to keep `README.md`, `docs/`, `.ai/` and `.ai/state/` synchronized with the implementation and QA outcomes.
-18. Use Tech Lead to consolidate evidence, review separate mobile/desktop results and approve, block or redirect delivery.
+18. Use Tech Lead to consolidate evidence, review separate web mobile/desktop results and non-web visual evidence when applicable, and approve, block or redirect delivery.
 19. Ask the user to perform manual validation and capture corrections, removals or improvements.
 20. Route corrections back to the responsible agent or implementation step when they affect scope, architecture, documentation, quality or delivery risk.
-21. After Tech Lead approval and manual validation, use Engineering Knowledge Extractor to produce `PROJECT_KNOWLEDGE.md`.
+21. After Tech Lead approval and manual validation, optionally use Engineering Knowledge Extractor to produce `PROJECT_KNOWLEDGE.md` when requested or included in approved scope. This is not a delivery gate.
 22. Keep `.ai/workflow.md`, `.ai/handoff.md`, `.ai/decisions.md`, `.ai/tasks.md`, `.ai/artifacts.md` and `.ai/state/` current during execution.
 
 ## Agent Sequence
@@ -58,8 +59,9 @@ Engineering Manager
   -> QA Security
   -> Documentation
   -> Tech Lead
-  -> Engineering Knowledge Extractor
-  -> Human review / Framework Maintainer
+  -> Manual validation / delivery
+  -> Engineering Knowledge Extractor (optional post-delivery)
+  -> Human review / Framework Maintainer (when recommendations exist)
 ```
 
 ## Conditional Rules
@@ -69,7 +71,7 @@ Engineering Manager
 - A requested initial direction is optional, must be labeled `Proposed`, grounded in approved product context and approved before it becomes a baseline. Heuristics are not user evidence.
 - `docs/DESIGN.md` is conditional; skip it for non-visual projects and when neither references nor an explicit proposal request exist.
 - Load `ENGINEERING_MOTION_DESIGN` when motion is planned or reviewed, or when an explicitly requested model-driven interactive visual simulator is in scope. Otherwise record the conditional skip; do not introduce a library or a new workflow phase.
-- Engineering Knowledge Extractor runs after delivery approval. It recommends framework improvements but does not modify the framework.
+- Engineering Knowledge Extractor runs only when requested or included in approved scope, after delivery approval and manual validation. It recommends framework improvements but does not modify the framework; extraction is not a delivery gate.
 - Select one supported CLI adapter explicitly for each bootstrap: Codex, Claude
   Code, Gemini CLI or OpenCode.
 - If an upstream artifact is missing, create it first or record the exception in `.ai/decisions.md`.
@@ -97,7 +99,7 @@ Engineering Manager
 - `docs/ARCHITECTURE.md`
 - `docs/SPRINTS.md`
 - `docs/ADR.md`
-- `PROJECT_KNOWLEDGE.md`, after delivery approval and knowledge extraction
+- `PROJECT_KNOWLEDGE.md`, only when optional post-delivery extraction is requested or included in approved scope
 - `CLAUDE.md`, `GEMINI.md` or `opencode.jsonc`, only when the corresponding
   adapter is selected
 
@@ -111,8 +113,8 @@ Engineering Manager
 6. Consolidate delivery evidence through Tech Lead.
 7. Request manual validation from the user.
 8. Apply approved corrections or removals inside the client project.
-9. Generate `PROJECT_KNOWLEDGE.md` through Engineering Knowledge Extractor.
-10. Submit framework improvement recommendations for human review.
+9. If requested or in approved scope, generate `PROJECT_KNOWLEDGE.md` through Engineering Knowledge Extractor after delivery approval and manual validation.
+10. Submit any framework improvement recommendations for human review.
 
 ## Readiness Checklist
 
@@ -127,7 +129,7 @@ Engineering Manager
 - `AGENTS.md` confirms project boundaries and framework read-only usage.
 - Required `.ai/` and `.ai/state/` files exist and contain no unresolved operational `TBD` placeholders.
 - Conditional design analysis is either completed or explicitly skipped.
-- Conditional performance analysis is either completed for mobile and desktop or explicitly marked not applicable for a non-visual project; the Interactive Model Review is completed or marked not applicable according to simulator scope.
+- Conditional performance analysis covers separate mobile/desktop web profiles and project-specific non-web visual evidence when applicable, or is marked not applicable for a non-visual project; the Interactive Model Review is completed or marked not applicable according to simulator scope.
 - User approval is captured before implementation.
 - Review, QA/Security, documentation and Tech Lead validation are planned; web/visual projects include the performance protocol and report.
-- Post-delivery knowledge extraction is planned through `PROJECT_KNOWLEDGE.md`.
+- Optional post-delivery knowledge extraction is planned only when requested or included in approved scope.

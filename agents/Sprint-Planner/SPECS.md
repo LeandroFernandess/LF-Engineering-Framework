@@ -42,7 +42,7 @@ Each sprint must be:
 
 Always consider:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 
@@ -87,7 +87,7 @@ Ensure each sprint has:
 * A bounded scope
 * A completion criterion
 
-When a sprint involves a web or visual interface, include verifiable tasks for:
+For non-web visual interfaces, plan project-specific measurements and acceptance evidence using the performance protocol. When a sprint involves a web interface, include verifiable tasks for:
 
 * a production-build baseline before late refinements;
 * critical routes and mobile/desktop profiles;
@@ -100,6 +100,10 @@ Use `knowledge/ENGINEERING_DESIGN_PERFORMANCE.md` and `protocols/PERFORMANCE_VAL
 ---
 
 # Required Structure
+
+Follow `schemas/SPRINT.schema.md`, including task fields, validation plan and
+handoff notes. Cover the following planning details as well, and obtain the
+required plan approval before implementation:
 
 # Sprint
 
@@ -129,7 +133,8 @@ Use `knowledge/ENGINEERING_DESIGN_PERFORMANCE.md` and `protocols/PERFORMANCE_VAL
 
 # Sprint Construction Rules
 
-Always follow:
+Use these categories only when relevant to the approved scope; order tasks by
+their actual dependencies rather than requiring every category:
 
 1. Infrastructure
 2. Foundation
@@ -143,6 +148,11 @@ Always follow:
 ---
 
 # Recommended Order
+
+The following is an illustrative example, not a mandatory eight-sprint plan.
+Database, authentication, integrations and UI apply only when required by the
+project. Validate each increment and use the test-first loop where supported;
+do not postpone all tests to Sprint 07.
 
 ## Sprint 01
 

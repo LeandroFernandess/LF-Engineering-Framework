@@ -35,12 +35,14 @@ Primary:
 * Software Architect Agent
 * Code Reviewer Agent
 * Tech Lead Agent
+* Engineering Knowledge Extractor Agent
 
 Secondary:
 
 * Product Owner Agent
 * QA & Security Agent
 * Prompt Architect Agent
+* Sprint Planner Agent
 
 ---
 
@@ -60,7 +62,7 @@ Related:
 
 # Source
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework
 
@@ -121,7 +123,7 @@ Priority order:
 5. User Experience
 6. Implementation Elegance
 
-Higher priorities must never be sacrificed to optimize lower priorities without explicit justification.
+Higher priorities must never be sacrificed to optimize lower priorities, consistent with `ENGINEERING_FOUNDATIONS`.
 
 ---
 
@@ -257,6 +259,6 @@ Version: 0.1.0
 
 Status: Draft
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework

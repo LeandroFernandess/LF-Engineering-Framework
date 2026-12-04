@@ -52,6 +52,7 @@ Canonical structure for project knowledge extraction documentation produced by t
 
 ## Validation
 
+- Record evidence gaps and state explicitly when no new knowledge or recommendations are supported; do not invent findings to fill sections.
 - All findings must reference specific project evidence.
 - Technologies listed must be present in project artifacts.
 - New knowledge must be clearly distinguished from existing Framework knowledge.

@@ -8,7 +8,10 @@ Fonte: `docs/ADR.md`
 
 Baseline pública: `v1.5.0`. Os ADRs 001 a 018 são mantidos como decisões
 históricas do repositório privado predecessor; referências às suas releases são
-contexto de arquivo, e nenhuma tag Git predecessora foi importada.
+contexto de arquivo, e nenhuma tag Git predecessora foi importada. As referências
+históricas ao adapter `generic` como padrão foram substituídas pelo ADR-025. O
+PDF de segurança versionado foi gerado em uma execução de teste e não é
+evidência de auditoria; as referências abaixo permanecem históricas.
 
 ## Índice de ADRs
 
@@ -18,14 +21,14 @@ contexto de arquivo, e nenhuma tag Git predecessora foi importada.
 | ADR-002 | Gate de design e performance mobile/desktop | Aceita | 2026-10-18 |
 | ADR-003 | Limpeza da superfície pública do Framework | Aceita | 2026-10-18 |
 | ADR-004 | Adoção segura de projetos existentes | Aceita | 2026-10-18 |
-| ADR-005 | Distribuição neutra, multilíngue e por adapters | Aceita | 2026-10-19 |
+| ADR-005 | Distribuição neutra, multilíngue e por adapters | Aceita (adapter padrão substituído pelo ADR-025) | 2026-10-19 |
 | ADR-006 | Adoção seletiva de práticas de qualidade e pesquisa com usuários | Aceita (parcialmente substituída) | 2026-10-29 |
 | ADR-007 | Retirada do módulo suplementar proposto de pesquisa com usuários | Aceita | 2026-10-31 |
 | ADR-008 | Adoção seletiva de práticas de direção visual | Aceita | 2026-10-31 |
 | ADR-009 | Adoção seletiva de controles de workflow de IA, autorização e APIs | Aceita | 2026-10-31 |
 | ADR-010 | Especificações de agentes neutras e alinhamento da publicação | Aceita | 2026-10-31 |
-| ADR-011 | Integração opcional e somente leitura do GitHub MCP no OpenCode | Aceita | 2026-11-01 |
-| ADR-012 | Escopo de tradução e classificação de referências públicas | Aceita (parcialmente substituída pelos ADR-014 e ADR-016) | 2026-11-01 |
+| ADR-011 | Integração opcional e somente leitura do GitHub MCP no OpenCode | Substituída pelo ADR-023 | 2026-11-01 |
+| ADR-012 | Escopo de tradução e classificação de referências públicas | Aceita (parcialmente substituída pelos ADR-014, ADR-016 e ADR-024) | 2026-11-01 |
 | ADR-013 | Adoção seletiva de motion design e validação visual | Aceita | 2026-11-01 |
 | ADR-014 | Adoção opcional dos quatro módulos suplementares | Aceita | 2026-11-01 |
 | ADR-015 | Organização da fonte EN-US e dos documentos PT-BR | Aceita (política de compatibilidade substituída pelo ADR-016) | 2026-11-01 |
@@ -35,14 +38,21 @@ contexto de arquivo, e nenhuma tag Git predecessora foi importada.
 | ADR-019 | Repositório público limpo e primeira release pública | Aceita | 2026-11-03 |
 | ADR-020 | Estado `.ai/state/` local e ignorado por padrão | Aceita | 2026-11-03 |
 | ADR-021 | Adoção seletiva de princípios de simulação interativa orientada por modelo | Aceita | 2026-11-04 |
-| ADR-022 | Assistente nativo bilíngue e rastreamento da revisão de traduções | Aceita | 2026-11-15 |
-| ADR-023 | Manter OpenCode no adapter opcional compartilhado | Aceita | 2026-11-19 |
+| ADR-022 | Assistente nativo bilíngue e rastreamento da revisão de traduções | Aceita (adapter padrão substituído pelo ADR-025) | 2026-11-15 |
+| ADR-023 | Manter OpenCode no adapter opcional compartilhado | Aceita (adapter padrão substituído pelo ADR-025) | 2026-11-19 |
 | ADR-024 | Pacotes de primeira execução por sistema e idioma | Aceita | 2026-11-19 |
 | ADR-025 | Exigir adapter de CLI nomeado | Aceita | 2026-11-19 |
-| ADR-026 | Guias locais e skills de encaminhamento para projetos | Aceita | 2026-11-19 |
+| ADR-026 | Guias locais e skills de encaminhamento para projetos | Aceita (referências instaladas substituídas pelo ADR-027) | 2026-11-19 |
 | ADR-027 | Referências ao Framework instaladas sem dependência da máquina | Aceita | 2026-11-20 |
 | ADR-028 | Adotar a paleta padrão do LF para interfaces visuais | Aceita | 2026-11-22 |
 | ADR-029 | Skills de design e revisão de segurança | Aceita | 2026-11-25 |
+| ADR-030 | Skill de desempenho web baseada em evidências | Aceita | 2026-12-02 |
+| ADR-031 | Skill para aprendizado de system design | Aceita | 2026-12-02 |
+| ADR-032 | Skill geral de design de diagramas | Aceita | 2026-12-02 |
+| ADR-033 | Orientação contextual de referências de design web | Aceita | 2026-12-02 |
+| ADR-034 | Orientação condicional para cenas com alto custo | Aceita | 2026-12-02 |
+| ADR-035 | Esclarecer orquestração e artefatos condicionais | Aceita | 2026-12-03 |
+| ADR-036 | Aplicabilidade de performance e inspeção contextual de segurança | Aceita | 2026-12-04 |
 
 ## Registros
 
@@ -208,7 +218,7 @@ Projetos novos mantêm um bootstrap reproduzível e não destrutivo. Projetos ex
 
 ### Status
 
-Aceita
+Aceita; o adapter padrão `generic` foi substituído pelo ADR-025.
 
 ### Data
 
@@ -489,7 +499,7 @@ O comportamento dos agentes pode ser implementado por qualquer harness ou CLI co
 
 ### Status
 
-Aceita
+Substituída pelo ADR-023; preservada como contexto histórico da decisão.
 
 ### Data
 
@@ -536,8 +546,8 @@ Abrir o Framework no OpenCode não inicia Docker nem autoriza o GitHub, a menos 
 ### Status
 
 Aceita; o status de adoção dos módulos suplementares foi substituído pelo
-ADR-014, e a decisão de manter o playbook legado foi substituída pelo ADR-016.
-Seu escopo de tradução e os limites contra inclusão no grafo obrigatório e no
+ADR-014, a decisão de manter o playbook legado foi substituída pelo ADR-016,
+e a política de arquivo único foi substituída pelo ADR-024. Seu escopo de tradução e os limites contra inclusão no grafo obrigatório e no
 gate obrigatório de locale continuam vigentes.
 
 ### Data
@@ -1264,7 +1274,8 @@ manutenção pós-tag e não autoriza uma release.
 
 ### Status
 
-Aceito para implementação; nenhuma publicação de release autorizada.
+Aceito para implementação; o adapter padrão `generic` foi substituído pelo
+ADR-025. Esta decisão não autorizou publicação de release.
 
 ### Data
 
@@ -1325,8 +1336,8 @@ no macOS não comprova compatibilidade de ACL ou console no Windows.
 
 ## ADR-023 - Manter OpenCode no adapter opcional compartilhado
 
-Status: Aceito para implementação em 2026-11-15. Esta decisão não autoriza
-release ou publicação.
+Status: Aceito para implementação em 2026-11-15. O adapter padrão `generic`
+foi substituído pelo ADR-025. Esta decisão não autorizou release ou publicação.
 
 ### Contexto
 
@@ -1420,7 +1431,7 @@ idioma.
   o prompt de início e os guias de início e configuração no idioma selecionado,
   além da biblioteca necessária ao fluxo selecionado.
 - Substituir a restrição de empacotamento de um único arquivo-fonte completo da
-  ADR-015; manter a decisão histórica e o registro no changelog como contexto de
+  ADR-012; manter a decisão histórica e o registro no changelog como contexto de
   releases anteriores.
 - Verificar o asset selecionado pela entrada SHA-256 correspondente, recusar
   caminhos inseguros e itens de sistema de arquivos não suportados e validar o
@@ -1515,8 +1526,9 @@ existentes do projeto cliente.
 
 ### Status
 
-Aceito para implementação em 2026-11-19. Esta decisão não autoriza a publicação
-de uma release ou a criação de uma tag.
+Aceito para implementação em 2026-11-19. O ADR-027 substitui as referências
+instaladas por caminho local; ADRs posteriores adicionam skills às quatro originais.
+Esta decisão não autorizou publicação de release nem criação de tag.
 
 ### Data
 
@@ -1796,3 +1808,87 @@ Uma análise delimitada de portfólio interativo revelou considerações úteis 
 ### Consequências
 
 Equipes podem avaliar essas opções com traces e restrições reais sem acrescentar uma fase obrigatória. A fonte inspecionada, suas limitações e evidências estão em `docs/evaluations/TH1AGX_PORTFOLIO_2026-12-02.md`.
+
+## ADR-035 - Esclarecer orquestração e artefatos condicionais
+
+### Status
+
+Aceita para implementação.
+
+### Data
+
+2026-12-03
+
+### Contexto
+
+Uma auditoria encontrou responsabilidades ambíguas de orquestração, regras
+conflitantes para extração pós-entrega, dependência incondicional de brief e
+ausência de classificação explícita para a auditoria separada de dívida técnica.
+
+### Decisão
+
+Orchestrator é um papel de coordenação que o assistente ativo pode assumir sem
+criar agentes ou instalar ferramentas. Use `TECH_DEBT_AUDIT` para uma avaliação
+principal autorizada e somente leitura. Um PRD usa o brief quando aplicável ou
+uma fonte registrada de requisitos estruturados e aprovados. A extração de
+conhecimento é opcional quando solicitada ou incluída no escopo aprovado, após
+aprovação da entrega e validação manual; não é gate de entrega.
+
+### Alternativas consideradas
+
+Exigir um orquestrador dedicado, um brief em toda tarefa e extração de
+conhecimento como gate de entrega imporia responsabilidades ou artefatos sem
+considerar o escopo e as evidências disponíveis.
+
+### Consequências
+
+Manter alinhados workflows, contratos de clientes, registros de artefatos,
+instruções de agentes, traduções e verificações de projetos gerados. Preservar
+registros históricos, fronteiras dos clientes e separação entre avaliação e correção.
+
+### Artefatos relacionados
+
+`knowledge/REGISTRY.md`, `workflows/TECH_DEBT_AUDIT.md`, `workflows/NEW_PROJECT.md` e `PROJECT_TEMPLATE/.ai/contracts.md`.
+
+## ADR-036 - Aplicabilidade de performance e inspeção contextual de segurança
+
+### Status
+
+Aceita.
+
+### Data
+
+2026-12-04
+
+### Contexto
+
+Métricas de navegador aplicam-se às superfícies web; aplicativos nativos e
+interfaces de terminal precisam de evidências adequadas às próprias jornadas
+críticas.
+
+### Decisão
+
+Mantém-se o gate web e exigem-se critérios, medições e evidências
+específicos para superfícies visuais não web. Projetos mistos relatam cada
+superfície separadamente.
+
+O inspetor de segurança coleta evidências preliminares do projeto selecionado.
+A skill de revisão de segurança usa essas evidências e revisa controles
+aplicáveis no contexto do projeto; deve informar categorias não verificadas e
+limitações. O PDF versionado no Framework foi gerado em teste, não em auditoria.
+
+### Alternativas consideradas
+
+Aplicar métricas de navegador a toda superfície visual seria inaplicável a
+interfaces nativas e de terminal. Ignorar toda validação visual fora da web
+deixaria suas jornadas pertinentes sem evidências documentadas.
+
+### Consequências
+
+Manter alinhados protocolos, schemas, templates, instruções de agentes,
+traduções e pacotes instaladores. Não inferir aprovação de segurança a partir
+do inspetor nem inventar métricas de navegador para superfícies não web.
+
+### Artefatos relacionados
+
+`protocols/PERFORMANCE_VALIDATION.md`, `schemas/PERFORMANCE_VALIDATION_REPORT.schema.md`, `locales/pt-BR/project-skills/lf-security-review/SKILL.md` e `docs/security-audit/gerar_relatorio.py`.

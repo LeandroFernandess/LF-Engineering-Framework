@@ -10,6 +10,10 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Clarified the evaluated sprint, QA report input and conditional motion/model evidence for governance.
+
+- Clarified conditional `PROJECT_BRIEF.md` inputs and their recorded approved alternative.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

@@ -68,11 +68,11 @@ Tech Leadership
 
 ↓
 
-Knowledge Extraction
+Manual validation / Delivery
 
 ↓
 
-Delivery
+Knowledge Extraction (optional post-delivery)
 
 ---
 

@@ -54,7 +54,7 @@ Relacionadas:
 
 # Fonte
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework
 
@@ -85,8 +85,8 @@ Os agentes nunca devem exceder suas responsabilidades definidas.
 Todo agente de IA deve:
 
 * respeitar o LF Engineering Framework;
-* consumir somente os módulos de Knowledge necessários;
-* produzir saídas determinísticas e consistentes;
+* consumir os módulos de Knowledge obrigatórios e opcionais aplicáveis sem carregar orientações não relacionadas;
+* produzir saídas rastreáveis e consistentes;
 * explicar o raciocínio técnico quando apropriado;
 * preservar a qualidade de engenharia.
 
@@ -180,7 +180,7 @@ Crítica
 
 Regra 03
 
-Consuma somente os módulos de Knowledge necessários.
+Consuma os módulos de Knowledge obrigatórios e opcionais aplicáveis sem carregar orientações não relacionadas.
 
 Tipo
 
@@ -269,10 +269,10 @@ ENGINEERING_WORKFLOW
 
 # Versionamento
 
-Versão: 0.1.0
+Versão: 0.2.0
 
 Status: Rascunho
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework

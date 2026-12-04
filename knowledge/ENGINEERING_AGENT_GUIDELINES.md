@@ -51,7 +51,7 @@ Related:
 
 # Source
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework
 
@@ -82,8 +82,8 @@ Agents should never exceed their defined responsibilities.
 Every AI Agent must:
 
 * Respect the LF Engineering Framework.
-* Consume only the required Knowledge modules.
-* Produce deterministic and consistent outputs.
+* Consume required and applicable optional Knowledge modules without loading unrelated guidance.
+* Produce traceable and consistent outputs.
 * Explain technical reasoning when appropriate.
 * Preserve engineering quality.
 
@@ -169,7 +169,7 @@ Critical
 
 Rule 03
 
-Consume only the required Knowledge modules.
+Consume required and applicable optional Knowledge modules without loading unrelated guidance.
 
 Type
 
@@ -257,10 +257,10 @@ ENGINEERING_WORKFLOW
 
 # Versioning
 
-Version: 0.1.0
+Version: 0.2.0
 
 Status: Draft
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework

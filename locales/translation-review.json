@@ -1,20 +1,20 @@
 {
-  "review_date": "2026-12-02",
-  "source_baseline": "Working tree: resource-heavy scene guidance",
+  "review_date": "2026-12-03",
+  "source_baseline": "Working tree: documentation audit and conditional workflow alignment",
   "reviewed_pairs": [
     {
       "source": "CHANGELOG.md",
       "translation": "locales/pt-BR/public-docs/CHANGELOG.md",
-      "source_sha256": "9c620bea3a365da7ce56377ebcd07be4bc9c1ce58c037e5bf1b1af8c0c36541d",
-      "translation_sha256": "5d93f4ab855271b6fee3ea05658e8cbfe4d754b7323e871fbe83065a8b4f30b2",
-      "scope": "Unreleased bilingual installers, versioned machine-independent source records, localized guides, owned project skills and delivery boundaries compared with PT-BR. Release v1.6.0 heading or package availability wording compared. Published v1.6.0 references and current maintenance wording compared. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared. Framework navigation map changelog entry compared. Research reference organization entry compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared. Resource-heavy scene scheduling, recovery and handoff changes compared. AI agent explainer changelog entry compared. Interactive diagram redesign changelog entry compared. Progressive scenes and replay wording compared. Map package and English explainer availability compared."
+      "source_sha256": "9688c4261a859cb93987e36c610c5774bb2725941d8d625f81e202b7124f7db9",
+      "translation_sha256": "5cbc3a6e40630ce6fd0d180bb0b07be100d0720663127cdd6334cf9ae6832659",
+      "scope": "Unreleased bilingual installers, versioned machine-independent source records, localized guides, owned project skills and delivery boundaries compared with PT-BR. Release v1.6.0 heading or package availability wording compared. Published v1.6.0 references and current maintenance wording compared. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared. Framework navigation map changelog entry compared. Research reference organization entry compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared. Resource-heavy scene scheduling, recovery and handoff changes compared. AI agent explainer changelog entry compared. Interactive diagram redesign changelog entry compared. Progressive scenes and replay wording compared. Map package and English explainer availability compared. Compared the new unreleased package navigation and documentation clarification entry, plus the current PT-BR release baseline header. Compared the new audit corrections, ADR index entries and ADR-035 decision in both languages. Compared the illustrative sprint-sequencing entry. Compared the initial agent state and schema-aligned starter sections where applicable. Compared the contribution-validation checklist update in both languages. Compared the high-risk escalation and authorization wording in both languages. Compared the handling of missing critical requirements and unresolved ambiguity in both languages. Compared PRD schema and provisional delivery sequencing guidance in both languages. Compared design schema coverage and optional post-delivery extraction order in both languages. Compared optional post-delivery execution, available evidence and no-findings guidance in both languages. Compared architecture schema and approved design input guidance in both languages. Compared canonical sprint output, schema guidance and approval checkpoint in both languages. Compared review handoff, conditional design and user feedback in both languages. Compared delivery audit output and separate technical-debt inputs in both languages. Compared planned versus implemented status and canonical ADR guidance in both languages. Compared evaluated sprint, QA input and conditional motion/model evidence in both languages. Compared generated-project design status and architectural dependency rationale in both languages. Compared canonical collection, traceability and guidance reuse in both languages. Compared Knowledge map, canonical guidance flow and version wording in both languages. Compared applicable Knowledge consumption, traceable output and version footer in both languages. Compared Foundations consumers and Framework/project authority boundary in both languages. Compared decision priority rule and consumers in both languages. Compared applicability matrix outcomes and control-gap classification in both languages. Compared Portuguese design applicability and task status terminology against source and schemas. Compared conditional simulator routing in both languages. Compared alternative Windows command and client contract and release skill context where applicable. Compared locale index published baseline correction in both changelogs. Compared intake and conditional design responsibilities in both languages. Compared bootstrap language default and predecessor release context in both languages. Compared conditional lifecycle, design artifacts, documented exceptions and publishing authorization in both languages. Compared project boundaries, publication authorization and template/schema requirements where applicable. Compared conditional routing and Knowledge reading order clarification in both languages. Compared predecessor release context and current checkout skill description in both languages. Compared TBT/INP wording and optional knowledge extraction handoff in both languages. Compared the optional Graphify query surface clarification in both languages. Compared the historical performance-reference clarification entry in both languages. Compared the historical AGF workspace and task-state qualification in both languages. Compared the historical RTK environment and workspace qualification in both languages. Compared the evaluation baseline and subsequent pilot-result reference in both languages. Compared current correction entries and restored the historical version-pinning and ADR-012 details in PT-BR. Compared ADR-011 supersession by ADR-023 in both languages. Compared ADR supersession and corrected the packaging decision reference in both languages. Compared release packaging from the committed snapshot and the isolated POSIX regression test in both languages. Compared the inspector output-overwrite clarification in both languages. Compared the retained PDF timestamp and the unverified relation to the earlier audit in both languages. Compared the boundary test correction and expected rejection reason in both languages. Compared the SVG label compatibility note in both changelogs. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable."
     },
     {
       "source": "CONTRIBUTING.md",
       "translation": "locales/pt-BR/public-docs/CONTRIBUTING.md",
-      "scope": "Contribution steps, review expectations, repository boundaries and maintainer references compared.",
-      "source_sha256": "76969f65c2252dbc76c662813c6939219f5ce3f30e6e656763f8ebff70b7d6e2",
-      "translation_sha256": "c515d9ad14cb4655f5d3e516e70de070942e1962be7af1ff9b0b3df02518c228"
+      "scope": "Contribution steps, review expectations, repository boundaries and maintainer references compared. Compared the contribution-validation checklist update in both languages.",
+      "source_sha256": "84db25ffcbfa1cbb0e5d1692b2dd5f7fe14f2ced0ed5bebce2333acf760e670a",
+      "translation_sha256": "105905bd8dea9d5a400d0005f8c3b91e2e605da26024213066c35f12fb2262cd"
     },
     {
       "source": "FIRST_PROMPT_TEMPLATE.md",
@@ -26,30 +26,30 @@
     {
       "source": "GET_STARTED.md",
       "translation": "locales/pt-BR/public-docs/GET_STARTED.md",
-      "scope": "Current setup guidance: required named integration choices, no implicit selection and installer navigation compared section by section. Release v1.6.0 heading or package availability wording compared.",
-      "source_sha256": "dfced1e71682a59d954b96b9f4eccab3d2de4aa0df3ba7e1d0b2743341b2e29f",
-      "translation_sha256": "422a3c7a06bde7856c01fc33cae89683ad61f18ea5de6f4c952f526ca14cdf2a"
+      "scope": "Current setup guidance: required named integration choices, no implicit selection and installer navigation compared section by section. Release v1.6.0 heading or package availability wording compared. Compared alternative Windows command and client contract and release skill context where applicable.",
+      "source_sha256": "0886a3b73bb3506cf9334fbf77329542da068b82cd32fc6d734692de70727913",
+      "translation_sha256": "2a91ce82b5618c0f51e763b0cee2706714eaf06879934a209b2d5342e790bf67"
     },
     {
       "source": "OVERVIEW.md",
       "translation": "locales/pt-BR/public-docs/OVERVIEW.md",
-      "scope": "Current adapter behavior and named choices compared with PT-BR; historical release records remain unchanged. Published v1.6.0 references and current maintenance wording compared.",
-      "source_sha256": "65cfa4d02eae434d0cd482c5060ab42ff956c3454ead9d0762f072698fcb611f",
-      "translation_sha256": "61715f6d29bba201fa0263bbcaa935be581a70a7488e285a475c8b603778b0b9"
+      "scope": "Current adapter behavior and named choices compared with PT-BR; historical release records remain unchanged. Published v1.6.0 references and current maintenance wording compared. Compared the changed orchestration, optional post-delivery extraction and conditional brief context where present. Compared bootstrap language default and predecessor release context in both languages. Compared the retained PDF timestamp and the unverified relation to the earlier audit in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "d9dc34c222f98643372579b7d0693dbe216f82d0a7690332d3ff1499cc102578",
+      "translation_sha256": "34bdabf28a3ceca13df027c2a16440909177a10b65342535dc1e5ff47aa45fb0"
     },
     {
       "source": "PROJECT_TEMPLATE/.ai/artifacts.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/.ai/artifacts.md",
-      "scope": "Template responsibilities, required content, state transitions, identifiers and operational boundaries compared.",
-      "source_sha256": "740d53b22fa191c3e9235f0e87a2f200e3eb6fbed2346e6017274fbc97165dc0",
-      "translation_sha256": "6b76c12fc862941011982cc496f22811a864cd3f5bd97a5af3d2248e0a0364b0"
+      "scope": "Template responsibilities, required content, state transitions, identifiers and operational boundaries compared. Compared the changed conditional artifact status and active-assistant orchestration wording where present. Compared generated-project design status and architectural dependency rationale in both languages.",
+      "source_sha256": "821cdebab65dae89fc7c16b64770fad7f9ea0340716b323bc090b1b1be7bf065",
+      "translation_sha256": "664a4320e8cd5622bc9db97a48bac71737a15c4087d43392e07451bbf25c7521"
     },
     {
       "source": "PROJECT_TEMPLATE/.ai/contracts.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/.ai/contracts.md",
-      "scope": "Upstream prerequisites, permitted exceptions, required artifacts, ownership boundaries and artifact identifiers compared.",
-      "source_sha256": "718f8f8b8e0789a377f160f1105ad8faadb6e93c07cf355ab566bc6fa53184c5",
-      "translation_sha256": "1220720c76425ea5490fbd302d9b56d587b106ac0844723da8f493bd8a656a70"
+      "scope": "Upstream prerequisites, permitted exceptions, required artifacts, ownership boundaries and artifact identifiers compared. Compared the changed orchestration, optional post-delivery extraction and conditional brief context where present. Compared generated-project design status and architectural dependency rationale in both languages. Compared applicability of web and non-web visual evidence in project contracts and readiness.",
+      "source_sha256": "13b7b08fb8250c71d8c27fbcb4f1f0b539281dd7b1374ed0f68407f51e922b90",
+      "translation_sha256": "fd81999026ac89982e327a6c34a1c700d9633b6692dddba05003b6eaffdf8a2e"
     },
     {
       "source": "PROJECT_TEMPLATE/.ai/decisions.md",
@@ -68,9 +68,9 @@
     {
       "source": "PROJECT_TEMPLATE/.ai/state/current-agent.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/.ai/state/current-agent.md",
-      "scope": "State fields, status ownership, handoff timing, update rules and technical identifiers compared with the PT-BR template.",
-      "source_sha256": "6d85507faf7894ce9f8a94ba48553a0e76e4171d70e8edb29a2f7dd7e8f9509e",
-      "translation_sha256": "f0de373130883ee52b3f25dc616ed8162858680e4ff742611f6be23e1043c06c"
+      "scope": "State fields, status ownership, handoff timing, update rules and technical identifiers compared with the PT-BR template. Compared the initial agent state and schema-aligned starter sections where applicable.",
+      "source_sha256": "c1da43847497e375f88bfea647760d6149a5ab1248c6ba3a985113f931fb75a3",
+      "translation_sha256": "99ea0e7f395f5c2deb5dab1d4e327b2082550c81f18e8f28c58b1e11300f8d2b"
     },
     {
       "source": "PROJECT_TEMPLATE/.ai/state/current-phase.md",
@@ -82,9 +82,9 @@
     {
       "source": "PROJECT_TEMPLATE/.ai/state/next-actions.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/.ai/state/next-actions.md",
-      "scope": "State fields, status ownership, handoff timing, update rules and technical identifiers compared with the PT-BR template.",
-      "source_sha256": "673b96341e9af9a80ff936fb59221d9531eb955694c34bd5d42ab08610275f4c",
-      "translation_sha256": "9b3c27bd631ffdc7f08b34d48d8cea6a8c86d718a425e48a825193090b879ae4"
+      "scope": "State fields, status ownership, handoff timing, update rules and technical identifiers compared with the PT-BR template. Compared the initial agent state and schema-aligned starter sections where applicable.",
+      "source_sha256": "d7be657c4875bf1e33ea66d1a9c442013051a84931175b131b3963e0712901f7",
+      "translation_sha256": "772d1cf4ce3fb9529e855c4429152fc7172b9059771ad418adc0d48698427c8e"
     },
     {
       "source": "PROJECT_TEMPLATE/.ai/state/project-summary.md",
@@ -103,9 +103,9 @@
     {
       "source": "PROJECT_TEMPLATE/.ai/tasks.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/.ai/tasks.md",
-      "scope": "Template responsibilities, required content, state transitions, identifiers and operational boundaries compared.",
+      "scope": "Template responsibilities, required content, state transitions, identifiers and operational boundaries compared. Compared Portuguese design applicability and task status terminology against source and schemas.",
       "source_sha256": "1ac4746df9a523ff798fcb8726e41e51bcf72164ff1f8881a9ebc0298590d0a1",
-      "translation_sha256": "3e9b56677e5d2ad8d1bf1433bb0a9fe222b314347f550a02ecfc9222e611ed52"
+      "translation_sha256": "1e953a63b26a067281d0e3d4f50ad00c425500da0899c2008eab548c3420b21a"
     },
     {
       "source": "PROJECT_TEMPLATE/.ai/workflow.md",
@@ -117,23 +117,23 @@
     {
       "source": "PROJECT_TEMPLATE/AGENTS.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/AGENTS.md",
-      "scope": "Project operating rules, canonical Framework repository source, state updates, boundary rules and artifact-contract references compared.",
-      "source_sha256": "9f5e355cf1b6f133f4eeb3167ac6520007bf0875b8f553d007dd9171a0859558",
-      "translation_sha256": "c1865f5ad526ca220046e9166d00bbb60cdf6c1084b437df26bbc560b6e4c876"
+      "scope": "Project operating rules, canonical Framework repository source, state updates, boundary rules and artifact-contract references compared. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "771aabad98d529fa59fa344489eba305cd034bf989ea9f4da65c90f52b5a5a92",
+      "translation_sha256": "3460487b4e2f6b43e41f7b22643ec698ed73458b173ae7cedbfea591bb89b85d"
     },
     {
       "source": "PROJECT_TEMPLATE/LF_ENGINEERING.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/LF_ENGINEERING.md",
-      "scope": "Framework relationship, public source, authority boundaries, setup instructions and absence of a machine-specific checkout path compared.",
-      "source_sha256": "30aa037d34c96e96bad00745fe385fa4ac1a0dd2962cfd1315bcf19f63198996",
-      "translation_sha256": "2b4b1b05ed57b45550c9b69920e8c53cb8093049f25d483af965e79bd5a8a6d5"
+      "scope": "Framework relationship, public source, authority boundaries, setup instructions and absence of a machine-specific checkout path compared. Compared the changed conditional artifact status and active-assistant orchestration wording where present. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "00ed5ef886641ebd79a47edd1339faac7d264074011fec55dc5355fba0e55610",
+      "translation_sha256": "aecb8ca0eaea44b250648944a27f4c0f8cea5c54ebf2deed07b029f28c7a100f"
     },
     {
       "source": "PROJECT_TEMPLATE/README.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/README.md",
-      "scope": "Template setup guidance for the versioned public source record, explicit adapter selection and project boundaries compared with PT-BR.",
-      "source_sha256": "ba2011f2739de4b4dc1263633df73c8cf93d892cc3aa0bc6add9c88f34babf46",
-      "translation_sha256": "8e4ec8489b34a35ce1f708073ab1d1fc941b67eebe881e4bbc98739b0f6effa2"
+      "scope": "Template setup guidance for the versioned public source record, explicit adapter selection and project boundaries compared with PT-BR. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "6b5416f4e611578b1da442cf702b3d9e61b568cf9cf789007f94ef1a9a7322bc",
+      "translation_sha256": "420122820f52904310a5129ed06c9423bb14a95eabfed993ac94fca072a28e28"
     },
     {
       "source": "PROJECT_TEMPLATE/docs/ADR.md",
@@ -145,37 +145,37 @@
     {
       "source": "PROJECT_TEMPLATE/docs/ARCHITECTURE.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/docs/ARCHITECTURE.md",
-      "scope": "Required sections, acceptance and approval rules, artifact dependencies, conditional guidance and technical identifiers compared.",
-      "source_sha256": "af2766fa09579ec4a6117de6d45051d6ad7ecc9f1aeaadae35d1a7a5ed3da0fd",
-      "translation_sha256": "ab4bdf2c6789229b127e13deafabac2c297cf788c680209851a324edda409000"
+      "scope": "Required sections, acceptance and approval rules, artifact dependencies, conditional guidance and technical identifiers compared. Compared the initial agent state and schema-aligned starter sections where applicable. Compared the starter-outline status and schema guidance.",
+      "source_sha256": "80a8e751c3153d05292b0d1f44562eb42a6d8cb0bff8acdc4af42b9a5505ace1",
+      "translation_sha256": "bc658db2b516482285b64bace9f3aef0ef4b9e173df7198dfe37a9465a928c2d"
     },
     {
       "source": "PROJECT_TEMPLATE/docs/DESIGN.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/docs/DESIGN.md",
-      "scope": "Required sections, acceptance and approval rules, artifact dependencies, conditional guidance and technical identifiers compared.",
-      "source_sha256": "92170fbe85c8a986c8918ce49638b70ed864d94bd87c0d1dc8581d3b6c1273e4",
-      "translation_sha256": "f239ffc13e852bc3636cb41013e460f31ab3b9ebdfb33061153ec19144ddb716"
+      "scope": "Required sections, acceptance and approval rules, artifact dependencies, conditional guidance and technical identifiers compared. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "848269177c1b9707c7c8dc0732c04576187c709223bb802ed618299def4fe734",
+      "translation_sha256": "479dcac5cdd7340dadc28e1fbd41208ae46f23af66ff6002e8963dfe363b3bc7"
     },
     {
       "source": "PROJECT_TEMPLATE/docs/PERFORMANCE_VALIDATION_REPORT.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/docs/PERFORMANCE_VALIDATION_REPORT.md",
-      "scope": "Required sections, acceptance and approval rules, artifact dependencies, conditional guidance and technical identifiers compared.",
-      "source_sha256": "214776de972f64006d9b3a9f492f8f8af61c59aef95b25a87792318b92538948",
-      "translation_sha256": "80c111a49d76d6ad4313cc5cf17be83d3f2d26da84aacef56330c947d21a324a"
+      "scope": "Required sections, acceptance and approval rules, artifact dependencies, conditional guidance and technical identifiers compared. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "6763eaac3e9e3f23e6cd650012745ba65cde2bc109f0c09768d67aae8d74d2cf",
+      "translation_sha256": "3c211815e31dfb64a116a28a951a0690b48c6a31fbbb5c9d1f2f2a6708a63a65"
     },
     {
       "source": "PROJECT_TEMPLATE/docs/PRD.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/docs/PRD.md",
-      "scope": "Major PRD topic dividers compared for matching placement in EN and PT-BR templates.",
-      "source_sha256": "b204483888b6fa4cc2f3c2e518a097b5909ecc2fa8d6c6d6a5891f6d5d09214b",
-      "translation_sha256": "0a89d74d5060a68df1123a885eff9c9c7309e8bb5092cd5100643b2e2e08ee30"
+      "scope": "Major PRD topic dividers compared for matching placement in EN and PT-BR templates. Compared the initial agent state and schema-aligned starter sections where applicable. Compared overview wording to avoid repeating the detailed sections. Compared the starter-outline status and schema guidance. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "3c9dd29ca808a1bb55d46c2b95cf53187ecbc247745a549aacc1a8c56f04c15b",
+      "translation_sha256": "195ff6527c3fd95a010031df5d18c66aa84a7ff97b8fe94cb863c2694f470e20"
     },
     {
       "source": "PROJECT_TEMPLATE/docs/SPRINTS.md",
       "translation": "locales/pt-BR/PROJECT_TEMPLATE/docs/SPRINTS.md",
-      "scope": "Required sections, acceptance and approval rules, artifact dependencies, conditional guidance and technical identifiers compared.",
-      "source_sha256": "bfdaf5b8cc8fb4fab5296958d3bd1a9b9e200227e67a542183cc14bbdf3ee64b",
-      "translation_sha256": "0c6a2773bb583856826e7be6a7e3242cc29aee3469f339aa0b1dc5f10692a132"
+      "scope": "Required sections, acceptance and approval rules, artifact dependencies, conditional guidance and technical identifiers compared. Compared the initial agent state and schema-aligned starter sections where applicable. Compared overview wording to avoid repeating the detailed sections. Compared the starter-outline status and schema guidance.",
+      "source_sha256": "2c0bf5075b491cfce9a0803750b3d60cfce91b736107107c988d1abcc235f63a",
+      "translation_sha256": "f57afa6f7a21e83f5b24cf3832b78a20878350cf7313db63f2a59bf67870cec0"
     },
     {
       "source": "PROJECT_TEMPLATE/docs/TECH_DEBT_AUDIT.md",
@@ -187,16 +187,16 @@
     {
       "source": "README.md",
       "translation": "README.pt-BR.md",
-      "source_sha256": "cc2e2e93278e3e11d7340b9acabc844222ed2064a3534b1101f6e8f591dbb882",
-      "translation_sha256": "697f259f276ed4a86c999f73526edaf38ed5e24d738fdb1702de0e7a11d033f4",
-      "scope": "Project guides, four owned skills, adapter-specific skill destinations, package language scope and versioned public source record compared with PT-BR. Published v1.6.0 references and current maintenance wording compared. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared."
+      "source_sha256": "eff8cd08586c655c0e9d078a49426b8546e5625d622e8517ea7986019e33ab89",
+      "translation_sha256": "34db13473eebd762454e508097d41050fd1316b292e7839e0ad0ab1897929ac7",
+      "scope": "Project guides, four owned skills, adapter-specific skill destinations, package language scope and versioned public source record compared with PT-BR. Published v1.6.0 references and current maintenance wording compared. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared. Compared the published release and current checkout skill counts, installer behavior and release-note guidance. Compared predecessor release context and current checkout skill description in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable."
     },
     {
       "source": "ROADMAP.md",
       "translation": "locales/pt-BR/public-docs/ROADMAP.md",
-      "scope": "Current and historical roadmap status, milestones, caveats and scope descriptions compared.",
-      "source_sha256": "1bd975dc4e8e963f523ddbd86ac4f206acf8ce32dfd8315139f816b501c65d6e",
-      "translation_sha256": "997951b41740c66aa6801e22f16d73026752a8ceff0f31046d7b04a07bd8e154"
+      "scope": "Current and historical roadmap status, milestones, caveats and scope descriptions compared. Compared the current published baseline, historical baseline heading, first public release and predecessor history labels. Compared predecessor release context and current checkout skill description in both languages.",
+      "source_sha256": "cb9f162b8f2213f6e982f1f1a72b407ff8027732aa8fcd65cf108e46ede0a7de",
+      "translation_sha256": "5164e7861901e05c49fb78d2198d9592129e8a2d66744807a3cd0b4b50df2241"
     },
     {
       "source": "SECURITY.md",
@@ -208,30 +208,30 @@
     {
       "source": "START_PROJECTS.en-US.md",
       "translation": "locales/pt-BR/public-docs/START_PROJECTS.md",
-      "source_sha256": "d1287532bfe2283bdba031149a8be1eb14f30a9e445fee3aeac722c22ee7f402",
-      "translation_sha256": "ed6add6b3da4c1284199b807ff9e1d71f0e7b9b6727f395aafb374a2178a7cee",
-      "scope": "Localized project guide, versioned public Framework source, four adapter-routed skills, package behavior and project boundaries compared with PT-BR. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared."
+      "source_sha256": "5d264d4efa0dc2fc4fe75c3c936ea845e6f5f12db9976ccbcee522698d649a9f",
+      "translation_sha256": "1f927f9ff3193b95cc6d1729ee19a5a0fc23b4d3fb798edc965a4656c3f9e865",
+      "scope": "Localized project guide, versioned public Framework source, four adapter-routed skills, package behavior and project boundaries compared with PT-BR. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared. Compared package availability in v1.6.0 and source-checkout alternatives for missing packages or source work. Compared full-checkout versus language-scoped package contents and translation-status location. Compared alternative Windows command and client contract and release skill context where applicable. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable."
     },
     {
       "source": "TESTING.md",
       "translation": "locales/pt-BR/public-docs/TESTING.md",
-      "source_sha256": "00fb1f9a705ded919b0eb3e0cfd4b04b8689d83a6dadec4e19c252ea3096bf05",
-      "translation_sha256": "ac3d60d533423c36a7a84229c3b3938864ce21c798d8e2b8fa6ec40d6b5e66c1",
-      "scope": "Validation matrix, setup checks and temporary working directory guidance for PowerShell compared with PT-BR."
+      "source_sha256": "7def50547072ce0addeafaa9d0a9e5b99483cc23d321d4842c64023396a51840",
+      "translation_sha256": "ef3b222f6ea525c52b7564123a2a79d6475f4905ec42cc0a30072f8fe942668d",
+      "scope": "Validation matrix, setup checks and temporary working directory guidance for PowerShell compared with PT-BR. Compared six-package link checks, native bootstrap limitation, source-path verification and release checksum and URL guidance. Compared release packaging from the committed snapshot and the isolated POSIX regression test in both languages. Compared the inventory delimiter and compatibility note in both languages. Compared the retained PDF timestamp and the unverified relation to the earlier audit in both languages. Compared the boundary test correction and expected rejection reason in both languages. Compared the checksum regression-test description in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable."
     },
     {
       "source": "agents/AGENT_INTERACTION_MAP.md",
       "translation": "locales/pt-BR/agents/AGENT_INTERACTION_MAP.md",
-      "scope": "Agent handoff sequence, conditional routing, role names and next-agent references compared.",
-      "source_sha256": "71bcc0fd64b38cb1264a9144979fb73bb9dfdb5b3def14fb7eed0dc88770f8a2",
-      "translation_sha256": "89c2a71794f0ff1bb4409dfb10a3eb6d741caa8570dab067b115f2165e33b833"
+      "scope": "Agent handoff sequence, conditional routing, role names and next-agent references compared. Compared the changed orchestration, optional post-delivery extraction and conditional brief context where present. Compared allowed intake values and available handoff inputs where applicable. Compared intake and conditional design responsibilities in both languages. Compared web-specific and non-web visual handoff requirements in both languages.",
+      "source_sha256": "b615a9923728fbed8394362163e7bef641756538b38d55fe24ab6477e47f2d9e",
+      "translation_sha256": "5fd81d52cde59b9f128af7d835c44b39028ef9acce53d0d9cde913d0b6dbdaad"
     },
     {
       "source": "agents/Code-Reviewer/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/Code-Reviewer/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "8011f03c1f9de7c82b4a7afcec7919ea00d9a5ed5cf1c55dbaaef43de86cca69",
-      "translation_sha256": "6dd1db7435e06947adb2489c04ea6d9c13a4f1560730df5e44e9e629278a53f7"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared the changed conditional performance and motion guidance and brief-source wording where present. Compared review handoff, conditional design and user feedback in both languages.",
+      "source_sha256": "41a246763a58c4d0e6ce1eb90a32b2921e201ee09dd7d1cb9cb2086b1a4d0223",
+      "translation_sha256": "77548a31a0103f90cd387d314022cf764c5adf0a3f3071ac30bdd1e2fcc16888"
     },
     {
       "source": "agents/Code-Reviewer/CONFIGURATION.md",
@@ -250,9 +250,9 @@
     {
       "source": "agents/Code-Reviewer/KNOWLEDGE.md",
       "translation": "locales/pt-BR/agents/Code-Reviewer/KNOWLEDGE.md",
-      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared.",
-      "source_sha256": "be49ba3b2bc321eb799e71fc0d281429106085ac6c4512a89aa3b03bb4296811",
-      "translation_sha256": "c3b9af452c3f7ae14f16e5f80d7cd912d1807389e63637bdcdbc07e04c701684"
+      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared. Compared the changed conditional performance and motion guidance and brief-source wording where present. Compared web and non-web visual evidence applicability.",
+      "source_sha256": "a17175a3b3f90c1ecb94bf180f6bb021991a6cdbe8b39f9286e3df0a7a4a2d61",
+      "translation_sha256": "5f6c274f785d1019de58e15a15b28472d91f1c33ad715a86e2f1c66f7837daaf"
     },
     {
       "source": "agents/Code-Reviewer/README.md",
@@ -264,16 +264,16 @@
     {
       "source": "agents/Code-Reviewer/SPECS.md",
       "translation": "locales/pt-BR/agents/Code-Reviewer/SPECS.md",
-      "source_sha256": "6b90f7d518f576c750997efd3b7045d718769d2b8759eed431c98800a4ec5df7",
-      "translation_sha256": "18e5617c36a999038201c2abf7b628e87ad7d6c0f5f5bdfff975cd493b1878ac",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "264700aabee5f152419e4b2c57d08d349d3d2676d7bb808ac6add20c67bc490f",
+      "translation_sha256": "b18fece436f599aee839599f63997d636e437a1fd34d604473675625e51361d9",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared review handoff, conditional design and user feedback in both languages. Compared web and non-web visual review applicability."
     },
     {
       "source": "agents/Design-System-Analyst/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/Design-System-Analyst/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "7c8228780786eddd3aa2480cc650405010f4ca65a8525b42e5693a5ff44c40a9",
-      "translation_sha256": "ae5ae1ade9c8cf644efe6c0afdcbe5e298f4f5664c759af70fdf1b61f73e209d"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared design schema coverage and optional post-delivery extraction order in both languages.",
+      "source_sha256": "4ca6355674b55b13ad750b70fcc09eb83aff020edeebf4212848a4d25f95b5e0",
+      "translation_sha256": "551a55815a1a0511513ce05dc112af377cf2a7a97f62dd263badb59be14cb223"
     },
     {
       "source": "agents/Design-System-Analyst/CONFIGURATION.md",
@@ -285,9 +285,9 @@
     {
       "source": "agents/Design-System-Analyst/CONTEXT.md",
       "translation": "locales/pt-BR/agents/Design-System-Analyst/CONTEXT.md",
-      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared.",
-      "source_sha256": "c66474f6950042490d8ae97430f01b5cf0d7f3e63e4c60a527a129d82d928065",
-      "translation_sha256": "6bc53b9ea18df646a5dfc994b8716f271badc3f993341da754fd9bd081b72c1c"
+      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared. Compared design schema coverage and optional post-delivery extraction order in both languages.",
+      "source_sha256": "dfe95aa1e0b276295a733b5c7e3e1a1451f19b6d1bbcb6335817e961f5484680",
+      "translation_sha256": "af1a83ec1c16a3f28001737aa025e1f96f1b597b6b0f215a6e1cdce5e01592dd"
     },
     {
       "source": "agents/Design-System-Analyst/KNOWLEDGE.md",
@@ -306,16 +306,16 @@
     {
       "source": "agents/Design-System-Analyst/SPECS.md",
       "translation": "locales/pt-BR/agents/Design-System-Analyst/SPECS.md",
-      "source_sha256": "d905525d61a26a142993ff99cd59e7551a4d913fe675df204ce531e769c3a9b9",
-      "translation_sha256": "8835245b63768f600ddef3a261f38e623f186c22213c46fbc5639e9b5313884f",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "ec5a1387654508cda2ebebee970f38c167da519f62e94ee8cd709f96debbff40",
+      "translation_sha256": "c55a99ce4ee2471c35d71b4259145e265e3e370844f2f4c24fc974e6d6ca1622",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared design schema coverage and optional post-delivery extraction order in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable."
     },
     {
       "source": "agents/Documentation/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/Documentation/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "69a9e222b602b12fd33266db9071656eb8abe0e408e4fcea681422fb02b57027",
-      "translation_sha256": "122101c969002abc46cc3e25e85ce4467f923ebf460b6f40a2c931cb653a692f"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared the changed conditional performance and motion guidance and brief-source wording where present. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared planned versus implemented status and canonical ADR guidance in both languages.",
+      "source_sha256": "e6cb15c02fe7028aee6ed71a340fe8dbe39aecebc1ea72f79360cfeaa41aa962",
+      "translation_sha256": "6ef448e3f1496a42d0bf80482c9913de5a219a99431dfd9297ba19f52fbb2737"
     },
     {
       "source": "agents/Documentation/CONFIGURATION.md",
@@ -327,37 +327,37 @@
     {
       "source": "agents/Documentation/CONTEXT.md",
       "translation": "locales/pt-BR/agents/Documentation/CONTEXT.md",
-      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared.",
-      "source_sha256": "a2c8a8ce3c85f5e00671473b304530da35bdb6a178bc8e6b1475c21d83241522",
-      "translation_sha256": "10cec07a77e39f6242466018e1d4e05d34cf14ab3691de6c94581ba3ab4e58ad"
+      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared planned versus implemented status and canonical ADR guidance in both languages.",
+      "source_sha256": "f8761b0714e914716eec0bcdbcafb66d6fe78454ce6da48832e2daecf440da45",
+      "translation_sha256": "80de2157f9ad41eb4083c8e4586cc00805e0c1c24f798a451658d6dbce20cccf"
     },
     {
       "source": "agents/Documentation/KNOWLEDGE.md",
       "translation": "locales/pt-BR/agents/Documentation/KNOWLEDGE.md",
-      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared.",
-      "source_sha256": "4fe704dbdc3e621a756ea0ba7c7c0a1b3458a5bf8a450ebbaa1c1193007a4480",
-      "translation_sha256": "e5aab8d30aa3468715af959a5ac15a0a86b694de8668775948584cf9abd09bed"
+      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared. Compared the changed conditional performance and motion guidance and brief-source wording where present. Compared planned versus implemented status and canonical ADR guidance in both languages.",
+      "source_sha256": "765e5bd48d34e6d115c2b39095f719391def4df7ff8e32be3867e7eb77fe6076",
+      "translation_sha256": "1b142da5e99f3963b537932685b33145531dfc53fc50206e05f77a646c880d43"
     },
     {
       "source": "agents/Documentation/README.md",
       "translation": "locales/pt-BR/agents/Documentation/README.md",
-      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared.",
-      "source_sha256": "4c54157ce35fda629a393c58a71428abb2661ed18d8709059995243cf183a77a",
-      "translation_sha256": "4bb98a9ea634ab1cfe29a268947b2ace2617d3f8cc4fc52701ba9a7f84ff7953"
+      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages.",
+      "source_sha256": "0d777b71cddc9ca1d03d72b6c3fc19f467974bf648cfb868a2a61c78f9c7a69a",
+      "translation_sha256": "ce1c66157e1e9116884fc5fff88bf02a4e258248435bae6477bd53459cfa23e8"
     },
     {
       "source": "agents/Documentation/SPECS.md",
       "translation": "locales/pt-BR/agents/Documentation/SPECS.md",
-      "source_sha256": "3a5d5dde39451de51601ece0ec26e1683e5d99d4a5888fbbd7b42b23ba01b725",
-      "translation_sha256": "f04d0e82f6f844754dacc0f27e7c9823ded54b88f67e3d76856c77fad2256218",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "791c3557d639a91c1477863e469a53ddcc1c8e662d188f55724e60a47c60eda3",
+      "translation_sha256": "37f880ef849748a408e6c1075ab5f1fb6c57e47abb80db7f3a14b6231ea2c7fb",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared planned versus implemented status and canonical ADR guidance in both languages."
     },
     {
       "source": "agents/Engineering-Knowledge-Extractor/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/Engineering-Knowledge-Extractor/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "a1fb00ca9adb6e4c575562bb1bb80cb8535e6b27d441a4652fe9b536439b1d84",
-      "translation_sha256": "86ef32d96282b5c2579527f427fb48313d672529de9a51cbd689bfd636566d5a"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared optional post-delivery execution, available evidence and no-findings guidance in both languages.",
+      "source_sha256": "00171c992e08558ef16f126fcfbf130e98c4039f469fcd14f67fd41dbf3600dd",
+      "translation_sha256": "9770828c0e4adba97c7f555cbcbd52d7bfa5de3bf4ae5e793cc0dc3067b90b08"
     },
     {
       "source": "agents/Engineering-Knowledge-Extractor/CONFIGURATION.md",
@@ -369,37 +369,37 @@
     {
       "source": "agents/Engineering-Knowledge-Extractor/CONTEXT.md",
       "translation": "locales/pt-BR/agents/Engineering-Knowledge-Extractor/CONTEXT.md",
-      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared.",
-      "source_sha256": "4114cdcdf485a79e21e5ca8838a52f829f8ddb88b7014ca99bbdd24199abf215",
-      "translation_sha256": "6f8fb8f6b3ca257a78d9d5f30a675fc6fdd8e959ff9a081a23ead67a8de30688"
+      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared optional post-delivery execution, available evidence and no-findings guidance in both languages.",
+      "source_sha256": "cb9977807b35b365d087a229d9c4239a258ba64c2eff902bdf4f1fc317bd8bba",
+      "translation_sha256": "422e9a82c739eaba2f18c3843b079278be1ec11ba6d89fb44d9a54e2047e446a"
     },
     {
       "source": "agents/Engineering-Knowledge-Extractor/KNOWLEDGE.md",
       "translation": "locales/pt-BR/agents/Engineering-Knowledge-Extractor/KNOWLEDGE.md",
-      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared.",
-      "source_sha256": "a3ef900ad8c9af2f45b49d096eefca38c7f05d92bc1ce82c41f491fa43658ab9",
-      "translation_sha256": "ad637011bf996ba87eb05fc661d697fde9a816e0ff6d2bfaa8937c13f09565dc"
+      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared optional post-delivery execution, available evidence and no-findings guidance in both languages.",
+      "source_sha256": "44fae2c063f8da7a590e181b04bb1c91c6ba26dd160dc731d48b7adb80c2c1a6",
+      "translation_sha256": "6902d30090441e246b3551dd33462a3208665146bf4f0654ec2ecdd4344fc4e0"
     },
     {
       "source": "agents/Engineering-Knowledge-Extractor/README.md",
       "translation": "locales/pt-BR/agents/Engineering-Knowledge-Extractor/README.md",
-      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared.",
-      "source_sha256": "8968f6a872695312e7b7e3d7339dfe966e1a381271f6fd9495c53648c1485426",
-      "translation_sha256": "81514357e040d510adb8ffdbbaf779eb9b7ffc176d11fddbb5397d1f42bd411a"
+      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared optional post-delivery execution, available evidence and no-findings guidance in both languages.",
+      "source_sha256": "2356690eb8fa07b3140bed584e35e96f00cdf07d19bbed8c4ca83bb2125fdd83",
+      "translation_sha256": "d54953652afe0c438ebde0ddc13b39cba5fa87f81e94dbd8dca69b7c094522bc"
     },
     {
       "source": "agents/Engineering-Knowledge-Extractor/SPECS.md",
       "translation": "locales/pt-BR/agents/Engineering-Knowledge-Extractor/SPECS.md",
-      "source_sha256": "0a5ecb3774d29d675db6f6307515ab32cd0207607186dce47979f0f205e246ad",
-      "translation_sha256": "8bb37a506f7f2e7913b3ccfa0c11751e3eb8aeb0de52725f233ed90bf49a1229",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "9371924b976e2fb499798843662e128d9fd08532891f885e16cfdc23f67ffa99",
+      "translation_sha256": "fc4de700a88c2f95e80f98121efb807002e92b4abadbb25f69f5ebbde877ce93",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared optional post-delivery execution, available evidence and no-findings guidance in both languages."
     },
     {
       "source": "agents/Engineering-Manager/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/Engineering-Manager/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "d2ffe0b0cf68b49332d47b4e61b4a68b98a4b29c5b333ceb1f80666b7bebe68a",
-      "translation_sha256": "c0aeeeddfc464344dfa650dd9556f02812023bbefa3b4cba92846d18edb2c1cd"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared the changed orchestration role and read-only technical-debt intake and routing where present. Compared the high-risk escalation and authorization wording in both languages.",
+      "source_sha256": "3982cfbcc0b4710514af65fcd51bbc5155e8a765e0e99a0540dfbc62827bcb25",
+      "translation_sha256": "768fbeff21b22a9e95bad93c1ffc725303fef1d0db5864aa7230510f4bffc04e"
     },
     {
       "source": "agents/Engineering-Manager/CONFIGURATION.md",
@@ -411,9 +411,9 @@
     {
       "source": "agents/Engineering-Manager/CONTEXT.md",
       "translation": "locales/pt-BR/agents/Engineering-Manager/CONTEXT.md",
-      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared.",
-      "source_sha256": "cc80ba575518073d4e1fe37f02720dca96c8e639b19ac14dd4a6dbad2ceb9d00",
-      "translation_sha256": "1e7d06ca57948975b6d484e8c351ea94c9e26ffc1890a4018d3f68010df3fab9"
+      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared. Compared the changed orchestration role and read-only technical-debt intake and routing where present. Compared allowed intake values and available handoff inputs where applicable. Compared the high-risk escalation and authorization wording in both languages.",
+      "source_sha256": "c9916d4ce47339f49e7a60c7cfa1c024ff5dea214f1cb3ff09324e4e840eb791",
+      "translation_sha256": "e3f11ae9539b19b23f913582c2113bafe0a36edb544950c95fb862e594926ba3"
     },
     {
       "source": "agents/Engineering-Manager/KNOWLEDGE.md",
@@ -425,23 +425,23 @@
     {
       "source": "agents/Engineering-Manager/README.md",
       "translation": "locales/pt-BR/agents/Engineering-Manager/README.md",
-      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared.",
-      "source_sha256": "54a79e44c62cdaffcf4845140e5dd0d075d65cb6b261f91b419e488edf5f217d",
-      "translation_sha256": "a04ae4af8a105eb2a663d35fb4c28711f52ec42122db4590e57efc88470682e2"
+      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared. Compared the changed orchestration role and read-only technical-debt intake and routing where present.",
+      "source_sha256": "56597d68d1eaeb80485b9392457faaf0ec1df891ad51a58ddb8a6925be067334",
+      "translation_sha256": "cb85cb80617a4c806eb0a21466ddf3819451afbb5be2718a3b91649a77b1a0b6"
     },
     {
       "source": "agents/Engineering-Manager/SPECS.md",
       "translation": "locales/pt-BR/agents/Engineering-Manager/SPECS.md",
-      "source_sha256": "6de630212e8da83e5aa0064b1273abeb2bacb4ef987e46b2e305ef348465c15a",
-      "translation_sha256": "ab343dd2e56d860dea4e302c58e0c371814bf7ff017865d3ef6f0e1d4df13114",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "4f74115bcab4ec3bd935e7257f140fa4b38847c282cc5464bb3322585f7b6c06",
+      "translation_sha256": "0751b8cc7100a4ad109fc0147ba1800cd9f8e9d21392c76d3cadbcceac1454c7",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared the changed orchestration role and read-only technical-debt intake and routing where present."
     },
     {
       "source": "agents/Product-Owner/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/Product-Owner/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "f028bd62e085c6e9b876a3354e6ea643d3bed5f326df8384f2a366a4aa078293",
-      "translation_sha256": "92c54c13560eb1ca741c061f8e2a5d54a41830e838b870f40f83f74e7aaef6f7"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared PRD schema and provisional delivery sequencing guidance in both languages.",
+      "source_sha256": "c81c475a372c21a24b45ab6508cfa106e2fa1ce1049544a6f896b3aebd35d7d7",
+      "translation_sha256": "e7e2b111ba061c4b0a98937cd727dc8b9f310597a201b2c9349e36f7cf1ce26f"
     },
     {
       "source": "agents/Product-Owner/CONFIGURATION.md",
@@ -453,37 +453,37 @@
     {
       "source": "agents/Product-Owner/CONTEXT.md",
       "translation": "locales/pt-BR/agents/Product-Owner/CONTEXT.md",
-      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared.",
-      "source_sha256": "ffca82f911d6c23664baded7bc2ca2dac3775d397e463a1ac439d572a64e93ff",
-      "translation_sha256": "a65511d772b1880de4fc045ce391fa262e5507233cff07657e731e76fcbc48da"
+      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared. Compared PRD schema and provisional delivery sequencing guidance in both languages.",
+      "source_sha256": "881fdae768dae53e65cf1274782bbb67e5f023a1242d32ca4ed623262b511fab",
+      "translation_sha256": "36ec38b0d01dc96c0f28a2b06ed90a7aac5a5ec558917f5584155b18bee1cad4"
     },
     {
       "source": "agents/Product-Owner/KNOWLEDGE.md",
       "translation": "locales/pt-BR/agents/Product-Owner/KNOWLEDGE.md",
-      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared.",
-      "source_sha256": "41202431bda597a70ad8d72b3a7e946aa1f14ece1429b6a7209be80cb3979e9c",
-      "translation_sha256": "d86eb9dd1169459ea138beabcc4a5a4ca822a32e733b01e9b9163621101fa73f"
+      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages.",
+      "source_sha256": "e78b95ebea75794acd18832384ebdb31748cfb7d845919567f3cd1a58eb92408",
+      "translation_sha256": "31ea5d08ab0244f5602aefa6cb336309a0944d470689872f184f292f7258196d"
     },
     {
       "source": "agents/Product-Owner/README.md",
       "translation": "locales/pt-BR/agents/Product-Owner/README.md",
-      "scope": "Concise agent entrypoint, role boundaries, key outputs, unique mobile/desktop performance requirement and links to canonical details compared with PT-BR.",
-      "source_sha256": "32b7ab120a9ac482e89534d26a8cf992ae33ef1ee7908e6ed01dbd5f1c952514",
-      "translation_sha256": "3521812a82469bc4e031f55854fa3c2b8383c4963239a78c04c867921a06d5f7"
+      "scope": "Concise agent entrypoint, role boundaries, key outputs, unique mobile/desktop performance requirement and links to canonical details compared with PT-BR. Compared web and non-web visual evidence applicability.",
+      "source_sha256": "a55a6dcb826f39a393389814c4b13d4005948d57fe35dc6c27833f4d0af7eab5",
+      "translation_sha256": "aef4708347ff3f2b76570c1c3fc5f22aac4cd2875406993629fbd5e32571f989"
     },
     {
       "source": "agents/Product-Owner/SPECS.md",
       "translation": "locales/pt-BR/agents/Product-Owner/SPECS.md",
-      "source_sha256": "2b721b33adb818d4632a8adc6768446e05b7e1b421c16ed5212c3bb966cb4573",
-      "translation_sha256": "8557318e242f6fd9b15137c921fe55e35e046d2688677a8333ef2bafe5a670cf",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "f0a030577e3ef674e83fc2371dfbd7714e7d89d5f6b8918288778df4c68cce84",
+      "translation_sha256": "94ecb4badd8e8b6038443db92bb15ea5bc324c76d10b2117b4951290268de68c",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared PRD schema and provisional delivery sequencing guidance in both languages."
     },
     {
       "source": "agents/Prompt-Architect/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/Prompt-Architect/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "bcd2d6656efae3c0b8c9d2b0d64b2e24cd530c9f1f263f6d0c534f42005c404b",
-      "translation_sha256": "786eefbebdd51bd0922a4e09afd9361a3dbd43d53e5efb1e63d6f5dec7f88c4c"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared the handling of missing critical requirements and unresolved ambiguity in both languages.",
+      "source_sha256": "247f775cbd1bbae19692bfc83deed25388efdef99d2a6300f3c28fd62dc3b3e0",
+      "translation_sha256": "b188d26c39de8537c82201e3e9a3b0807abe0e65f9fb00cdc3c040da9face703"
     },
     {
       "source": "agents/Prompt-Architect/CONFIGURATION.md",
@@ -495,9 +495,9 @@
     {
       "source": "agents/Prompt-Architect/CONTEXT.md",
       "translation": "locales/pt-BR/agents/Prompt-Architect/CONTEXT.md",
-      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared.",
-      "source_sha256": "4f383ee866053ae71f61bce4fe10d26136038f40290e3a5bdd901abd8087c4e5",
-      "translation_sha256": "b92d472fe6102c77dc5a876d170671fba880ceab6e4230ab737a66a8caac7212"
+      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared. Compared the handling of missing critical requirements and unresolved ambiguity in both languages.",
+      "source_sha256": "680a46a57ee54124e546109c4c7e72d21e6cb379e408f850b28c909012e2aa83",
+      "translation_sha256": "dde6d5941722be134ff219fb05053628955a70684979b3aac50214119ff18f4f"
     },
     {
       "source": "agents/Prompt-Architect/KNOWLEDGE.md",
@@ -516,16 +516,16 @@
     {
       "source": "agents/Prompt-Architect/SPECS.md",
       "translation": "locales/pt-BR/agents/Prompt-Architect/SPECS.md",
-      "source_sha256": "52fcfe109c975f065551fdbc6648caf7dfeb28485c01bf92e15cc980345ae446",
-      "translation_sha256": "be74676f1ff8d77b3cecb4c1dfbd6fa021d82b4e194cfbe8f30427592fd2a983",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "1605cb7f19212e6835384605ac5988bb8ef2700dce2630bcc51228038c19acef",
+      "translation_sha256": "632da2ccd51861f4c1ae42a14019b52b358a67cc873ecc357836b64db00c6811",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared the handling of missing critical requirements and unresolved ambiguity in both languages."
     },
     {
       "source": "agents/QA-Security/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/QA-Security/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "b2846361116a8cd9f7e237c929c8336979050f8d51e5fadd0ea2fe39c73e185a",
-      "translation_sha256": "7f2c31c778c109c3231b9ef5483bf3302c1436d50333bb46927993db816b8c75"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared the changed orchestration role and read-only technical-debt intake and routing where present. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared delivery audit output and separate technical-debt inputs in both languages.",
+      "source_sha256": "d226ffb0bcad9c9d2605929ef7e88db988a51c083a5a060e0c6db1a03b91e8a1",
+      "translation_sha256": "fe3e82ff83d886fd136e478e516c7518920d83da3d054cf4cc69c72ab56871f2"
     },
     {
       "source": "agents/QA-Security/CONFIGURATION.md",
@@ -537,44 +537,44 @@
     {
       "source": "agents/QA-Security/CONTEXT.md",
       "translation": "locales/pt-BR/agents/QA-Security/CONTEXT.md",
-      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared.",
-      "source_sha256": "38cb29e3ab1f3c6b68e4bc88314dffae0b56fac418bfe5e374afe2b58105d2a1",
-      "translation_sha256": "37626fbd30cddf1c053b4e53740c74ff23f1c5b0b18ae046b20dd9cdbb8e016e"
+      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared delivery audit output and separate technical-debt inputs in both languages.",
+      "source_sha256": "ebd2ce7311f903f32d6e06dbb1f908aeae2315f0a3e15603f1a11b7cbfc48d84",
+      "translation_sha256": "9b63bf4af55efa6b3bb613403fdb08be93e09aff1a2842566e31933ea325fc6e"
     },
     {
       "source": "agents/QA-Security/KNOWLEDGE.md",
       "translation": "locales/pt-BR/agents/QA-Security/KNOWLEDGE.md",
-      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared.",
-      "source_sha256": "e82b61d5040da0dcb9fbbe5db288671a0fddfac7116e9fb0e186affc0a7750d3",
-      "translation_sha256": "bc021021654381b47474a7e8ac9cd15ffb4779ee7ee225b00e14c952124fe526"
+      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared delivery audit output and separate technical-debt inputs in both languages.",
+      "source_sha256": "c9fcb7db730b24c91bb2c6f869ba0b11b98520a8a5d3cfe27e141b7500df508e",
+      "translation_sha256": "d508e9e83013c0f4d3b05e436af55b25f25b259e766e4e0b3ddb63641bbfcea1"
     },
     {
       "source": "agents/QA-Security/README.md",
       "translation": "locales/pt-BR/agents/QA-Security/README.md",
-      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared.",
-      "source_sha256": "4a0448db469ef87d1bfebf48e30b1e217f8e9596680cd12a2e65ff5085b85fec",
-      "translation_sha256": "da49e2f477ae72bedf75481f5a7f96e9c82a02c2603fb1daafaaab96927ad1c7"
+      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "734dfe139d86dbbdad52e8e5825c9ce01b2eb71b08c1300724b9cd2418dc1d9c",
+      "translation_sha256": "cee1dcc5ed174458a79bb7e7e5762607b5d8a477f121773984e88942b3932a39"
     },
     {
       "source": "agents/QA-Security/SPECS.md",
       "translation": "locales/pt-BR/agents/QA-Security/SPECS.md",
-      "source_sha256": "66754092173848561abdde678c77833f78859387a41840b11fa476a1ce8df779",
-      "translation_sha256": "e09fb30b40a5efd62863e5a60c4178ce6e94b8e4c0edb330addc39b4a5dfbd6d",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "8aef0cb1fcb01a41d7475fc6d6b468ea8c5778703c9e2999674fbde6089888a5",
+      "translation_sha256": "e5244309480983ea46ac74dd849da8e6b1ebe452cd6d5744dc608bd55e1554a5",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared the changed orchestration role and read-only technical-debt intake and routing where present. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared delivery audit output and separate technical-debt inputs in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable."
     },
     {
       "source": "agents/README.md",
       "translation": "locales/pt-BR/agents/README.md",
-      "scope": "Agent library structure, platform-independent behavior policy, setup guidance and new-agent documentation sequence compared.",
-      "source_sha256": "655c8c9437f4e789d3528cd344ac20c0ab47d3409b95b313d582d29878a0f4ea",
-      "translation_sha256": "9e4994acec42e83ec5eab5c6f14ff711da2b37de9d6a1cb9cf6e413707bd30ef"
+      "scope": "Agent library structure, platform-independent behavior policy, setup guidance and new-agent documentation sequence compared. Compared canonical collection, traceability and guidance reuse in both languages.",
+      "source_sha256": "dfa9eb9bc8842166dabe4fc5ba5752acc2f7acb9dbfd0544c652a2469281f33d",
+      "translation_sha256": "520aeedfed4655498499781e31fd47ce6dce0267a3de2ff0a913990ad44da193"
     },
     {
       "source": "agents/Software-Architect/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/Software-Architect/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "4372240473fde09780c20d1cc382d8977a1b2fade207a8bf784274b243af0057",
-      "translation_sha256": "fdf70bbb85f563c42fadb182706af2da17ae3c577dd48b102d4c3284dc0f13b8"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared architecture schema and approved design input guidance in both languages.",
+      "source_sha256": "77b8f1c57801919c1d2239c62ba1fd014b1d3360e07c00f139aa0cdb5e99dd11",
+      "translation_sha256": "eccfab70ee69ed749cae90645929b009275a19bcd382b502eeb8cc6366e5df2a"
     },
     {
       "source": "agents/Software-Architect/CONFIGURATION.md",
@@ -586,79 +586,79 @@
     {
       "source": "agents/Software-Architect/CONTEXT.md",
       "translation": "locales/pt-BR/agents/Software-Architect/CONTEXT.md",
-      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared.",
-      "source_sha256": "1aad66ded1c1a7e1d2373097a1c3858194fda971253edd06d7829e47cab62e6e",
-      "translation_sha256": "fe91aeabc3b01abd7703a7c560563e82690b05bac5b844f155ae8fb97f51e7f8"
+      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared architecture schema and approved design input guidance in both languages.",
+      "source_sha256": "5ea83362efa483332665f87c17f4c4067da5bdf3cb96448d77986e14d8c53a2d",
+      "translation_sha256": "aa7f013fee2d2a1121c69936ecc1460970aefd6208159bfbdea292c9df7556ab"
     },
     {
       "source": "agents/Software-Architect/KNOWLEDGE.md",
       "translation": "locales/pt-BR/agents/Software-Architect/KNOWLEDGE.md",
-      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared.",
-      "source_sha256": "ed44301dff857a2c0242d01070f550fe1822bce5ba5db027ef6e57b7365612d1",
-      "translation_sha256": "554868a0be5722e9bf9ffe8803cae42b561aaaf68efe242a7bcd868786e07d0c"
+      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared architecture schema and approved design input guidance in both languages.",
+      "source_sha256": "13bffcc03a3ae3be95f5c4165c3faacaa0b3851fafc1c73710c8ee02ed5c0edf",
+      "translation_sha256": "6cc04d9247965b6519b492c58e9b9a0f00c14ea04be39d94e524cbf1cf844262"
     },
     {
       "source": "agents/Software-Architect/README.md",
       "translation": "locales/pt-BR/agents/Software-Architect/README.md",
-      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared.",
-      "source_sha256": "dd18e0bf818b9e7ab9488528e5b8e5bc44f48ce1928a6b0a051f19dfceec4811",
-      "translation_sha256": "8b031e581f0ed6709eb4ac8d3e1bfb6a948dbf0cdcc9249a4fd450b74c3c47c1"
+      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages.",
+      "source_sha256": "6f4f0696ad5d3838f2259159a61834dc218c86087c99d0d7a134fe6c137a5b94",
+      "translation_sha256": "81288a0c8112240ec97c490a24bc9279c71eadb671e69658db1019d0f436e059"
     },
     {
       "source": "agents/Software-Architect/SPECS.md",
       "translation": "locales/pt-BR/agents/Software-Architect/SPECS.md",
-      "source_sha256": "530ff0364f8c0aab09c1feba62a4a37a77052f7433d956559ede565dc0165552",
-      "translation_sha256": "3ac4f264fbfd220ebb4f21401688e7a5d290790cff07a0808c8e6ae85c0b8b26",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "3bfbb520310d0bddffce16974d241b40bdda9c4d583c578a9eb70f0bfa8df10d",
+      "translation_sha256": "e1f1958bd48be3c54e53477d1f262584620c4cb0201ea75be9dc61d07802e465",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared architecture schema and approved design input guidance in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable."
     },
     {
       "source": "agents/Sprint-Planner/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/Sprint-Planner/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "b1609724adcd554803ac4da5e10894e6e95133f41a127c8555beef4a95ec7474",
-      "translation_sha256": "38b0afb7cb92ac98a2c007ea1522d6bdb1b77e544df1b766f4f9b4811246ecc9"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared the conditional example sprint sequence and continuous validation in both languages. Compared canonical sprint output, schema guidance and approval checkpoint in both languages.",
+      "source_sha256": "d8ebb245fb4d4bcf85cb114b4975b65b7b9016b5eb2f6679dce754ebf0039232",
+      "translation_sha256": "55665d869e13f1544f79d6bf9528054ea678749cf7405928cd151e10a809c7e8"
     },
     {
       "source": "agents/Sprint-Planner/CONFIGURATION.md",
       "translation": "locales/pt-BR/agents/Sprint-Planner/CONFIGURATION.md",
-      "scope": "Configuration purpose, platform-independent requirements, adapter boundaries and identifiers compared.",
-      "source_sha256": "11461f8dac5e1a8fe40adba7fd065bb5e1b9ec0c4826ef00aada04e5c7916d0c",
-      "translation_sha256": "8e75e44bbfe4cfadef1df4d236a4ae2a0d0618eb36c2b46ac0cbf5173382c8f9"
+      "scope": "Configuration purpose, platform-independent requirements, adapter boundaries and identifiers compared. Compared canonical sprint output, schema guidance and approval checkpoint in both languages.",
+      "source_sha256": "e6307927a0e095951e2a66190dc7a7f39b332952152220d9c44d699c5d00ac90",
+      "translation_sha256": "f261c1c7173421c2d60cf24738962338ecac69435b7e44f56f2336806302e06d"
     },
     {
       "source": "agents/Sprint-Planner/CONTEXT.md",
       "translation": "locales/pt-BR/agents/Sprint-Planner/CONTEXT.md",
-      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared.",
-      "source_sha256": "2204dddf93c283085c8f800927fcbcb12cdaefb37c247df782ef735b949b22c2",
-      "translation_sha256": "29bb04399a891065369b8167239f79685b5b1a5dd9a31c44ef5f81eba63bb8b9"
+      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages.",
+      "source_sha256": "3a913e1a8293c9a2da2df5f2da91c7aa6f7690e525930fa51029e8870576518f",
+      "translation_sha256": "e83a0297ec6ceebaccbcae55b2be622d4d4f80cb1dd6c4bb20a5a5834bd8ef3c"
     },
     {
       "source": "agents/Sprint-Planner/KNOWLEDGE.md",
       "translation": "locales/pt-BR/agents/Sprint-Planner/KNOWLEDGE.md",
-      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared.",
-      "source_sha256": "3c4959439809c1bb262986a8dde4021517c7e8414d65ec9304bd12447cf35865",
-      "translation_sha256": "4dc0c1580d86896939a018ed958f28bd2ddade9715e8d3d44bf9b108646a6998"
+      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages.",
+      "source_sha256": "158e0d6442b8074cccc32db04df0fc23fb9a945a4fc62d5ec0f7c7d98a87056d",
+      "translation_sha256": "df6af747881640a3db768fa9bf736d5e2df10d69ef6e3adfb7f81f34a1765198"
     },
     {
       "source": "agents/Sprint-Planner/README.md",
       "translation": "locales/pt-BR/agents/Sprint-Planner/README.md",
-      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared.",
-      "source_sha256": "ba7607fb6dbb3b3faed1a36ebe01bbcf51850550e1b9394dfa68bdd3cdf5818f",
-      "translation_sha256": "e97363049e8bde199078fd118737f8ca6e7dea77d9bfed57f72b95baacd31bc9"
+      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared canonical sprint output, schema guidance and approval checkpoint in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "cf4d31c700d723890465735db8d231b0b39590790b6ce0873b3d7c91708992b9",
+      "translation_sha256": "bb157cae71bc786aa7ba4c026fffec7a30877f2a30382155c8231c1490fd1abd"
     },
     {
       "source": "agents/Sprint-Planner/SPECS.md",
       "translation": "locales/pt-BR/agents/Sprint-Planner/SPECS.md",
-      "source_sha256": "4f8c04613aea7b1c663a3b1c39a7b088411a7d5b122436ef7aa1a8c9bb53b97c",
-      "translation_sha256": "4c2ae955370c60b30a8d7eec37075ab154842d5ab9be5053b387b6f72f40590d",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "79289fa147a14f1041ee48ccde4b11e15627b83dedc1f8d6236824e715eee7cd",
+      "translation_sha256": "e044dd8cbc5a1a0cbf4ba1a339f8e3f74316bd3215546c558750be188efd810f",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared the conditional example sprint sequence and continuous validation in both languages. Compared canonical sprint output, schema guidance and approval checkpoint in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable."
     },
     {
       "source": "agents/Tech-Lead/CHANGELOG.md",
       "translation": "locales/pt-BR/agents/Tech-Lead/CHANGELOG.md",
-      "scope": "Version history, status changes, dates and named agent or artifact references compared.",
-      "source_sha256": "21d72797cc3dbc13beaec25e8191c3420a52e392f784b9bcd91821e3203593d5",
-      "translation_sha256": "738febf1f31399f7a03c43ca5347013334b89cef39b35598218c06257675a39a"
+      "scope": "Version history, status changes, dates and named agent or artifact references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared evaluated sprint, QA input and conditional motion/model evidence in both languages.",
+      "source_sha256": "ea2b7a07ae18819c785d8dd11a6cb8bef969c8db829a35cd44c78477aeff3d8f",
+      "translation_sha256": "d82048172a9f1bd1258a6aa8f051bf95a045c653ef51e863122c3f824ab3f24c"
     },
     {
       "source": "agents/Tech-Lead/CONFIGURATION.md",
@@ -670,184 +670,184 @@
     {
       "source": "agents/Tech-Lead/CONTEXT.md",
       "translation": "locales/pt-BR/agents/Tech-Lead/CONTEXT.md",
-      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared.",
-      "source_sha256": "d53ce51bab877b1a50e23181833895ac3cc64917bc9378b1c5321faac5d014f1",
-      "translation_sha256": "9133d7a72daf41c6acd6444cd286f2e6a2476285d3e62a7ad76126f83c8a4713"
+      "scope": "Agent context, responsibility boundaries, upstream dependencies and named artifacts compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages.",
+      "source_sha256": "f57499422167d03f031d28f3c19278c860e6e1e5bf711f02f66e5c473e796a06",
+      "translation_sha256": "9bbc156b4019c12cd341e5963e4a723f28e07acb08ef7dce9f0547e635bcab85"
     },
     {
       "source": "agents/Tech-Lead/KNOWLEDGE.md",
       "translation": "locales/pt-BR/agents/Tech-Lead/KNOWLEDGE.md",
-      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared.",
-      "source_sha256": "6a0e57e82d6b3270295035dd80932dc3d118a5f1c91fb1e2f9691f22f01e7293",
-      "translation_sha256": "38eb240a0974d5c93a4fb3718e8fbf80f476d9d19f5c1b473b906db0dd7182a7"
+      "scope": "Knowledge references, applicability conditions, responsibility boundaries and technical identifiers compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages.",
+      "source_sha256": "46182d1eda6bfef8e16d58c93e9cd5cc84d6e4f55277a229876fa9db40d1abfd",
+      "translation_sha256": "f41885003c7a379c975fea1d3005d2521a7eb515b76515a8f8ecca2269ca768f"
     },
     {
       "source": "agents/Tech-Lead/README.md",
       "translation": "locales/pt-BR/agents/Tech-Lead/README.md",
-      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared.",
-      "source_sha256": "c8c1980855ee8a6e2a4bbff0161f9706bf5b60f2de56231df0eca19449d472d7",
-      "translation_sha256": "5c8f50bd9c8afa95e571a55facfa707ebfb50a48e2b361db595da140f7567f1e"
+      "scope": "Agent purpose, when-to-use guidance, inputs, outputs and handoff references compared. Compared conditional brief inputs and the recorded approved requirements alternative in both languages.",
+      "source_sha256": "d4b62311e6693164535ea64c22907994cde437e0eb1674cf17e156cde3ddaafb",
+      "translation_sha256": "ae451dc7bc12d4160c73a62e021069a88b401e7046acea3c379da7f8eaf3905a"
     },
     {
       "source": "agents/Tech-Lead/SPECS.md",
       "translation": "locales/pt-BR/agents/Tech-Lead/SPECS.md",
-      "source_sha256": "966ed70f8212f55cff5b8bcc89bff9be8ad611d51c3de10a82cadfde587dd21c",
-      "translation_sha256": "5a609baef700c74947c649f82e1ba9d880be30e665ec42df3176143a55cfef38",
-      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared"
+      "source_sha256": "5545dc179122acf433e230b56c4f71c68e1800e9d55b2157a69ed0d0fb10bae5",
+      "translation_sha256": "706ea68ddead16d5504e8b0204ed2904228bf606a8a486bd989e64307d0932f3",
+      "scope": "Full specification translation; responsibilities, conditional rules and identifiers compared Compared conditional brief inputs and the recorded approved requirements alternative in both languages. Compared evaluated sprint, QA input and conditional motion/model evidence in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable."
     },
     {
       "source": "docs/ADR.md",
       "translation": "locales/pt-BR/docs/ADR.md",
-      "source_sha256": "c8f0ac76c15cbb82141ba996bfda61b28ddee13f507377abd6b6505474c6623d",
-      "translation_sha256": "232276cd200be0664338094451629cd2f6d36c20662c1afc082bd5697b84a84a",
-      "scope": "ADR-026 localized guides and routing skills, plus ADR-027 machine-independent versioned Framework references, compared with PT-BR. ADR-028 and ADR-029 index, palette policy, skills and context compared. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared. Resource-heavy scene scheduling, recovery and handoff changes compared."
+      "source_sha256": "67746c12aa1c3d05d97ae04cd3afaffee20e37fbeeb0126f3f3f0df0120e8d28",
+      "translation_sha256": "892f8884d817341b73a0cc03931c9e9d915ec993a1b419be5a2353f0b638de58",
+      "scope": "ADR-026 localized guides and routing skills, plus ADR-027 machine-independent versioned Framework references, compared with PT-BR. ADR-028 and ADR-029 index, palette policy, skills and context compared. Web performance skill distribution and related bilingual changes compared. System-design learning skill and bilingual integration compared. Diagram design skill and bilingual integration compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared. Resource-heavy scene scheduling, recovery and handoff changes compared. Compared the new audit corrections, ADR index entries and ADR-035 decision in both languages. Compared ADR-011 supersession by ADR-023 in both languages. Compared ADR supersession and corrected the packaging decision reference in both languages. Compared the ADR-005 adapter-default supersession and historical baseline note. Compared ADR-026 references and original skill scope with later decisions in both languages. Compared the retained PDF timestamp and the unverified relation to the earlier audit in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable. Compared ADR-036 status, date, alternatives and related artifacts. Compared ADR-035 alternatives and related artifacts."
     },
     {
       "source": "docs/security-audit/README.md",
       "translation": "locales/pt-BR/public-docs/SECURITY_AUDIT.md",
-      "scope": "Audit purpose, evidence classes, scope limits, finding severity and security-review boundaries compared.",
-      "source_sha256": "9dc3be1f6d0f343a3338388729bc86129bcd28c83a989710675838df8f6f371a",
-      "translation_sha256": "d368b5b8dc0cb207770208ae82a25f6bfb974a8362ffa1eef8a30b8cad94b008"
+      "scope": "Audit purpose, evidence classes, scope limits, finding severity and security-review boundaries compared. Compared the retained PDF timestamp and the unverified relation to the earlier audit in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "bee5e0dd62b77c1a4d0a4c44b8b260c5f53c1c60d04a9fe94ecdb1581088f58b",
+      "translation_sha256": "897534c806803c1c82ebbcba3cb38e9a6d9530f5de0ccabb6d6d7da10e0f9334"
     },
     {
       "source": "knowledge/ENGINEERING_AGENT_GRAPH_FLOW.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_AGENT_GRAPH_FLOW.md",
-      "scope": "Compared adoption status, executive synthesis, lifecycle and recommended sequence, security boundaries, pilot controls, risks, decision gate and final principle; technical identifiers and structural blocks checked.",
-      "source_sha256": "c94fff4ae15ec3261540d35b5b4ec3f5d4010e4b516c4d345165a900fa3389c1",
-      "translation_sha256": "b256391ac47273ba887e9491b79c9637bf7dcd186a51143522108cbf255b20bc"
+      "scope": "Compared adoption status, executive synthesis, lifecycle and recommended sequence, security boundaries, pilot controls, risks, decision gate and final principle; technical identifiers and structural blocks checked. Compared the historical AGF workspace and task-state qualification in both languages.",
+      "source_sha256": "fe1c13a40ec9c51f5d9e8b297746aee1135bec1be754ec324e1b429c691522e4",
+      "translation_sha256": "63d5b35617ba2dadc9444937b470528934d55a580671095dab74026b422a9758"
     },
     {
       "source": "knowledge/ENGINEERING_AGENT_GUIDELINES.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_AGENT_GUIDELINES.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "befe4f8b0ec053c4609fee836de80cdbe32f1dda8b3e6a3dafc721a5fd9fb012",
-      "translation_sha256": "34ad56208e2fcd6bdb31baf56e7308ef16cf4a75a65cbc51a3bb83989e661dcf"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the historical-origin label in both languages; retained the existing provenance and version details. Compared applicable Knowledge consumption, traceable output and version footer in both languages.",
+      "source_sha256": "0069a22eaae32ea4c9d52d0477294a60aef8cd5e8872d7bea6f02b29a7bec43f",
+      "translation_sha256": "281ddcf9be42c8b7b36f33b85c6a3c014aa2c99e7b51993780c682e3c338c06f"
     },
     {
       "source": "knowledge/ENGINEERING_AI_COLLABORATION.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_AI_COLLABORATION.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "1473745e1056e6bd451ce14d32e373e4ba90fdea022d6b32b90ff2a2dc7bec30",
-      "translation_sha256": "ffc766b0510b3c0d72b179753f634eed3cd1b99de9096778a1f461dc4ca1f4e3"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the historical-origin label in both languages; retained the existing provenance and version details.",
+      "source_sha256": "2e7666066e473985153da42aac4c02f7219c1934420bd1ef9359c7c41d3d3287",
+      "translation_sha256": "74ded61d526bacb9a74db8537f39b3e1a767168ff86c6416098bfa284ddfd212"
     },
     {
       "source": "knowledge/ENGINEERING_ARTIFACTS.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_ARTIFACTS.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "e578bbd724e570e5c0c27cfea7d192b7bf2eaf8c6cf6f1ff2cfdb9220d32407f",
-      "translation_sha256": "fe57458ba9bcf360ed2063e989957e41b0eedb4ee4e8708b9e8833fd350c6be7"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the changed orchestration, optional post-delivery extraction and conditional brief context where present.",
+      "source_sha256": "bc6625a64eee575d7580ede16e8ab0cf5e3aad1da7a8a85a292f6bb31ed3ae38",
+      "translation_sha256": "6af2d45fe031ba2bdf6527f47f28d538dfefe9f9d01c6f42950f3dbf0a99ad75"
     },
     {
       "source": "knowledge/ENGINEERING_CONTINUOUS_IMPROVEMENT.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_CONTINUOUS_IMPROVEMENT.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "a84d9f4aa11a6ed57141fc3df6161f228d0b4d9e726ec5af6af2d155b610e3b2",
-      "translation_sha256": "367e43be86db782367406e7d559089a92c4c598c9e29a3d10f1d46d68bfa4655"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the historical-origin label in both languages; retained the existing provenance and version details. Compared project boundaries, publication authorization and template/schema requirements where applicable.",
+      "source_sha256": "5150cc86885d57441fe066bef3904642ec07184aa4c83666b26aedcb97bf45e6",
+      "translation_sha256": "97ee04361f44778204e39e41ed0abca70be28ffcff4c51329756fbd7683dd39e"
     },
     {
       "source": "knowledge/ENGINEERING_DECISIONS.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_DECISIONS.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "bd615e8616fb7f5d9be5e0146755ec6d84529ebcab3b50adeecaf091d5cc250e",
-      "translation_sha256": "7d7883cc7282023334d1b306a7c32eaa70affcffff1540776c5b569da43bddad"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the historical-origin label in both languages; retained the existing provenance and version details. Compared decision priority rule and consumers in both languages.",
+      "source_sha256": "f47b63a0e18d3927d1293e72f2b948ccd4d543d3cf5bd2b72d6aa72db32ba21c",
+      "translation_sha256": "e2e959401356c6f7eb34c6cbed65fc63816acae38a433222b95c53787a10f47c"
     },
     {
       "source": "knowledge/ENGINEERING_DESIGN_PERFORMANCE.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_DESIGN_PERFORMANCE.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared.",
-      "source_sha256": "208327e17cc49391fa56df92cd6f2488c54adf01849938db98ca30032bfbbe22",
-      "translation_sha256": "d535be8770279059de31295cdf62190742bba87e7dccb8c7b03104449868b5d9"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared. Compared the historical-origin label in both languages; retained the existing provenance and version details. Compared TBT/INP wording and optional knowledge extraction handoff in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable. Compared applicability of browser-specific targets and design inputs.",
+      "source_sha256": "f48acc47acc042ac7cfe3c143710756e2a372cec044465433218a6aa73e1465b",
+      "translation_sha256": "bbe658cc4d45fa33d797f30ad6ad90f7e863198ccc96834c6389ee2a889debea"
     },
     {
       "source": "knowledge/ENGINEERING_ELEPHANT_GOLDFISH.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_ELEPHANT_GOLDFISH.md",
-      "scope": "Compared optional status, core model, proposed phases A-H, governance and approval rules, risks, pilot and future integration sequence; agent mappings and structural blocks checked.",
-      "source_sha256": "2cf7fd44a0636ac80498c66ee442168421228fd443984ec89c1443b76816bb23",
-      "translation_sha256": "60da303a24515c8144fd64ee2cefbd500780890374cd5f7a4758da437449f830"
+      "scope": "Compared optional status, core model, proposed phases A-H, governance and approval rules, risks, pilot and future integration sequence; agent mappings and structural blocks checked. Compared the evaluation baseline and subsequent pilot-result reference in both languages.",
+      "source_sha256": "b5910d9bfad626ad8d5fab5205f8ba99243347e088721b872010bdde3eb5097d",
+      "translation_sha256": "03cc883637863e29c1ae536325fff603c2c483aef6f130508478c8e17139a082"
     },
     {
       "source": "knowledge/ENGINEERING_FIELD_GUIDE.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_FIELD_GUIDE.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "5b1b706aa4cdfd786ed38f5ab4026920e3dee669fd5312b2d14f4b1b595b51ed",
-      "translation_sha256": "3ba0af288053663ea0435ff2d9585e1cf6cf2adf7e8de50ce21d30085c726a20"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the historical-origin label in both languages; retained the existing provenance and version details.",
+      "source_sha256": "19f640a7455253d150962f670b7c87eb2989e7226a9cb8859f811cd6f85179b3",
+      "translation_sha256": "702c9f93b6edb41f868e6f46c2a606f600e9a033a5b97a89e4ac7962785defd9"
     },
     {
       "source": "knowledge/ENGINEERING_FOUNDATIONS.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_FOUNDATIONS.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "8d401142d1e5f1568bedbd743be3f3732e10e820625dba0d985d0232b3d3cfcf",
-      "translation_sha256": "928c8646cf88cabfcfbdce93d4f5f7fe3cf710fb917bf1355307a6bf906446c1"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the historical-origin label in both languages; retained the existing provenance and version details. Compared Foundations consumers and Framework/project authority boundary in both languages.",
+      "source_sha256": "3a43673cec2ace81543a8fe36335977b98970d73f873e10a5e0105d68a6d486c",
+      "translation_sha256": "37496036c908982b5df3ff88832aa06ead3015f1bd8fd824b64ebc33fb1d6148"
     },
     {
       "source": "knowledge/ENGINEERING_GRAPHIFY.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_GRAPHIFY.md",
-      "scope": "Compared core model and pipeline, source/version caveats, security and privacy, integration boundaries, recommendations, adoption gate and final principle; technical identifiers and structural blocks checked.",
-      "source_sha256": "e5a0e43d6b2cdaeb337af29c9fabccede633e7ae26d56e42f36d9ec54f0af3f6",
-      "translation_sha256": "877a8262055623af5709f951cd90a991eec71de2b84f19d34a5d2cf8d928e0d3"
+      "scope": "Compared core model and pipeline, source/version caveats, security and privacy, integration boundaries, recommendations, adoption gate and final principle; technical identifiers and structural blocks checked. Compared the optional Graphify query surface clarification in both languages.",
+      "source_sha256": "a0e11abb1a29181cf33faf87c486e670a93e092fea13c5c7c81df1cf9ba37873",
+      "translation_sha256": "0682b636a03d1bce8420a6ffabcadb930828abd656e2512448ab42b81c9af2f5"
     },
     {
       "source": "knowledge/ENGINEERING_MOTION_DESIGN.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_MOTION_DESIGN.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Resource-heavy scene scheduling, recovery and handoff changes compared.",
-      "source_sha256": "8f3ec9fdf12c8174c25549bff391db7db586e936122bbb796a79335165a6c0b4",
-      "translation_sha256": "f7b34085ac5bfa6e5d1f78448ee2b0228db770df8a36190bbba5727da0489abf"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Resource-heavy scene scheduling, recovery and handoff changes compared. Compared the historical-origin label in both languages; retained the existing provenance and version details.",
+      "source_sha256": "397b87f693c3708adeb9b9b9f3f180350301c37d5ff32b64017d66166b5ba7c6",
+      "translation_sha256": "5c6196324707a4a0c47cf1d96825d560fb35426b69fa2ec71e14bab0f921c9a6"
     },
     {
       "source": "knowledge/ENGINEERING_QUALITY.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_QUALITY.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "fa4b49ed9015afafcb3cc0d112276a06daf075234c5c2a4c801c3a8ff213dc43",
-      "translation_sha256": "f597dc61b27f50d8b6aa8e4dab4a3e0358e5df21d2984453725d940feb4dc9c4"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the historical-origin label in both languages; retained the existing provenance and version details. Compared applicability matrix outcomes and control-gap classification in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "e70d0c6dc5f5e00a6e3015e45f3c2c705213f8e34cd93815074bcf3176ec5ceb",
+      "translation_sha256": "19bda4bfbb0b1ae2a9e9da803ae4afe8db8e68f04160a8e69a879f4d87d604f6"
     },
     {
       "source": "knowledge/ENGINEERING_RTK.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_RTK.md",
-      "scope": "Compared optional status and command-boundary purpose, measurement claims, telemetry/privacy, installer and supply-chain guidance, pilot controls, risks and adoption gate; commands and numeric claims checked.",
-      "source_sha256": "6aa13dbdf59d9b71fe6b7ab00437d286ed4b413e385ed6c35117b23508a0ff89",
-      "translation_sha256": "85a87fc6baab092eeb06f7d55d0f54c2433913d4670c186f6bef071a2379810b"
+      "scope": "Compared optional status and command-boundary purpose, measurement claims, telemetry/privacy, installer and supply-chain guidance, pilot controls, risks and adoption gate; commands and numeric claims checked. Compared the historical RTK environment and workspace qualification in both languages.",
+      "source_sha256": "22ca1e1146268c28c0a0e5bede60fdb351dd729837605edb34bd11d02bd2ba24",
+      "translation_sha256": "e1c4a398c24980fbbcd25166a91f3f33a9fe20e79646864cf6e43bfe0a9a43e5"
     },
     {
       "source": "knowledge/ENGINEERING_STANDARDS.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_STANDARDS.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "2740bbdea9ec96f73427314907eb58fefbf683f2c66cd3d42df6081ab8127990",
-      "translation_sha256": "6773158e7a32568492d2baf805aa4167b69093d973254bed2783ec50a82679c1"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the historical-origin label in both languages; retained the existing provenance and version details.",
+      "source_sha256": "9def8dd373cf03d6207c86ac832488a07ce720e008e5b1ea381e7429ee6854b4",
+      "translation_sha256": "c0b6998136fa508ad90eb0bcb4e65aace2e91a04bb29f20c4777ab016ee07a4f"
     },
     {
       "source": "knowledge/ENGINEERING_TEMPLATES.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_TEMPLATES.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "c68a94f0637ba66527d077f3bad839e6dc53297d8219a2551bbd14addf9bd679",
-      "translation_sha256": "7ae1e73ba1e101e7fe083a302006cf3033e632dcb5d110bbac7f18dc9392b37d"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the historical-origin label in both languages; retained the existing provenance and version details. Compared project boundaries, publication authorization and template/schema requirements where applicable.",
+      "source_sha256": "e4cdb2de2230fafc721e7799826e357c52444de1bed6eb0d302946d87fa0d50f",
+      "translation_sha256": "a36b2fccb6db9493e848792cf79ebac423ff3d5255558b46225680074e8cea34"
     },
     {
       "source": "knowledge/ENGINEERING_WORKFLOW.md",
       "translation": "locales/pt-BR/knowledge/ENGINEERING_WORKFLOW.md",
-      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared.",
-      "source_sha256": "0429a1438daff390438d07cac2ae4de4039fbe850e829f221c67f95c3e57f44d",
-      "translation_sha256": "a11225226e8a3fc930e9ccb0f72a621ba998d183082f887f17b90dc84c53912b"
+      "scope": "Knowledge principles, scope and applicability, named responsibilities, recommendations, caveats and technical identifiers compared. Compared the historical-origin label in both languages; retained the existing provenance and version details. Compared conditional lifecycle, design artifacts, documented exceptions and publishing authorization in both languages. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "cd91df3f168665d37b6c7d26dfdfe191a7d660190c2ca5080413df8bdaa2f2a5",
+      "translation_sha256": "c84d9f948ed602d4035640609245bc5ad59b63c1a2039ed1578b5017dc9c5c01"
     },
     {
       "source": "knowledge/INDEX.md",
       "translation": "locales/pt-BR/knowledge/INDEX.md",
-      "source_sha256": "1971d6f136b1eebd62fb39043f9fe3697b9c0e82d0b6a72a301f0b5201b54d19",
-      "translation_sha256": "a6234d5229fcc7069f09f80b63011b1de845f790eec81d75325b223d91ea7497",
-      "scope": "Checkout baseline metadata Published v1.6.0 references and current maintenance wording compared."
+      "source_sha256": "e40b8001072d05968d767fe9ba49302b500ce89a96ab8ac67d9deabbd858bb8f",
+      "translation_sha256": "115c91fba9a86a30872ce67d3cba66ca08ec6f04848ee1e22f9b3754d3206a07",
+      "scope": "Checkout baseline metadata Published v1.6.0 references and current maintenance wording compared. Compared the canonical collection, Knowledge authority, applicable context flow and human/AI guidance principles. Compared conditional routing and Knowledge reading order clarification in both languages."
     },
     {
       "source": "knowledge/README.md",
       "translation": "locales/pt-BR/knowledge/README.md",
-      "source_sha256": "531d56689163d4b43e2496231a454a096f4d5794017ebbb8d3f101a14462d50a",
-      "translation_sha256": "26a64f6adcd516e9463f319bd5896a325078e5fc2c0fa555dbc3d7b76ac70e15",
-      "scope": "Stable library metadata"
+      "source_sha256": "7e0303584d6ffc8a76df5ac90b93e6487dc062f4d54f561c8960510a8a56aba1",
+      "translation_sha256": "4598095d0d3da2dda174847836edeb89f6b1697e8c9ae3723f943548e3ae56e4",
+      "scope": "Stable library metadata Compared the published baseline and Knowledge purpose, philosophy and source-of-truth boundaries. Compared Knowledge map, canonical guidance flow and version wording in both languages."
     },
     {
       "source": "knowledge/REGISTRY.md",
       "translation": "locales/pt-BR/knowledge/REGISTRY.md",
-      "scope": "Agent responsibilities, inputs and outputs, recommended knowledge, workflow routing, optional-module status and activation conditions compared.",
-      "source_sha256": "796da064a4b3e69c803a93e95612f22e9115a645a372943a835045f3dd3efd7b",
-      "translation_sha256": "86f665fe7b742cf38d666b2573d54acf82f6bb65edd3f08da55df13b14cfbafe"
+      "scope": "Agent responsibilities, inputs and outputs, recommended knowledge, workflow routing, optional-module status and activation conditions compared. Compared the changed orchestration role and read-only technical-debt intake and routing where present. Compared conditional brief inputs and available project evidence for affected agents. Compared conditional routing and Knowledge reading order clarification in both languages.",
+      "source_sha256": "ed8a74241d2cbc4c03d87a5ea2a4bba5d3c5162e2fd315e77a6e207cc811d2a2",
+      "translation_sha256": "71684219136eafc28d085520b6956343932cade2f43bbf0bab8f67db719d84b0"
     },
     {
       "source": "locales/en-US/README.md",
@@ -880,9 +880,9 @@
     {
       "source": "protocols/PERFORMANCE_VALIDATION.md",
       "translation": "locales/pt-BR/protocols/PERFORMANCE_VALIDATION.md",
-      "scope": "Protocol purpose, required evidence, owner and recipient responsibilities, update conditions, handoff fields and identifiers compared.",
-      "source_sha256": "096461c3f9904f498a36ed0cf9ab134a134b175408ad42c41d35e560e925218f",
-      "translation_sha256": "33dc1798240c2cd361d110792026c20bd030f9bbd2aef883670aec6901bd5dd0"
+      "scope": "Protocol purpose, required evidence, owner and recipient responsibilities, update conditions, handoff fields and identifiers compared. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "bc9280daaf1c2c49acba8a0849d843f3020c464c956416d9369eed1185d5a9b6",
+      "translation_sha256": "bd1bfec22122b7b78507da340500be95ddaac9c2fb763f5fc97ebf12ad66afe5"
     },
     {
       "source": "protocols/TASK_UPDATE.md",
@@ -915,16 +915,16 @@
     {
       "source": "schemas/DESIGN.schema.md",
       "translation": "locales/pt-BR/schemas/DESIGN.schema.md",
-      "scope": "Field meanings, required versus optional content, conditional sections, examples and artifact identifiers compared.",
+      "scope": "Field meanings, required versus optional content, conditional sections, examples and artifact identifiers compared. Compared Portuguese design applicability and task status terminology against source and schemas.",
       "source_sha256": "d19b2fe2a43a98a8eaf59979abec99e6bf3a401912dd9dfd087784e08f0dd844",
-      "translation_sha256": "964c79d8d76b6b54bfb375b711b6f7b799d8734b8350b244818a6c4876c12f39"
+      "translation_sha256": "63b2d53d7f957dbf54de942c86c3baf09963548f0ae35d8ae2bd674eeac5c83b"
     },
     {
       "source": "schemas/PERFORMANCE_VALIDATION_REPORT.schema.md",
       "translation": "locales/pt-BR/schemas/PERFORMANCE_VALIDATION_REPORT.schema.md",
-      "scope": "Field meanings, required versus optional content, conditional sections, examples and artifact identifiers compared.",
-      "source_sha256": "4e0f8bc21a695a3067f94e2719eb6eb1b61605a4e53606af65b8d03b8e7cd85a",
-      "translation_sha256": "fe630d97c4a49119aee56ab61da6c42fcef7f78d3fb85916f66a59aca6ea0fdb"
+      "scope": "Field meanings, required versus optional content, conditional sections, examples and artifact identifiers compared. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "0730df9e42db3f4382ac545c90fcc5251aac31dd46acbd0b238256e202090f79",
+      "translation_sha256": "2cb01fc25983791dad6f90a634fac67ce48194bcb2774563e717ec0ab31f205e"
     },
     {
       "source": "schemas/PRD.schema.md",
@@ -936,9 +936,9 @@
     {
       "source": "schemas/PROJECT_KNOWLEDGE.schema.md",
       "translation": "locales/pt-BR/schemas/PROJECT_KNOWLEDGE.schema.md",
-      "scope": "Field meanings, required versus optional content, conditional sections, examples and artifact identifiers compared.",
-      "source_sha256": "24b4c044be4d2f1bbf79ca4179a896266b3aaa4cbae586578db6ad6be8e4b8e1",
-      "translation_sha256": "c5d9acf55796ac6009b1965493b574466670d19be87d7f70a1a3d41c73050de6"
+      "scope": "Field meanings, required versus optional content, conditional sections, examples and artifact identifiers compared. Compared optional post-delivery execution, available evidence and no-findings guidance in both languages.",
+      "source_sha256": "1879aab4302f12b6e37aef70fe77b611ab59fdda823263c92a4c76fa7d08f7db",
+      "translation_sha256": "a8743501b3d6c9b75387bddc41572cee7fa6387c521fae7617f9667237d5243c"
     },
     {
       "source": "schemas/SPRINT.schema.md",
@@ -978,9 +978,9 @@
     {
       "source": "workflows/NEW_PROJECT.md",
       "translation": "locales/pt-BR/workflows/NEW_PROJECT.md",
-      "scope": "Required explicit named adapter selection and validation guidance compared with PT-BR.",
-      "source_sha256": "50bb42e7d51f471e71c506c44d65da6ff5f84e77f6adbab2f4712c2be0a768e4",
-      "translation_sha256": "f5bf4e2a98fe1c5691d84d390c8ad72263fd3b9f6ad8fcb9c455a6241b3ca6e5"
+      "scope": "Required explicit named adapter selection and validation guidance compared with PT-BR. Compared the changed orchestration, optional post-delivery extraction and conditional brief context where present. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable. Compared applicability of web and non-web visual evidence in project contracts and readiness.",
+      "source_sha256": "25bb2741c31517ea63f45e87c0995d1407b3048084d074d404c3e294b17ce551",
+      "translation_sha256": "5acf31941c46b9a9ca88d909180231d1d7180b945ae046398e946cf89aeebd4b"
     },
     {
       "source": "workflows/REFACTOR.md",
@@ -992,9 +992,9 @@
     {
       "source": "workflows/STANDARD_DEVELOPMENT.md",
       "translation": "locales/pt-BR/workflows/STANDARD_DEVELOPMENT.md",
-      "scope": "Workflow sequence, entry and exit conditions, responsible roles, required artifacts, gates, exceptions and handoffs compared.",
-      "source_sha256": "cee3fffc0bf49364c9233402fdfa0653fa32dc102b66101734561935059f0897",
-      "translation_sha256": "dd93295c2eee0d5c17d1c19e4623044989dab0d9114012b37f5aa78bf0a95ecd"
+      "scope": "Workflow sequence, entry and exit conditions, responsible roles, required artifacts, gates, exceptions and handoffs compared. Compared the changed orchestration, optional post-delivery extraction and conditional brief context where present. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable.",
+      "source_sha256": "8bd9a34840be8202d0fc183c89d63dfd3714fffa8c5911dd8da48132954e2b59",
+      "translation_sha256": "aae27bb9b8039f468cf4f840d539e7717734012076e46610b7f21a8de6e8720b"
     },
     {
       "source": "workflows/TECH_DEBT_AUDIT.md",
@@ -1034,16 +1034,16 @@
     {
       "source": "project-skills/en-US/lf-design/SKILL.md",
       "translation": "locales/pt-BR/project-skills/lf-design/SKILL.md",
-      "scope": "Design skill activation, source routing, palette precedence, conditional motion, review evidence and project boundaries compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared.",
-      "source_sha256": "2989382cb82a999d85b208ad209fd77ad94688ac7862435c8c2931404a08c9bc",
-      "translation_sha256": "7b1aaa670ba8a3f793d0b5102fa6ff61566ed348e13646ec65b3a5585204c598"
+      "scope": "Design skill activation, source routing, palette precedence, conditional motion, review evidence and project boundaries compared. Contextual navigation, footer, CTA, reference styles and motion guidance compared. Compared conditional simulator routing in both languages.",
+      "source_sha256": "32da1007a02d2aad960b8ea2cb57505e4dbd689efdc3b3b6c5170defad05e076",
+      "translation_sha256": "60105c2ba61f02f629ab7cad145a5897d2fecb00defdeff5ee0322c9f4998b93"
     },
     {
       "source": "project-skills/en-US/lf-security-review/SKILL.md",
       "translation": "locales/pt-BR/project-skills/lf-security-review/SKILL.md",
-      "scope": "Scope, trust boundaries, applicable controls, nonintrusive review and evidence-based reporting compared.",
-      "source_sha256": "9ac2e93264f320ec8fd9ca4f23e06b4acc1aabf721af5a6c5443d2553194202f",
-      "translation_sha256": "a7f34884ae3323338717d91bd3007297ff8beb0d475668258ab9e44306b0ca1b"
+      "scope": "Scope, trust boundaries, applicable controls, nonintrusive review and evidence-based reporting compared. Compared 2026-12-04 updates on non-web performance applicability, contextual security inspection or test-report status where applicable. Compared contextual coverage of security and QA categories in both languages.",
+      "source_sha256": "9768728d28ab187d968bb9aa42d5ac119e8f999c2e7b3590131e4f539cc7836b",
+      "translation_sha256": "d65194d1c71593c6f106ffdadc6288c055dd4c5b612010f9e68113aced3b7c36"
     },
     {
       "source": "project-skills/en-US/lf-web-performance/SKILL.md",

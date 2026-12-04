@@ -35,10 +35,11 @@ implementação, validação da entrega e extração de conhecimento pós-entreg
    dois modos e suas evidências distintos; caso contrário, ignore esta etapa
    opcional.
     Usar somente a paleta padrão do LF não aciona a etapa do analista nem exige DESIGN.md.
-10. Em projetos web ou visuais, use
+10. Em projetos web, use
     `knowledge/ENGINEERING_DESIGN_PERFORMANCE.md` para definir perfis
     mobile/desktop, rotas críticas, candidatos a LCP, estados responsivos e
     orçamentos iniciais antes da aprovação da arquitetura.
+    Para interfaces visuais não web, defina jornadas, critérios e evidências específicas do projeto usando o protocolo de performance.
     Quando houver movimento ou um simulador visual interativo orientado por
     modelo explicitamente solicitado no escopo, use também
     `knowledge/ENGINEERING_MOTION_DESIGN.md` para as orientações condicionais
@@ -72,13 +73,15 @@ implementação, validação da entrega e extração de conhecimento pós-entreg
     modelo interativo quando houver um simulador orientado por modelo no escopo.
 17. Use Documentation para manter `README.md`, `docs/`, `.ai/` e `.ai/state/`
     sincronizados com a implementação e os resultados de QA.
-18. Use Tech Lead para consolidar evidências, revisar resultados mobile/desktop
-    separados e aprovar, bloquear ou redirecionar a entrega.
+18. Use Tech Lead para consolidar evidências, revisar resultados web mobile/desktop
+    separados e evidências visuais não web quando aplicáveis, e aprovar, bloquear
+    ou redirecionar a entrega.
 19. Peça ao usuário validação manual e registre correções, remoções ou melhorias.
 20. Encaminhe correções ao agente ou etapa de implementação responsável quando
     afetarem escopo, arquitetura, documentação, qualidade ou risco de entrega.
-21. Depois da aprovação do Tech Lead e da validação manual, use Engineering
-    Knowledge Extractor para produzir `PROJECT_KNOWLEDGE.md`.
+21. Depois da aprovação do Tech Lead e da validação manual, use opcionalmente
+    Engineering Knowledge Extractor para produzir `PROJECT_KNOWLEDGE.md` quando
+    solicitado ou incluído no escopo aprovado. Isso não é gate de entrega.
 22. Mantenha `.ai/workflow.md`, `.ai/handoff.md`, `.ai/decisions.md`,
     `.ai/tasks.md`, `.ai/artifacts.md` e `.ai/state/` atualizados durante a
     execução.
@@ -99,8 +102,9 @@ Engineering Manager
   -> QA Security
   -> Documentation
   -> Tech Lead
-  -> Engineering Knowledge Extractor
-  -> Revisão humana / mantenedor do Framework
+  -> Validação manual / entrega
+  -> Engineering Knowledge Extractor (opcional após entrega)
+  -> Revisão humana / mantenedor do Framework (quando houver recomendações)
 ```
 
 ## Regras condicionais
@@ -119,8 +123,9 @@ Engineering Manager
   revisado, ou quando houver um simulador visual interativo orientado por modelo
   explicitamente solicitado no escopo. Caso contrário, registre a dispensa
   condicional; não introduza uma biblioteca nem uma nova fase de workflow.
-- Engineering Knowledge Extractor executa após a aprovação da entrega. Ele
-  recomenda melhorias para o Framework, mas não o modifica.
+- Engineering Knowledge Extractor executa somente quando solicitado ou incluído
+  no escopo aprovado, após aprovação da entrega e validação manual. Ele recomenda
+  melhorias, mas não modifica o Framework; a extração não é gate de entrega.
 - Selecione explicitamente um adapter de CLI suportado em cada bootstrap:
   Codex, Claude Code, Gemini CLI ou OpenCode.
 - Se um artefato upstream estiver ausente, crie-o primeiro ou registre a
@@ -151,7 +156,7 @@ Engineering Manager
 - `docs/ARCHITECTURE.md`
 - `docs/SPRINTS.md`
 - `docs/ADR.md`
-- `PROJECT_KNOWLEDGE.md`, após aprovação da entrega e extração de conhecimento
+- `PROJECT_KNOWLEDGE.md`, somente quando a extração opcional pós-entrega for solicitada ou incluída no escopo aprovado
 - `CLAUDE.md`, `GEMINI.md` ou `opencode.jsonc`, somente quando o adapter
   correspondente estiver selecionado
 
@@ -166,8 +171,8 @@ Engineering Manager
 6. Consolide as evidências da entrega com Tech Lead.
 7. Solicite validação manual ao usuário.
 8. Aplique correções ou remoções aprovadas dentro do projeto cliente.
-9. Gere `PROJECT_KNOWLEDGE.md` com Engineering Knowledge Extractor.
-10. Envie recomendações de melhoria do Framework para revisão humana.
+9. Se solicitado ou incluído no escopo aprovado, gere `PROJECT_KNOWLEDGE.md` com Engineering Knowledge Extractor após aprovação da entrega e validação manual.
+10. Envie eventuais recomendações de melhoria do Framework para revisão humana.
 
 ## Checklist de prontidão
 
@@ -184,12 +189,12 @@ Engineering Manager
 - Os arquivos necessários de `.ai/` e `.ai/state/` existem e não contêm
   placeholders operacionais `TBD` sem resolução.
 - A análise de design condicional foi concluída ou explicitamente ignorada.
-- A análise de performance condicional foi concluída para mobile e desktop ou
-  explicitamente marcada como não aplicável para projeto não visual; a Revisão
-  de modelo interativo foi concluída ou marcada como não aplicável conforme o
-  escopo do simulador.
+- A análise de performance condicional cobre perfis web mobile/desktop separados
+  e evidências visuais não web específicas quando aplicáveis, ou está marcada
+  como não aplicável para projeto não visual; a Revisão de modelo interativo foi
+  concluída ou marcada como não aplicável conforme o escopo do simulador.
 - A aprovação do usuário está registrada antes da implementação.
 - Revisão, QA/Security, documentação e validação do Tech Lead estão planejadas;
   projetos web/visuais incluem o protocolo e o relatório de performance.
-- A extração de conhecimento pós-entrega está planejada por meio de
-  `PROJECT_KNOWLEDGE.md`.
+- A extração opcional de conhecimento pós-entrega está planejada somente quando
+  solicitada ou incluída no escopo aprovado.

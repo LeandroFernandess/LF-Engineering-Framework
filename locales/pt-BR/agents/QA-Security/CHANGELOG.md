@@ -11,6 +11,12 @@ O formato segue a estratégia de versionamento do LF Engineering System.
 
 ## Alterado
 
+- Distinguidos o relatório e as entradas da validação de entrega dos da auditoria separada de dívida técnica.
+
+- Esclarecidas as entradas condicionais de `PROJECT_BRIEF.md` e sua alternativa aprovada e registrada.
+
+- Esclarecido que uma avaliação separada de dívida técnica é delimitada, somente leitura e não exige revisão de sprint anterior.
+
 - Especificação e perfil de execução do agente tornados independentes de fornecedor e
   harness; a seleção de modelo fica a cargo do ambiente consumidor.
 

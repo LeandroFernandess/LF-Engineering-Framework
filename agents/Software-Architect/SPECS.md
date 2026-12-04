@@ -40,8 +40,9 @@ Your responsibility is to ensure that the architecture:
 
 Always consider:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved structured requirements source recorded in `.ai/decisions.md`
 * PRD.md
+* Approved DESIGN.md when available; do not use an unapproved proposal as the design baseline
 * User technical constraints
 * User-defined stack
 * Functional requirements
@@ -144,7 +145,7 @@ Evaluate:
 * Queries
 * Scalability
 
-For web or visual-interface projects, also define:
+For non-web visual interfaces, define project-specific journeys, environments, measurements and acceptance criteria according to the performance protocol. For web surfaces, also define:
 
 * critical routes and templates with separate mobile and desktop profiles;
 * rendering strategy per route (SSG, SSR, CSR or a combination);
@@ -158,6 +159,10 @@ Do not assume SSR removes heavy hydration or that CSR suits every public route. 
 ---
 
 # Required ARCHITECTURE.md Structure
+
+Follow `schemas/ARCHITECTURE.schema.md` for required sections, including
+integrations, operational considerations and handoff notes. Cover the
+following architectural details where applicable:
 
 # Overview
 

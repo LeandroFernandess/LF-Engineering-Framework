@@ -67,6 +67,7 @@ Allowed values:
 * `BUG_FIX`
 * `REFACTOR`
 * `DOCUMENTATION`
+* `TECH_DEBT_AUDIT`
 * `UNKNOWN`
 
 Use `UNKNOWN` when the prompt does not provide enough information to safely choose one of the defined workflow types.
@@ -135,7 +136,7 @@ The Engineering Manager Agent must not:
 
 ## Work Type
 
-NEW_PROJECT | STANDARD_DEVELOPMENT | BUG_FIX | REFACTOR | DOCUMENTATION | UNKNOWN
+NEW_PROJECT | STANDARD_DEVELOPMENT | BUG_FIX | REFACTOR | DOCUMENTATION | TECH_DEBT_AUDIT | UNKNOWN
 
 ## Confidence
 
@@ -181,7 +182,7 @@ PROCEED | NEEDS_CLARIFICATION
 Ask for clarification when:
 
 * The work type cannot be classified with reasonable confidence.
-* The request could affect production, security, data integrity or business-critical scope.
+* A high-risk effect on production, security, data integrity or business-critical scope lacks explicit authorization.
 * The prompt conflicts with framework or project boundary rules.
 * The user asks for destructive actions without explicit confirmation.
 * Required context is missing and assumptions would materially change execution.

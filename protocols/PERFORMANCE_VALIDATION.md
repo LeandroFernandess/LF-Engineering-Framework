@@ -3,16 +3,31 @@
 ## Objective
 
 Define a repeatable, evidence-based performance and responsive-experience gate
-for projects with web or visual interfaces. The protocol validates mobile and
-desktop independently while preserving accessibility, functionality and visual
-identity.
+for projects with web or visual interfaces. For web surfaces, the protocol
+validates mobile and desktop independently while preserving accessibility,
+functionality and visual identity.
 
 ## When To Use
 
 Use this protocol when a project has a web UI, public site, authenticated
-interface, dashboard, checkout, catalog, search, form or other visual route.
+interface, dashboard, checkout, catalog, search, form or another visual interface.
 For non-visual systems, record `Not applicable` and identify the inspected
 surface instead of inventing browser measurements.
+
+## Non-web visual interfaces
+
+For native applications and terminal user interfaces, apply the design and
+accessibility requirements relevant to the actual surface. Browser routes,
+Lighthouse scores, Core Web Vitals and web-specific mobile/desktop profiles are
+not applicable unless a web surface is also in scope. Record that distinction in
+`docs/PERFORMANCE_VALIDATION_REPORT.md`. Define project-specific critical journeys,
+environments, repeatable measurements and acceptance criteria before validation;
+record the evidence, results, limitations, owner and decision. Do not invent a
+universal numerical threshold. For mixed projects, apply the web gate below to
+web surfaces and document the non-web evidence separately.
+
+The remaining route, browser measurement and field-data sections describe web
+surfaces; apply motion and interactive-model review wherever relevant.
 
 ## Owners and Handoffs
 

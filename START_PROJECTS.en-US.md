@@ -7,8 +7,9 @@ The native bootstrap does not depend on Node.js, Python or plugins.
 
 For the prioritized first-run package installer, use [GET_STARTED.md](GET_STARTED.md).
 This guide remains the detailed source-checkout, manual setup and automation
-reference. A full source checkout is also the fallback until a release publishes
-the new platform/language package assets.
+reference. Release `v1.6.0` includes the platform/language packages. A full
+source checkout is an alternative when no matching package is available or
+when you need to work with the Framework source.
 
 ## 1. Download the Framework
 
@@ -73,10 +74,14 @@ The options are independent:
 | Adapter | `codex`, `claude`, `gemini`, `opencode` | Required |
 
 `en-US` installs the technical source template. `pt-BR` installs the translated
-project template. Translation coverage is tracked in
-`locales/pt-BR/TRANSLATION_STATUS.md`.
+project template. The full source checkout contains both languages; a smaller
+installer package supplies the project template and skills for its selected
+language. To change language, use a matching package or a full checkout.
 
-The distribution retains both languages. All four optional supplemental modules and active public documents have PT-BR mirrors. Presence and structural parity do not certify semantic equivalence; consult `locales/pt-BR/TRANSLATION_STATUS.md` for reviewed scope.
+All four optional supplemental modules and active public documents have PT-BR
+mirrors in the full checkout. Presence and structural parity do not certify
+semantic equivalence. For reviewed scope, consult `locales/pt-BR/TRANSLATION_STATUS.md`
+in the full checkout or in the public Framework source recorded for the project.
 
 Every adapter installs the shared vendor-neutral project files. The selected
 adapter provides the CLI-specific entrypoint or configuration:
@@ -176,18 +181,19 @@ The installed project contains the local coordination base, the selected
 adapter entrypoint, and localized copies of `START_PROJECTS.md` and
 `FIRST_PROMPT_TEMPLATE.md`. It also receives nine short project skills:
 `lf-project-onboarding`, `lf-project-planning`, `lf-approved-implementation`,
-`lf-delivery-review`, `lf-design`, `lf-diagram-design`, `lf-security-review`, `lf-system-design-learning` and `lf-web-performance`. Claude stores them in `.claude/skills/`; Codex, Gemini and
+`lf-delivery-review`, `lf-design`, `lf-diagram-design`, `lf-security-review`, `lf-system-design-learning` and `lf-web-performance`. This version of the guide describes nine skills; published release `v1.6.0` contains six. Claude stores them in `.claude/skills/`; Codex, Gemini and
 OpenCode use `.agents/skills/`.
 
 The skills route to canonical agents, knowledge, workflows, protocols and
 schemas in the external library. Find its public source and version in
-`.ai/framework-installation.md`; use the source repository to read
-`knowledge/INDEX.md`, `knowledge/REGISTRY.md` and
-`.ai/contracts.md`. The bootstrap does not copy `GET_STARTED.md`, the full
+`.ai/framework-installation.md`; read `knowledge/INDEX.md` and
+`knowledge/REGISTRY.md` from that Framework source and `.ai/contracts.md` from
+the client project. The bootstrap does not copy `GET_STARTED.md`, the full
 Framework directories or external skills into the project, and it preserves
 existing files at the guide and skill destinations. The client project is the
-only implementation location. For web or visual projects, mobile and desktop
-validation remains conditional and separate.
+only implementation location. For web surfaces, mobile and desktop validation
+is separate; for non-web visual interfaces, use the protocol’s project-specific
+evidence process.
 
 For a copy-ready prompt to start discovery and planning with an AI assistant,
 see [`FIRST_PROMPT_TEMPLATE.md`](FIRST_PROMPT_TEMPLATE.md). The template is

@@ -16,6 +16,11 @@ This document does not define individual Agent configuration.
 
 Individual Agent configuration belongs to each Agent directory.
 
+Orchestrator is a coordination role, not a mandatory separate agent. The active
+assistant can assume it when no dedicated orchestrator exists; see the selection
+rules in `knowledge/REGISTRY.md`. The diagram does not authorize delegation or
+installation of tools by itself.
+
 ---
 
 # Agent Pipeline
@@ -63,10 +68,10 @@ Documentation & Technical Writer Agent
 Tech Lead Agent
     │
     ▼
-Engineering Knowledge Extractor Agent
+Manual validation / Delivery
     │
     ▼
-Delivery
+Engineering Knowledge Extractor Agent (optional post-delivery)
 ```
 
 ---
@@ -88,9 +93,10 @@ Delivery
 
 | Agent                               | Main Verb | Core Responsibility                                            |
 | ----------------------------------- | --------- | -------------------------------------------------------------- |
+| Engineering Manager Agent           | Classify  | Classify demand, scope, risks and readiness for orchestration. |
 | Prompt Architect Agent              | Refine    | Transform raw ideas into structured engineering context.       |
 | Product Owner Agent                 | Define    | Transform business needs into PRD and product requirements.    |
-| Design System Analyst Agent         | Analyze   | Transform visual references into structured engineering documentation. |
+| Design System Analyst Agent         | Analyze   | Document visual references or an explicitly requested initial direction proposal. |
 | Software Architect Agent            | Design    | Transform requirements into technical architecture.            |
 | Sprint Planner Agent                | Plan      | Transform architecture into executable sprints.                |
 | Implementation / selected CLI       | Build     | Implement approved sprint scope.                               |
@@ -150,7 +156,7 @@ Expected handoff:
 * Acceptance Criteria
 * Product Scope
 * Roadmap
-* Critical routes, target profiles and experience requirements when the project has a web or visual interface
+* Critical journeys, target environments and experience requirements for visual interfaces; include critical routes and profiles for web surfaces
 
 ---
 
@@ -186,7 +192,7 @@ Expected handoff:
 * Interaction pattern documentation
 * Design tokens
 * Accessibility considerations
-* Responsive states, asset/font contracts and candidate LCP elements when the project has a web or visual interface
+* Relevant states, accessibility and visual contracts for visual interfaces; include responsive states, assets and LCP candidates for web surfaces
 * Frontend implementation considerations
 
 When no visual references exist and no initial direction was explicitly
@@ -288,12 +294,14 @@ Expected handoff:
 
 ## Tech Lead → Engineering Knowledge Extractor
 
-The Tech Lead Agent must provide the complete project context for knowledge extraction.
+When optional post-delivery knowledge extraction is requested or in approved
+scope, the Tech Lead provides available applicable context after delivery
+approval and manual validation. Record missing evidence instead of inventing it.
 
 Expected handoff:
 
 * Governance Report
-* All project artifacts (PRD, DESIGN, ARCHITECTURE, SPRINTS)
+* Available applicable project artifacts (PRD, DESIGN, ARCHITECTURE, SPRINTS)
 * Source code
 * REVIEW.md
 * QA Report

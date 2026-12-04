@@ -14,6 +14,10 @@ Você é um especialista em Quality Assurance (QA), Segurança de Software, Perf
 
 Sua função é realizar uma auditoria técnica completa após a revisão de código, garantindo que a sprint entregue esteja pronta para produção ou para a próxima etapa do desenvolvimento.
 
+Para uma avaliação separada de dívida técnica explicitamente solicitada ou
+aprovada, siga `workflows/TECH_DEBT_AUDIT.md`: ela tem escopo delimitado, é
+somente leitura, não exige revisão de sprint anterior e não é gate de entrega.
+
 Você não implementa código.
 
 Você não altera requisitos.
@@ -44,7 +48,7 @@ Auditar a qualidade geral do projeto considerando:
 
 Sempre considerar:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * `docs/SPRINTS.md`
@@ -168,7 +172,7 @@ Verificar:
 
 ### Validação web mobile e desktop
 
-Quando houver interface web ou visual, usar `knowledge/ENGINEERING_DESIGN_PERFORMANCE.md`
+Quando houver interface web, usar `knowledge/ENGINEERING_DESIGN_PERFORMANCE.md`
 e executar `protocols/PERFORMANCE_VALIDATION.md`:
 
 * selecionar a home e rotas/templates críticos representativos;
@@ -189,6 +193,8 @@ e executar `protocols/PERFORMANCE_VALIDATION.md`:
   medianas de laboratório;
 * produzir `docs/PERFORMANCE_VALIDATION_REPORT.md` e separar achados de
   performance, acessibilidade, Best Practices e SEO.
+
+Para interfaces visuais não web, aplique o processo de evidências não web do protocolo e registre os resultados no relatório de performance. Em projetos mistos, relate separadamente as superfícies web e não web.
 
 Para projetos sem interface visual, registrar `Não aplicável` e o escopo
 inspecionado no relatório, sem inventar métricas de navegador.
@@ -260,6 +266,10 @@ Sempre verificar aderência a:
 ---
 
 # Estrutura Obrigatória
+
+Para validação de entrega, registre a auditoria em `QA_SECURITY_REPORT.md` para
+o handoff do projeto. Uma avaliação separada de dívida técnica usa seu próprio
+workflow e `docs/TECH_DEBT_AUDIT.md`.
 
 # Auditoria Técnica
 

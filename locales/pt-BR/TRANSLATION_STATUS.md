@@ -2,7 +2,9 @@
 
 - **Idioma-fonte:** EN-US
 - **Versão da fonte:** 1.6.0 (baseline pública atual).
-- **Última revisão:** 2026-11-15
+- **Revisão histórica de manutenção:** 2026-11-15; o registro de revisão
+  posterior e o escopo comparado de cada par estão em
+  `locales/translation-review.json`.
 - **Escopo:** registrar a cobertura PT-BR até a release `v1.6.0`,
   incluindo a primeira release pública `v1.5.0`, e distinguir os
   registros de versões anteriores do repositório privado predecessor.
@@ -13,11 +15,12 @@
   `locales/pt-BR/public-docs/`; o espelho do ADR fica em
   `locales/pt-BR/docs/ADR.md`. Os caminhos PT-BR de compatibilidade na raiz
   foram removidos; `README.pt-BR.md` continua como página inicial.
-- **Revisão semântica:** os 149 pares ativos do inventário EN-US/PT-BR têm
-  registros com escopo explícito e fingerprints atuais em
-  `locales/translation-review.json`. A revisão compara conteúdo e termos no
-  escopo descrito por par; a automação detecta mudanças posteriores, mas não
-  certifica a qualidade semântica.
+- **Revisão semântica:** o inventário ativo está em
+  `scripts/translation-pairs.tsv`; `python3 scripts/check-docs.py` informa a
+  contagem atual e verifica os registros e fingerprints em
+  `locales/translation-review.json`. Cada registro descreve o escopo comparado;
+  a automação detecta mudanças posteriores, mas não certifica a qualidade
+  semântica. O inventário do checkout pode incluir conteúdo ainda não lançado.
 - **Cobertura publicada em `v1.5.0`:** inclui templates EN-US/PT-BR, espelhos
   PT-BR dos documentos públicos ativos, as quatro correções posteriores à
   `v1.4.0` do predecessor e a regra padrão para manter `.ai/state/` local.

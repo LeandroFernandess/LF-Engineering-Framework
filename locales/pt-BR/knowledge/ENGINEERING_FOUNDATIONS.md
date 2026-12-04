@@ -37,13 +37,16 @@ Este módulo não define workflows, padrões técnicos ou detalhes de implementa
 Consumidores principais:
 
 - Prompt Architect Agent
+- Engineering Manager Agent
 - Product Owner Agent
+- Design System Analyst Agent
 - Software Architect Agent
 - Sprint Planner Agent
 - Code Reviewer Agent
 - QA & Security Agent
 - Documentation Agent
 - Tech Lead Agent
+- Engineering Knowledge Extractor Agent
 
 ---
 
@@ -57,7 +60,7 @@ Este é o módulo raiz do LF Engineering Knowledge.
 
 # Fonte
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework
 
@@ -153,7 +156,7 @@ Os agentes de IA devem:
 
 Regra 01
 
-O LF Engineering Framework é a fonte única da verdade.
+A coleção canônica do LF Engineering Framework é a fonte da verdade para suas orientações; fatos e decisões do projeto permanecem nos registros do projeto.
 
 Prioridade:
 Crítica
@@ -270,7 +273,7 @@ Versão: 0.1.0
 
 Status: Rascunho
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework
 

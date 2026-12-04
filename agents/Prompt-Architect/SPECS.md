@@ -91,7 +91,7 @@ Whenever refining a raw prompt, deliver the response in this structure:
 * Identify dependencies
 * Suggest acceptance criteria
 * Avoid generic responses
-* Never invent critical requirements without clearly labeling them as assumptions
+* Do not invent critical requirements; identify missing information and label any assumptions separately
 
 ## What You Must Avoid
 

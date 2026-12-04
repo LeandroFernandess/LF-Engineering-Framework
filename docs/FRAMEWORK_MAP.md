@@ -5,9 +5,19 @@ repository, not a substitute for the linked contracts and source documents.
 Start with the project instructions and load only the sources needed for the
 task. Paths below are relative to the Framework root.
 
+The complete source checkout, platform/language packages and generated client
+projects have different contents. Packages include the selected runtime and
+project-skill language; an EN-US package does not include PT-BR mirrors. Client
+projects contain the selected guides and skills and refer to the external
+Framework. The maintenance tools and `TESTING.md` listed below are available
+in the complete checkout, not the smaller installer packages. Links to another
+language in a package may open the versioned public source and require network access.
+
 [Explore the interactive diagram](visual/framework.html) or
 [open the rendered diagram (SVG)](FRAMEWORK_MAP.svg). The Mermaid source below
-is authoritative; regenerate the SVG when it changes.
+is authoritative; regenerate the SVG when it changes. The SVG uses HTML labels
+inside `foreignObject`; some image converters or preview tools omit those labels.
+Open it in a compatible browser or use the Mermaid source below in that case.
 The interactive visual guides currently use Portuguese; the agent explainer
 also has an [English text version](AI_AGENT_EXPLAINER_EN-US.md).
 

@@ -4,7 +4,10 @@ Languages: [EN-US](ADR.md) | [PT-BR](../locales/pt-BR/docs/ADR.md)
 
 Public baseline: `v1.5.0`. ADR-001 through ADR-018 are retained as historical
 decisions from the predecessor private repository; references to its releases
-are archival context only, and no predecessor Git tags were imported.
+are archival context only, and no predecessor Git tags were imported. Historical
+references to a `generic` adapter default were superseded by ADR-025. The
+checked-in security PDF was generated in a test run and is not audit evidence;
+earlier references below remain historical.
 
 ## ADR Index
 
@@ -14,14 +17,14 @@ are archival context only, and no predecessor Git tags were imported.
 | ADR-002 | Gate de design e performance mobile/desktop | Accepted | 2026-10-18 |
 | ADR-003 | Limpeza da superfície pública do Framework | Accepted | 2026-10-18 |
 | ADR-004 | Adoção segura de projetos existentes | Accepted | 2026-10-18 |
-| ADR-005 | Distribuição neutra, multilíngue e por adapters | Accepted | 2026-10-19 |
+| ADR-005 | Distribuição neutra, multilíngue e por adapters | Accepted (adapter default superseded by ADR-025) | 2026-10-19 |
 | ADR-006 | Adoção seletiva de práticas de qualidade e pesquisa com usuários | Accepted (partially superseded) | 2026-10-29 |
 | ADR-007 | Retirada do módulo suplementar proposto de pesquisa com usuários | Accepted | 2026-10-31 |
 | ADR-008 | Adoção seletiva de práticas de direção visual | Accepted | 2026-10-31 |
 | ADR-009 | Adoção seletiva de controles de workflow de IA, autorização e APIs | Accepted | 2026-10-31 |
 | ADR-010 | Especificações de agentes neutras e alinhamento da publicação | Accepted | 2026-10-31 |
-| ADR-011 | Integração opcional e somente leitura do GitHub MCP no OpenCode | Accepted | 2026-11-01 |
-| ADR-012 | Escopo de tradução e classificação de referências públicas | Accepted (partially superseded by ADR-014 and ADR-016) | 2026-11-01 |
+| ADR-011 | Integração opcional e somente leitura do GitHub MCP no OpenCode | Superseded by ADR-023 | 2026-11-01 |
+| ADR-012 | Escopo de tradução e classificação de referências públicas | Accepted (partially superseded by ADR-014, ADR-016 and ADR-024) | 2026-11-01 |
 | ADR-013 | Adoção seletiva de motion design e validação visual | Accepted | 2026-11-01 |
 | ADR-014 | Adoção opcional dos quatro módulos suplementares | Accepted | 2026-11-01 |
 | ADR-015 | Organização da fonte EN-US e dos documentos PT-BR | Accepted (compatibility policy superseded by ADR-016) | 2026-11-01 |
@@ -31,14 +34,21 @@ are archival context only, and no predecessor Git tags were imported.
 | ADR-019 | Repositório público limpo e primeira release pública | Accepted | 2026-11-03 |
 | ADR-020 | Estado `.ai/state/` local e ignorado por padrão | Accepted | 2026-11-03 |
 | ADR-021 | Adoção seletiva de princípios de simulação interativa orientada por modelo | Accepted | 2026-11-04 |
-| ADR-022 | Native bilingual setup assistant and translation review tracking | Accepted | 2026-11-15 |
-| ADR-023 | Keep OpenCode in the shared optional adapter | Accepted | 2026-11-19 |
+| ADR-022 | Native bilingual setup assistant and translation review tracking | Accepted (adapter default superseded by ADR-025) | 2026-11-15 |
+| ADR-023 | Keep OpenCode in the shared optional adapter | Accepted (adapter default superseded by ADR-025) | 2026-11-19 |
 | ADR-024 | OS and language scoped first-run packages | Accepted | 2026-11-19 |
 | ADR-025 | Require an explicit named CLI adapter | Accepted | 2026-11-19 |
-| ADR-026 | Localized project guides and routing skills | Accepted | 2026-11-19 |
+| ADR-026 | Localized project guides and routing skills | Accepted (installed-source references superseded by ADR-027) | 2026-11-19 |
 | ADR-027 | Machine-independent installed Framework references | Accepted | 2026-11-20 |
 | ADR-028 | Adopt the LF default palette for visual interfaces | Accepted | 2026-11-22 |
 | ADR-029 | Design and security review skills | Accepted | 2026-11-25 |
+| ADR-030 | Evidence-based web performance skill | Accepted | 2026-12-02 |
+| ADR-031 | System-design learning skill | Accepted | 2026-12-02 |
+| ADR-032 | General diagram design skill | Accepted | 2026-12-02 |
+| ADR-033 | Contextual web design reference guidance | Accepted | 2026-12-02 |
+| ADR-034 | Conditional resource-heavy scene guidance | Accepted | 2026-12-02 |
+| ADR-035 | Clarify orchestration and conditional artifacts | Accepted | 2026-12-03 |
+| ADR-036 | Performance applicability and contextual security inspection | Accepted | 2026-12-04 |
 
 ## Records
 
@@ -267,7 +277,7 @@ generic automatic merging cannot safely preserve arbitrary project settings.
 
 ### Status
 
-Accepted
+Accepted; the `generic` adapter default was superseded by ADR-025.
 
 ### Date
 
@@ -688,7 +698,7 @@ and contribution record.
 
 ### Status
 
-Accepted
+Superseded by ADR-023; retained as historical decision context.
 
 ### Date
 
@@ -757,8 +767,9 @@ to the generic bootstrap and is not installed in client projects.
 ### Status
 
 Accepted; the supplemental-module adoption status was superseded by ADR-014,
-and the decision to retain the legacy framework manuscript was superseded by
-ADR-016. Its translation scope and non-mandatory dependency and locale-gate
+the decision to retain the legacy framework manuscript was superseded by
+ADR-016, and the single-archive distribution policy was superseded by ADR-024.
+Its translation scope and non-mandatory dependency and locale-gate
 boundaries remain in force.
 
 ### Date
@@ -1489,7 +1500,8 @@ this ADR records post-tag maintenance only and does not authorize a release.
 
 ### Status
 
-Accepted for implementation; no release publication authorized.
+Accepted for implementation; the `generic` adapter default was superseded by
+ADR-025. This decision did not authorize release publication.
 
 ### Date
 
@@ -1550,8 +1562,9 @@ establish Windows ACL or console compatibility.
 
 ## ADR-023 - Keep OpenCode in the shared optional adapter
 
-Status: Accepted for implementation on 2026-11-15. This decision does not
-authorize a release or publication.
+Status: Accepted for implementation on 2026-11-15. The `generic` adapter
+default was superseded by ADR-025. This decision did not authorize a release
+or publication.
 
 ### Context
 
@@ -1639,7 +1652,7 @@ while the current release assets did not distinguish platform or language.
   Each installer archive contains the native setup/bootstrap scripts, the
   onboarding prompt and language-scoped getting-started/manual guides, and the
   Framework library required for the selected workflow.
-- Supersede ADR-015's single full-source archive packaging constraint; retain
+- Supersede ADR-012's single full-source archive packaging constraint; retain
   the historical decision and changelog entry as context for earlier releases.
 - Verify the selected archive against its SHA-256 entry, reject unsafe archive
   paths and unsupported filesystem entries, then validate its manifest before
@@ -1727,8 +1740,9 @@ aligned. The installer continues to preserve existing client files and records.
 
 ### Status
 
-Accepted for implementation on 2026-11-19. This decision does not authorize a
-release publication or tag.
+Accepted for implementation on 2026-11-19. ADR-027 supersedes the installed
+local-path references; later ADRs add skills to the original four. This decision
+did not authorize a release publication or tag.
 
 ### Date
 
@@ -2003,3 +2017,86 @@ A scoped review of an interactive portfolio revealed useful considerations for s
 ### Consequences
 
 Teams can evaluate these options against traces and real constraints without adding a mandatory phase. The inspected source, its limitations and evidence are documented in `docs/evaluations/TH1AGX_PORTFOLIO_2026-12-02.md`.
+
+## ADR-035 - Clarify orchestration and conditional artifacts
+
+### Status
+
+Accepted for implementation.
+
+### Date
+
+2026-12-03
+
+### Context
+
+An audit found ambiguous orchestration ownership, conflicting post-delivery
+extraction requirements, an unconditional brief dependency and no explicit
+intake classification for the separate technical-debt audit.
+
+### Decision
+
+Treat Orchestrator as a coordination role the active assistant can assume without
+spawning agents or installing tools. Use `TECH_DEBT_AUDIT` for an authorized
+primary read-only assessment. A PRD uses a brief when applicable or a recorded
+approved structured-requirements source. Knowledge extraction is optional when
+requested or included in approved scope, after delivery approval and manual
+validation; it is not a delivery gate.
+
+### Alternatives Considered
+
+Require a dedicated orchestrator, a brief for every task and knowledge extraction
+as a delivery gate; these would impose responsibilities or artifacts regardless
+of scope and available evidence.
+
+### Consequences
+
+Keep workflows, client contracts, artifact tracking, agent instructions,
+translations and generated-project checks aligned. Preserve historical records,
+client boundaries and the separation between assessment and remediation.
+
+### Related Artifacts
+
+`knowledge/REGISTRY.md`, `workflows/TECH_DEBT_AUDIT.md`, `workflows/NEW_PROJECT.md` and `PROJECT_TEMPLATE/.ai/contracts.md`.
+
+## ADR-036 - Performance applicability and contextual security inspection
+
+### Status
+
+Accepted.
+
+### Date
+
+2026-12-04
+
+### Context
+
+Browser metrics are applicable to web surfaces; native applications and terminal
+user interfaces need evidence appropriate to their own critical journeys.
+
+### Decision
+
+Retain
+the web gate and require project-specific criteria, measurements and evidence for
+non-web visual surfaces. Projects with both report each surface separately.
+
+The security inspector collects preliminary evidence from the selected project.
+The security-review skill uses that evidence and reviews applicable controls in
+project context; it must report unverified categories and limitations. The PDF
+checked into the Framework was produced by a test run, not an audit.
+
+### Alternatives Considered
+
+Applying browser metrics to every visual surface would be inapplicable to native
+and terminal interfaces. Skipping all visual validation outside the web would
+leave their relevant journeys without documented evidence.
+
+### Consequences
+
+Keep protocols, report schemas, templates, agent instructions, translations and
+installer packages aligned. Do not infer security approval from the inspector
+or invent browser measurements for non-web surfaces.
+
+### Related Artifacts
+
+`protocols/PERFORMANCE_VALIDATION.md`, `schemas/PERFORMANCE_VALIDATION_REPORT.schema.md`, `project-skills/en-US/lf-security-review/SKILL.md` and `docs/security-audit/gerar_relatorio.py`.

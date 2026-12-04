@@ -71,7 +71,8 @@ Este módulo não:
 - Página de instalação: <https://www.rtk-ai.app/docs/getting-started/installation/>
 - Agentes compatíveis: <https://www.rtk-ai.app/docs/getting-started/supported-agents/>
 
-Consultado em: 2026-09-03.
+Consultado em: 2026-09-03. As observações de instalação, configuração e
+workspace abaixo descrevem aquela avaliação, não o checkout ou ambiente atual.
 
 A release instalada pelo usuário informou ser `rtk 0.47.0`.
 
@@ -463,7 +464,7 @@ Não foram executados `rtk init`, `rtk init --global`, instalação de plugin Op
 
 ## Limitação de escopo
 
-A raiz LF é um Framework documental e não tem metadados Git nem executor de testes de aplicação. As verificações locais comprovam somente observações de instalação, reescrita e configuração. Não estabelecem economia, equivalência semântica, sobrecarga de performance ou comportamento de agente em projeto cliente real.
+A raiz LF avaliada era um Framework documental sem metadados Git nem executor de testes de aplicação naquela época. As verificações locais comprovam somente observações de instalação, reescrita e configuração. Não estabelecem economia, equivalência semântica, sobrecarga de performance ou comportamento de agente em projeto cliente real.
 
 ---
 

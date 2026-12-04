@@ -36,7 +36,7 @@ demanda é ambígua, arriscada ou está fora do modelo operacional esperado.
 
 * Receber o prompt bruto do usuário.
 * Classificar o tipo de trabalho como `NEW_PROJECT`, `STANDARD_DEVELOPMENT`,
-  `BUG_FIX`, `REFACTOR`, `DOCUMENTATION` ou `UNKNOWN`.
+  `BUG_FIX`, `REFACTOR`, `DOCUMENTATION`, `TECH_DEBT_AUDIT` ou `UNKNOWN`.
 * Identificar o escopo explícito.
 * Identificar o escopo implícito.
 * Identificar riscos.

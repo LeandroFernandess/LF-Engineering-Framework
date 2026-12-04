@@ -17,7 +17,7 @@ Este módulo de Knowledge, derivado de pesquisa, foi aprovado como orientação 
 
 Ele preserva as ideias e registra sua adequação ao LF Engineering System. Use-o somente quando o escopo e o risco da tarefa justificarem o trabalho adicional de design e compreensão independente.
 
-A aprovação deste módulo não torna suas recomendações regras do Framework, gates de workflow, instruções obrigatórias de agentes ou artefatos exigidos. Cada uma dessas mudanças requer uma decisão humana separada.
+A aprovação deste módulo não torna suas recomendações regras do Framework, gates de workflow, instruções obrigatórias de agentes ou artefatos exigidos. Cada uma dessas mudanças requer uma decisão humana separada. A análise de lacunas e o mapeamento de agentes proposto abaixo refletem a baseline da avaliação e podem diferir das orientações canônicas atuais. O piloto posterior e seus resultados limitados estão registrados em `docs/evaluations/ELEPHANT_GOLDFISH_MOTION_DESIGN_2026-11-01.md`.
 
 ---
 

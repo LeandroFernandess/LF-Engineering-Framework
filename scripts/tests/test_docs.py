@@ -1,6 +1,7 @@
 import importlib.util
 import json
 from pathlib import Path
+import re
 import tempfile
 import unittest
 
@@ -10,6 +11,93 @@ spec.loader.exec_module(docs)
 
 
 class DocumentationLinks(unittest.TestCase):
+    def test_starter_templates_cover_canonical_schema_sections(self):
+        root = Path(__file__).resolve().parents[2]
+        cases = (
+            ('', 'PRD.schema.md', 'PRD.md', '## Required Sections', {}),
+            ('', 'ARCHITECTURE.schema.md', 'ARCHITECTURE.md', '## Required Sections', {
+                'Architecture Overview': 'Overview',
+                'Context and Constraints': 'Constraints',
+                'System Components': 'Components',
+                'Key Decisions': 'Decisions',
+            }),
+            ('', 'SPRINT.schema.md', 'SPRINTS.md', '## Required Sections', {}),
+            ('locales/pt-BR', 'PRD.schema.md', 'PRD.md', '## Seções obrigatórias', {
+                'Visão geral do produto': 'Visão do produto',
+                'Declaração do problema': 'Definição do problema',
+                'Metas': 'Objetivos',
+                'Critérios de aceite': 'Critérios de aceitação',
+            }),
+            ('locales/pt-BR', 'ARCHITECTURE.schema.md', 'ARCHITECTURE.md', '## Seções obrigatórias', {
+                'Visão geral da arquitetura': 'Visão geral',
+                'Contexto e restrições': 'Restrições',
+                'Componentes do sistema': 'Componentes',
+                'Decisões principais': 'Decisões',
+            }),
+            ('locales/pt-BR', 'SPRINT.schema.md', 'SPRINTS.md', '## Seções obrigatórias', {
+                'Critérios de aceite': 'Critérios de aceitação',
+            }),
+        )
+        for locale, schema, template, required_heading, aliases in cases:
+            with self.subTest(locale=locale, schema=schema, template=template):
+                schema_text = (root / locale / 'schemas' / schema).read_text(encoding='utf-8')
+                required = schema_text.split(required_heading, 1)[1].split('\n## ', 1)[0]
+                sections = re.findall(r'^- (.+)$', required, re.M)
+                headings = set(re.findall(
+                    r'^#{2,3} (.+)$',
+                    (root / locale / 'PROJECT_TEMPLATE/docs' / template).read_text(encoding='utf-8'),
+                    re.M,
+                ))
+                self.assertTrue(sections, schema)
+                self.assertEqual([name for name in sections if aliases.get(name, name) not in headings], [])
+
+    def test_intake_classifications_match_context_and_existing_workflows(self):
+        root = Path(__file__).resolve().parents[2]
+        observed = []
+        for locale, specs_heading, context_heading in (
+            ('', '# Required Classification', '# Work Type Classification'),
+            ('locales/pt-BR', '# Classificação Obrigatória', '# Classificação do tipo de trabalho'),
+        ):
+            for filename, heading in (('SPECS.md', specs_heading), ('CONTEXT.md', context_heading)):
+                path = root / locale / 'agents/Engineering-Manager' / filename
+                section = path.read_text(encoding='utf-8').split(heading, 1)[1].split('\n---', 1)[0]
+                values = re.findall(r'^\* `([A-Z_]+)`$', section, re.M)
+                self.assertEqual(len(values), len(set(values)), str(path))
+                self.assertIn('TECH_DEBT_AUDIT', values, str(path))
+                for value in values:
+                    if value != 'UNKNOWN':
+                        self.assertTrue((root / 'workflows' / f'{value}.md').is_file(), value)
+                observed.append(values)
+        self.assertTrue(all(values == observed[0] for values in observed[1:]), observed)
+
+    def test_adr_indexes_cover_each_record_in_both_languages(self):
+        root = Path(__file__).resolve().parents[2]
+        for name in ('docs/ADR.md', 'locales/pt-BR/docs/ADR.md'):
+            with self.subTest(document=name):
+                text = (root / name).read_text(encoding='utf-8')
+                records = re.findall(r'^## (ADR-\d+)\s*[-–—]', text, re.M)
+                index = re.findall(r'^\| (ADR-\d+) \|', text, re.M)
+                self.assertEqual(len(records), len(set(records)), 'Duplicate ADR records')
+                self.assertEqual(len(index), len(set(index)), 'Duplicate ADR index entries')
+                self.assertEqual(index, records, 'ADR index does not match record order')
+
+    def test_recent_adrs_include_schema_fields(self):
+        root = Path(__file__).resolve().parents[2]
+        cases = (
+            ('docs/ADR.md', ('Status', 'Date', 'Context', 'Decision',
+                             'Alternatives Considered', 'Consequences', 'Related Artifacts')),
+            ('locales/pt-BR/docs/ADR.md', ('Status', 'Data', 'Contexto', 'Decisão',
+                                            'Alternativas consideradas', 'Consequências', 'Artefatos relacionados')),
+        )
+        for filename, fields in cases:
+            text = (root / filename).read_text(encoding='utf-8')
+            for adr in ('ADR-035', 'ADR-036'):
+                with self.subTest(document=filename, adr=adr):
+                    section = re.split(r'^## ' + adr + r'\s*[-–—].*$', text, maxsplit=1, flags=re.M)[1]
+                    section = re.split(r'^## ADR-\d+\s*[-–—]', section, maxsplit=1, flags=re.M)[0]
+                    headings = re.findall(r'^### (.+)$', section, re.M)
+                    self.assertEqual([field for field in fields if field not in headings], [])
+
     def test_local_links_and_anchors(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

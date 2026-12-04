@@ -29,6 +29,34 @@ assert_mode() {
   }
 }
 
+# Match a complete path or a descendant, not a longer path component such as
+# /workflows when the checkout itself is /work. Pass the path through the
+# environment so awk does not interpret backslashes in a checkout name.
+contains_framework_path() {
+  LF_TEST_FRAMEWORK_PATH="$FRAMEWORK_PATH" awk '
+    BEGIN { path = ENVIRON["LF_TEST_FRAMEWORK_PATH"] }
+    {
+      remaining = $0
+      while ((position = index(remaining, path)) > 0) {
+        following = substr(remaining, position + length(path), 1)
+        if (following == "" || following !~ /[[:alnum:]_.~-]/) {
+          found = 1
+          exit
+        }
+        remaining = substr(remaining, position + length(path))
+      }
+    }
+    END { exit !found }
+  '
+}
+
+# A real path or descendant must still be caught; longer components must not.
+printf '%s\n' "${FRAMEWORK_PATH}/actual" | contains_framework_path
+if printf '%s\n' "${FRAMEWORK_PATH}flows" | contains_framework_path; then
+  echo "Framework path check matched a longer path component." >&2
+  exit 1
+fi
+
 new_project="$TEST_ROOT/new project"
 sh "$FRAMEWORK_PATH/scripts/bootstrap.sh" \
   --framework-path "$FRAMEWORK_PATH" \
@@ -66,7 +94,7 @@ for required in \
 done
 grep -F 'Instruções dos agentes' "$new_project/AGENTS.md" >/dev/null
 grep -F 'https://github.com/LeandroFernandess/LF-Engineering-Framework' "$new_project/LF_ENGINEERING.md" >/dev/null
-if grep -R -F "$FRAMEWORK_PATH" "$new_project" >/dev/null; then
+if grep -R -h -F "$FRAMEWORK_PATH" "$new_project" | contains_framework_path; then
   echo "Machine-specific Framework path leaked into installed files." >&2
   exit 1
 fi
@@ -266,7 +294,7 @@ if sh "$FRAMEWORK_PATH/scripts/bootstrap.sh" \
   --framework-path "$FRAMEWORK_PATH" \
   --target "$TEST_ROOT/invalid-language" \
   --language xx-XX \
-  --dry-run >/dev/null 2>&1; then
+  --adapter codex --dry-run >/dev/null 2>&1; then
   echo "Invalid language was accepted." >&2
   exit 1
 fi
@@ -283,28 +311,31 @@ fi
 if sh "$FRAMEWORK_PATH/scripts/bootstrap.sh" \
   --framework-path "$FRAMEWORK_PATH" \
   --target "$FRAMEWORK_PATH/inside" \
-  --dry-run >/dev/null 2>&1; then
+  --adapter codex --dry-run >"$TEST_ROOT/boundary.txt" 2>&1; then
   echo "Framework boundary protection failed." >&2
   exit 1
 fi
+grep -F 'The target project must be outside the Framework directory.' "$TEST_ROOT/boundary.txt" >/dev/null
 
 linked_framework="$TEST_ROOT/framework-link"
 ln -s "$FRAMEWORK_PATH" "$linked_framework"
 if sh "$FRAMEWORK_PATH/scripts/bootstrap.sh" \
   --framework-path "$FRAMEWORK_PATH" \
   --target "$linked_framework/inside" \
-  --dry-run >/dev/null 2>&1; then
+  --adapter codex --dry-run >"$TEST_ROOT/linked-boundary.txt" 2>&1; then
   echo "Framework boundary protection failed through a directory link." >&2
   exit 1
 fi
+grep -F 'The target project must be outside the Framework directory.' "$TEST_ROOT/linked-boundary.txt" >/dev/null
 
 if sh "$FRAMEWORK_PATH/scripts/bootstrap.sh" \
   --framework-path "$linked_framework" \
   --target "$FRAMEWORK_PATH/inside-alias" \
-  --dry-run >/dev/null 2>&1; then
+  --adapter codex --dry-run >"$TEST_ROOT/alias-boundary.txt" 2>&1; then
   echo "Framework boundary protection failed with a linked Framework path." >&2
   exit 1
 fi
+grep -F 'The target project must be outside the Framework directory.' "$TEST_ROOT/alias-boundary.txt" >/dev/null
 
 symlink_project="$TEST_ROOT/symlink-project"
 outside_project="$TEST_ROOT/outside-project"
@@ -313,10 +344,11 @@ ln -s "$outside_project" "$symlink_project/docs"
 if sh "$FRAMEWORK_PATH/scripts/bootstrap.sh" \
   --framework-path "$FRAMEWORK_PATH" \
   --target "$symlink_project" \
-  --apply > "$TEST_ROOT/symlink-apply.txt" 2>&1; then
+  --adapter codex --apply > "$TEST_ROOT/symlink-apply.txt" 2>&1; then
   echo "Bootstrap followed a symlinked target directory." >&2
   exit 1
 fi
+grep -F 'Refusing to write through a symlinked target directory:' "$TEST_ROOT/symlink-apply.txt" >/dev/null
 if [ -n "$(find "$outside_project" -type f -print -quit)" ]; then
   echo "Bootstrap wrote template files outside the target project." >&2
   exit 1

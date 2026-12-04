@@ -10,8 +10,9 @@ nativo não depende de Node.js, Python ou plugins.
 Para a instalação prioritária de primeira execução, use o
 [GET_STARTED em PT-BR](GET_STARTED.md). Este documento continua sendo a
 referência detalhada para checkout do código-fonte, configuração manual e
-automação. O checkout completo também é a alternativa até que uma release
-publique os novos pacotes por sistema operacional e idioma.
+automação. A release `v1.6.0` inclui os pacotes por sistema operacional e
+idioma. O checkout completo é uma alternativa quando não houver pacote
+compatível ou quando for necessário trabalhar com o código-fonte do Framework.
 
 ## 1. Baixar o Framework
 
@@ -78,10 +79,15 @@ As opções são independentes:
 | Adapter | `codex`, `claude`, `gemini`, `opencode` | Obrigatório |
 
 `pt-BR` instala o template de projeto traduzido. `en-US` usa o conteúdo-fonte
-técnico. A cobertura de tradução é registrada em
-`locales/pt-BR/TRANSLATION_STATUS.md`.
+técnico. O checkout completo contém ambos os idiomas; um pacote de instalação
+menor fornece o template e as skills de projeto para o idioma selecionado.
+Para trocar de idioma, use um pacote compatível ou um checkout completo.
 
-A distribuição mantém ambos os idiomas. Os quatro módulos suplementares opcionais e os documentos públicos ativos têm espelhos PT-BR. Presença e paridade estrutural não certificam equivalência semântica; consulte `locales/pt-BR/TRANSLATION_STATUS.md` para o escopo revisado.
+Os quatro módulos suplementares opcionais e os documentos públicos ativos têm
+espelhos PT-BR no checkout completo. Presença e paridade estrutural não certificam
+equivalência semântica. Para o escopo revisado, consulte
+`locales/pt-BR/TRANSLATION_STATUS.md` no checkout completo ou na fonte pública
+do Framework registrada para o projeto.
 
 Todos os adapters instalam os arquivos compartilhados e neutros do projeto. O
 adapter selecionado fornece o entrypoint ou a configuração específica do CLI:
@@ -181,17 +187,19 @@ O projeto instalado contém a base local de coordenação, o entrypoint do adapt
 selecionado e cópias localizadas de `START_PROJECTS.md` e
 `FIRST_PROMPT_TEMPLATE.md`. Ele também recebe nove skills curtas de projeto:
 `lf-project-onboarding`, `lf-project-planning`, `lf-approved-implementation`,
-`lf-delivery-review`, `lf-design`, `lf-diagram-design`, `lf-security-review`, `lf-system-design-learning` e `lf-web-performance`. Claude as instala em `.claude/skills/`; Codex, Gemini e
+`lf-delivery-review`, `lf-design`, `lf-diagram-design`, `lf-security-review`, `lf-system-design-learning` e `lf-web-performance`. Esta versão do guia descreve nove skills; a release publicada `v1.6.0` contém seis. Claude as instala em `.claude/skills/`; Codex, Gemini e
 OpenCode usam `.agents/skills/`.
 
 As skills encaminham para os agentes, conhecimentos, workflows, protocolos e
 schemas canônicos da biblioteca externa. Consulte a fonte pública e a versão em
-`.ai/framework-installation.md`; use o repositório de origem para ler
-`knowledge/INDEX.md`, `knowledge/REGISTRY.md` e `.ai/contracts.md`. O bootstrap não copia
+`.ai/framework-installation.md`; leia `knowledge/INDEX.md` e
+`knowledge/REGISTRY.md` nessa fonte do Framework e `.ai/contracts.md` no projeto
+cliente. O bootstrap não copia
 `GET_STARTED.md`, as pastas completas do Framework ou skills externas para o
 projeto e preserva arquivos já existentes nos destinos dos guias e skills. O
-projeto cliente é o único local de implementação. Em projetos web ou visuais, a
-validação mobile e desktop continua condicional e separada.
+projeto cliente é o único local de implementação. Em superfícies web, a validação
+mobile e desktop é separada; para interfaces visuais não web, use o processo de
+evidências específicas do projeto previsto no protocolo.
 
 Para iniciar descoberta e planejamento com um assistente de IA usando um prompt
 copiável, consulte o [modelo de primeiro prompt](FIRST_PROMPT_TEMPLATE.md). O

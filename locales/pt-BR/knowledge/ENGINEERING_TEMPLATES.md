@@ -62,7 +62,7 @@ Relacionada:
 
 # Fonte
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework 1.3.0; manutenção pós-tag
 
@@ -196,7 +196,9 @@ Alta
 
 Regra 02
 
-Templates fornecem estrutura, não conteúdo obrigatório.
+Templates fornecem estrutura, não fatos de projeto inventados. Os requisitos
+aplicáveis do schema continuam obrigatórios; identifique explicitamente as
+informações indisponíveis e a não aplicabilidade justificada.
 
 Tipo
 
@@ -318,6 +320,6 @@ Versão: 0.2.0
 
 Status: Rascunho
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework 1.3.0; manutenção pós-tag

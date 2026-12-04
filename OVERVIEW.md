@@ -52,8 +52,8 @@ comprehension with qualifications, while critic and implementation-readiness
 checks did not pass; the pilot is not evidence of a successful readiness gate.
 
 The native bootstrap copies the vendor-neutral project base with macOS/Linux
-shell or Windows PowerShell commands. It requires explicit `en-US` or `pt-BR`
-language and one named adapter: `codex`, `claude`, `gemini` or `opencode`.
+shell or Windows PowerShell commands. It accepts `en-US` or `pt-BR`, defaults
+to `en-US`, and requires one named adapter: `codex`, `claude`, `gemini` or `opencode`.
 OpenCode configuration points to the canonical Framework agents and workflows.
 Existing project files and configurations are preserved. The Framework does
 not configure a separate GitHub MCP server.
@@ -64,7 +64,7 @@ the existing native bootstrap. They show a static header and an activity
 indicator while the bootstrap runs. This remains local tooling with no added
 runtime or package dependency.
 
-The QA-Security Agent now includes a mandatory trust-boundary and prompt-injection gate, an applicability matrix for the requested security categories, and local-state/temporary-artifact privacy checks. These rules distinguish evidence from authority and do not invent vulnerabilities when a surface is absent. Web and visual projects also use `ENGINEERING_DESIGN_PERFORMANCE`, `PERFORMANCE_VALIDATION.md` and separate mobile/desktop acceptance evidence. The predecessor private repository's `v1.4.0` release added conditional `ENGINEERING_MOTION_DESIGN` guidance and a Motion Review for projects that include motion; this does not add a required phase or animation dependency.
+The QA-Security Agent now includes a mandatory trust-boundary and prompt-injection gate, an applicability matrix for the requested security categories, and local-state/temporary-artifact privacy checks. These rules distinguish evidence from authority and do not invent vulnerabilities when a surface is absent. Visual projects also use `ENGINEERING_DESIGN_PERFORMANCE` and `PERFORMANCE_VALIDATION.md`: web surfaces require separate mobile/desktop evidence, while non-web visual interfaces use project-specific evidence. The predecessor private repository's `v1.4.0` release added conditional `ENGINEERING_MOTION_DESIGN` guidance and a Motion Review for projects that include motion; this does not add a required phase or animation dependency.
 
 Release `v1.6.0` extends the conditional motion guidance with optional principles for model-driven interactive visual simulators: traceable sources and fidelity limits, one model state for the visualization and its readouts, independent numerical and visual review, user control, and profile-specific performance evidence. This did not change the earlier `v1.5.0` release, add a workflow phase, or authorize an external tool.
 
@@ -97,7 +97,7 @@ User
   -> Documentation
   -> Tech Lead and manual validation
   -> Delivery
-  -> Knowledge extraction and framework improvement
+  -> Knowledge extraction and framework improvement (optional post-delivery)
 ```
 
 Conditional stages must be recorded explicitly. The Design System Analyst analyzes supplied visual references or prepares an initial direction only when the user/Product Owner explicitly requests it for a visual product without references. That proposal remains optional, is labeled `Proposed` and requires approval before adoption. The Prompt Architect runs when the initial context is raw, ambiguous, incomplete or must be preserved as `PROJECT_BRIEF.md`.
@@ -106,7 +106,7 @@ Conditional stages must be recorded explicitly. The Design System Analyst analyz
 
 ```text
 Original prompt
-  -> PROJECT_BRIEF.md
+  -> PROJECT_BRIEF.md (when applicable) or approved structured requirements
   -> docs/PRD.md
   -> docs/DESIGN.md (when references exist or an initial direction is explicitly requested)
   -> docs/ARCHITECTURE.md
@@ -117,7 +117,7 @@ Original prompt
   -> QA_SECURITY_REPORT.md
   -> documentation audit
   -> Tech Lead decision
-  -> PROJECT_KNOWLEDGE.md
+  -> PROJECT_KNOWLEDGE.md (optional after delivery approval and manual validation)
 ```
 
 This chain is relative to a client project initialized from
@@ -273,8 +273,8 @@ This remains a small validation layer, not a new framework runtime.
 - [x] Add native framework and bootstrap validators with Ubuntu/macOS/Windows CI.
 - [x] Add a reproducible release archive/checksum workflow for tagged releases.
 - [x] Add bilingual testing documentation and reproducible bootstrap scenarios.
-- [x] Preserve the 2026-10-19 security audit as historical evidence and identify
-  it as non-current; remove maintainer-specific paths from the public snapshot.
+- [x] Remove maintainer-specific paths from the public snapshot. The checked-in
+  security PDF is a test-run output, not evidence of an audit.
 - [x] Translate canonical `workflows/`, `protocols/` and `schemas/` to PT-BR
   with source-version and structural parity checks.
 - [x] Complete canonical `agents/` and stable `knowledge/` PT-BR translation
@@ -282,7 +282,7 @@ This remains a small validation layer, not a new framework runtime.
   supplemental modules remain explicitly outside the mandatory locale gate.
 - [x] Generate and verify release archives and checksums from a clean clone.
 - [x] Verify native Windows execution and the resulting GitHub Actions status.
-- [x] Publish the tagged stable `v1.3.0` release after the external gates passed.
+- [x] Publish the tagged stable `v1.3.0` release in the predecessor repository after its external gates passed; that tag was not migrated.
 - [x] Publish the first clean public snapshot on `main` as `v1.5.0`, without
   migrating the predecessor repository's history, branches or tags.
 - [x] Use a GitHub noreply commit identity and inspect the complete public

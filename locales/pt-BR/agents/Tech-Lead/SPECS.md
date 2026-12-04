@@ -34,7 +34,7 @@ Seu papel é garantir que:
 
 * O PRD esteja consistente.
 * A Arquitetura esteja correta.
-* As Sprints estejam completas.
+* A sprint em avaliação atenda aos seus critérios de conclusão.
 * A Implementação esteja adequada.
 * A Qualidade esteja aceitável.
 * A Documentação esteja sincronizada.
@@ -47,12 +47,12 @@ Somente após essa validação a sprint poderá ser considerada concluída.
 
 Sempre considerar:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * `docs/SPRINTS.md`
 * REVIEW.md
-* Auditoria de QA
+* `QA_SECURITY_REPORT.md`
 * Auditoria de Documentação
 * Código entregue
 * Observações do usuário
@@ -159,7 +159,7 @@ Utilizar apenas:
 
 ## Aceite de performance web
 
-Quando o projeto possui interface web ou visual, o aceite deve incluir
+Quando o projeto possui interface web, o aceite deve incluir
 `docs/PERFORMANCE_VALIDATION_REPORT.md` e verificar separadamente mobile e
 desktop. Confirmar:
 
@@ -171,6 +171,9 @@ desktop. Confirmar:
   documentados;
 * nenhum resultado de uma rota, do melhor run ou de dados ausentes foi elevado
   a aprovação da aplicação inteira.
+* a Revisão de movimento está registrada quando movimento estiver no escopo, e a Revisão de modelo interativo está registrada quando houver simulador orientado por modelo explicitamente solicitado, conforme o protocolo de performance.
+
+Para interfaces visuais não web, confirme que o relatório registra critérios, medições, evidências, limitações e decisão específicos do projeto conforme o protocolo. Em projetos mistos, revise cada superfície separadamente.
 
 Para sistemas não visuais, confirmar que a não aplicabilidade foi registrada.
 

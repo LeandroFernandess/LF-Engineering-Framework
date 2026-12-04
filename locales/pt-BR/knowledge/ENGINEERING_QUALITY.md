@@ -63,7 +63,7 @@ Relacionadas:
 
 # Fonte
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework 1.3.0; manutenção pós-tag
 
@@ -319,13 +319,13 @@ O QA-Security Agent deve registrar um destes resultados para cada categoria:
 
 | Categoria | Pergunta obrigatória | Resultados permitidos |
 | --- | --- | --- |
-| Injeção de SQL/comandos | Existe uma query da aplicação, ORM, fronteira de shell ou caminho de entrada equivalente? | Achado, nenhum achado, não aplicável, não verificado |
-| XSS/HTML | Existe frontend, HTML renderizado ou sink de saída? | Achado, nenhum achado, não aplicável, não verificado |
-| Autenticação/autorização/IDOR | Existem identidades, rotas, APIs ou decisões de acesso a objetos? | Achado, nenhum achado, não aplicável, não verificado |
-| Segredos/dados sensíveis | Credenciais, prompts, logs, caches ou dados do projeto podem ser expostos? | Achado, nenhum achado, risco de estado local, não verificado |
-| Deploy/configuração | Existem controles de deploy, infraestrutura, permissões ou bootstrap? | Achado, nenhum achado, não aplicável, não verificado |
-| Workflows de IA/uso de ferramentas | Um agente consome entradas não confiáveis, invoca ferramentas ou altera o estado do projeto? | Achado, nenhum achado, não aplicável, não verificado |
-| Efeitos colaterais externos | Uma operação pode enviar, publicar, comprar, excluir ou alterar o estado externo/do sistema? | Achado, nenhum achado, não aplicável, não verificado |
+| Injeção de SQL/comandos | Existe uma query da aplicação, ORM, fronteira de shell ou caminho de entrada equivalente? | Achado, nenhum achado, não aplicável, não verificado, lacuna de controle |
+| XSS/HTML | Existe frontend, HTML renderizado ou sink de saída? | Achado, nenhum achado, não aplicável, não verificado, lacuna de controle |
+| Autenticação/autorização/IDOR | Existem identidades, rotas, APIs ou decisões de acesso a objetos? | Achado, nenhum achado, não aplicável, não verificado, lacuna de controle |
+| Segredos/dados sensíveis | Credenciais, prompts, logs, caches ou dados do projeto podem ser expostos? | Achado, nenhum achado, não aplicável, não verificado, lacuna de controle |
+| Deploy/configuração | Existem controles de deploy, infraestrutura, permissões ou bootstrap? | Achado, nenhum achado, não aplicável, não verificado, lacuna de controle |
+| Workflows de IA/uso de ferramentas | Um agente consome entradas não confiáveis, invoca ferramentas ou altera o estado do projeto? | Achado, nenhum achado, não aplicável, não verificado, lacuna de controle |
+| Efeitos colaterais externos | Uma operação pode enviar, publicar, comprar, excluir ou alterar o estado externo/do sistema? | Achado, nenhum achado, não aplicável, não verificado, lacuna de controle |
 
 `Não aplicável` (`Not applicable`) deve incluir a superfície ausente que
 justificou o resultado. O
@@ -404,9 +404,9 @@ automaticamente.
 
 ## Gate de performance web e experiência responsiva
 
-Este gate é condicional para projetos com interface web ou visual e obrigatório
-quando aplicável. Use `ENGINEERING_DESIGN_PERFORMANCE` e
-`protocols/PERFORMANCE_VALIDATION.md`.
+Este gate web é obrigatório quando houver interface web no escopo. Para
+interfaces visuais não web, use o processo de evidências não web do protocolo.
+Use `ENGINEERING_DESIGN_PERFORMANCE` e `protocols/PERFORMANCE_VALIDATION.md`.
 
 O QA-Security Agent deve verificar que:
 
@@ -559,6 +559,6 @@ Versão: 0.5.0
 
 Status: Rascunho
 
-Derivado de:
+Origem histórica:
 
 LF Engineering Framework 1.3.0; manutenção pós-tag

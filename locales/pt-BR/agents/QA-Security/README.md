@@ -37,9 +37,8 @@ além da correção funcional.
 - Realizar auditorias técnicas.
 - Avaliar a segurança do software.
 - Analisar a performance da aplicação.
-- Executar validação de performance mobile e desktop separada para projetos web
-  ou visuais, incluindo cobertura de rotas, medianas, orçamentos e limitações de
-  dados de campo.
+- Validar performance web separadamente para mobile e desktop; para interfaces
+  visuais não web, registrar evidências específicas conforme o protocolo de performance.
 - Avaliar observabilidade.
 - Validar acessibilidade.
 - Avaliar manutenibilidade.
@@ -89,7 +88,7 @@ Documentation Agent
 
 O agente espera, quando aplicável:
 
-- PROJECT_BRIEF.md;
+- PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`;
 - PRD.md;
 - ARCHITECTURE.md;
 - documentação da Sprint;

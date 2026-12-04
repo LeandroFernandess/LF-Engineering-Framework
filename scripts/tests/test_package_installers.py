@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import importlib.util
 import json
 import re
@@ -18,6 +19,9 @@ ROOT = Path(__file__).resolve().parents[2]
 SPEC = importlib.util.spec_from_file_location("package_installers", ROOT / "scripts/package_installers.py")
 package_installers = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(package_installers)
+DOCS_SPEC = importlib.util.spec_from_file_location("check_docs", ROOT / "scripts/check-docs.py")
+check_docs = importlib.util.module_from_spec(DOCS_SPEC)
+DOCS_SPEC.loader.exec_module(check_docs)
 
 
 class InstallerPackages(unittest.TestCase):
@@ -52,6 +56,8 @@ class InstallerPackages(unittest.TestCase):
 
         self.assertIn("scripts/bootstrap.sh", mac_files)
         self.assertIn("setup.sh", mac_files)
+        self.assertIn("docs/security-audit/gerar_relatorio.py", mac_files)
+        self.assertIn("docs/security-audit/gerar_relatorio.py", windows_files)
         self.assertIn("docs/ADR.md", mac_files)
         self.assertIn("docs/AI_AGENT_EXPLAINER_EN-US.md", mac_files)
         for path in ("docs/FRAMEWORK_MAP.md", "docs/FRAMEWORK_MAP.svg", "docs/AI_AGENT_EXPLAINER_PT-BR.md", "docs/visual/framework.html", "docs/visual/agente-ia.html", "docs/visual/diagramas.css", "docs/visual/diagramas.js"):
@@ -173,8 +179,43 @@ class InstallerPackages(unittest.TestCase):
                         with tarfile.open(archive_path, "r:gz") as archive:
                             archive.extractall(extract_root)
                     package_root = extract_root / "lf-engineering-framework"
+                    link_errors = []
+                    for document in package_root.rglob("*.md"):
+                        link_errors.extend(check_docs.link_errors(document, package_root))
+                    self.assertEqual(link_errors, [], f"{platform}/{language}: {link_errors}")
+                    if language == "en-US":
+                        for source, (original, destination) in package_installers.LOCALIZED_PUBLIC_DOCS.items():
+                            source_content = (ROOT / source).read_text(encoding="utf-8")
+                            if f"]({original})" not in source_content:
+                                continue
+                            content = (package_root / source).read_text(encoding="utf-8")
+                            self.assertIn(f"/blob/v9.8.7/{destination}", content)
+                            self.assertTrue((ROOT / destination).is_file())
+                        for source in ("CHANGELOG.md", "docs/ADR.md"):
+                            original, _ = package_installers.LOCALIZED_PUBLIC_DOCS[source]
+                            self.assertIn(f"]({original})", (ROOT / source).read_text(encoding="utf-8"))
+                        # A same-named project template must not be rewritten.
+                        self.assertEqual(
+                            (package_root / "PROJECT_TEMPLATE/docs/ADR.md").read_bytes(),
+                            (ROOT / "PROJECT_TEMPLATE/docs/ADR.md").read_bytes(),
+                        )
+                    else:
+                        self.assertIn(
+                            "](../locales/pt-BR/docs/ADR.md)",
+                            (package_root / "docs/ADR.md").read_text(encoding="utf-8"),
+                        )
                     with (package_root / "framework-manifest.json").open(encoding="utf-8") as stream:
                         package_manifest = json.load(stream)
+                    actual_files = {
+                        path.relative_to(package_root).as_posix()
+                        for path in package_root.rglob("*")
+                        if path.is_file() and path.name != "framework-manifest.json"
+                    }
+                    self.assertEqual(set(package_manifest["files"]), actual_files)
+                    self.assertEqual(len(package_manifest["files"]), len(actual_files))
+                    self.assertEqual(package_manifest["target_platform"], platform)
+                    self.assertEqual(package_manifest["language"], language)
+                    self.assertEqual(package_manifest["framework_version"], "v9.8.7")
                     for palette_asset in (
                         "docs/reference/palettes/lf-default-palette.css",
                         "docs/reference/palettes/lf-default-palette.csv",
@@ -249,6 +290,10 @@ class InstallerPackages(unittest.TestCase):
                     self.assertIn("/blob/v9.8.7/", guide)
                     self.assertNotIn(str(package_root), guide)
                     self.assertNotIn("file://", guide)
+                    project_link_errors = []
+                    for document in target.rglob("*.md"):
+                        project_link_errors.extend(check_docs.link_errors(document, target))
+                    self.assertEqual(project_link_errors, [], f"{platform}/{language}: {project_link_errors}")
                     skill_root = ".claude/skills" if adapter == "claude" else ".agents/skills"
                     skill_files = sorted((target / skill_root).rglob("SKILL.md"))
                     self.assertEqual(len(skill_files), 9)
@@ -310,6 +355,61 @@ class InstallerPackages(unittest.TestCase):
                         self.assertNotIn(str(package_root), content, document)
                         self.assertNotIn("file://", content, document)
 
+    @unittest.skipIf(sys.platform == "win32", "release packaging uses a POSIX shell")
+    def test_release_packages_exclude_ignored_worktree_files(self):
+        # Reproduce a clean Git checkout with an ignored cache inside a packaged
+        # directory. The release must contain only the committed source snapshot.
+        with tempfile.TemporaryDirectory() as temporary:
+            temp_root = Path(temporary)
+            repository = temp_root / "repository"
+            repository.mkdir()
+            tracked = subprocess.check_output(
+                ["git", "-C", str(ROOT), "ls-files", "-z"]
+            ).decode("utf-8").split("\0")
+            for name in filter(None, tracked):
+                source = ROOT / name
+                destination = repository / name
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(source, destination)
+            subprocess.run(["git", "init", "-q", str(repository)], check=True)
+            subprocess.run(["git", "-C", str(repository), "add", "-f", "."], check=True)
+            subprocess.run(
+                ["git", "-C", str(repository), "-c", "user.name=Test",
+                 "-c", "user.email=test@example.invalid", "-c", "commit.gpgsign=false",
+                 "commit", "-qm", "Fixture"],
+                check=True,
+            )
+            ignored = repository / "agents/__pycache__/private-cache.pyc"
+            ignored.parent.mkdir()
+            ignored.write_bytes(b"local cache must not be published")
+            subprocess.run(["git", "-C", str(repository), "check-ignore", "-q", str(ignored)], check=True)
+            self.assertEqual(subprocess.check_output(["git", "-C", str(repository), "status", "--porcelain"]), b"")
+
+            output = temp_root / "dist"
+            subprocess.run(
+                ["sh", str(repository / "scripts/package-release.sh"), "v9.8.7", str(output)],
+                check=True, capture_output=True, text=True, timeout=120,
+            )
+            archives = list(output.glob("*.tar.gz")) + list(output.glob("*.zip"))
+            self.assertEqual(len(archives), 8)
+            checksum_rows = (output / "SHA256SUMS").read_text(encoding="utf-8").splitlines()
+            checksums = {}
+            for row in checksum_rows:
+                digest, name = row.split(maxsplit=1)
+                name = name.lstrip("*")
+                self.assertNotIn(name, checksums)
+                checksums[name] = digest.lower()
+            self.assertEqual(set(checksums), {path.name for path in archives})
+            for archive_path in archives:
+                self.assertEqual(hashlib.sha256(archive_path.read_bytes()).hexdigest(), checksums[archive_path.name])
+                if archive_path.name.endswith(".zip"):
+                    with zipfile.ZipFile(archive_path) as archive:
+                        names = archive.namelist()
+                else:
+                    with tarfile.open(archive_path, "r:gz") as archive:
+                        names = archive.getnames()
+                self.assertFalse(any("private-cache.pyc" in name for name in names), archive_path.name)
+
     def test_invalid_version_and_symbolic_links_are_rejected(self):
         with self.assertRaises(ValueError):
             package_installers.build_archive(ROOT, Path(tempfile.gettempdir()), "latest", "linux", "en-US")
@@ -327,6 +427,8 @@ class InstallerPackages(unittest.TestCase):
             for filename in ("FRAMEWORK_MAP.md", "FRAMEWORK_MAP.svg", "AI_AGENT_EXPLAINER_PT-BR.md", "AI_AGENT_EXPLAINER_EN-US.md"):
                 shutil.copy2(ROOT / "docs" / filename, root / "docs" / filename)
             shutil.copytree(ROOT / "docs/visual", root / "docs/visual")
+            (root / "docs/security-audit").mkdir()
+            shutil.copy2(ROOT / "docs/security-audit/gerar_relatorio.py", root / "docs/security-audit/gerar_relatorio.py")
             (root / "docs/reference/LF_DESIGN_PERFORMANCE_GUIDE.md").write_text("reference", encoding="utf-8")
             palette_dir = root / "docs/reference/palettes"
             palette_dir.mkdir()

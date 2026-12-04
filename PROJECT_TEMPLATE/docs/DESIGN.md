@@ -153,7 +153,7 @@
 
 ## Design Performance Contract
 
-<!-- Conditional for web or visual projects. Record mobile/desktop composition, critical routes, loading states, candidate LCP elements, asset/font contracts, budgets, reduced-motion behavior and accessibility constraints. -->
+<!-- Conditional for visual projects. For web, record mobile/desktop composition, routes, LCP, assets and budgets. For non-web visual interfaces, record relevant journeys, states, accessibility and project-specific criteria; mark browser-only fields not applicable. -->
 
 | Item | Mobile | Desktop | Evidence or decision |
 |---|---|---|---|

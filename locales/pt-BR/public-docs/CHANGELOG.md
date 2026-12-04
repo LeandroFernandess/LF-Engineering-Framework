@@ -3,8 +3,8 @@
 Idiomas: [EN-US](../../../CHANGELOG.md) | [PT-BR](CHANGELOG.md)
 
 Idioma-fonte: EN-US<br>
-Versão da fonte: `v1.5.0` mais manutenção pós-tag não lançada<br>
-Baseline publicada: `v1.5.0`, primeira release pública<br>
+Versão da fonte: `v1.6.0` mais mudanças não lançadas<br>
+Baseline publicada: `v1.6.0`; `v1.5.0` foi a primeira release pública<br>
 Fonte: `CHANGELOG.md`
 
 Todas as mudanças relevantes no **LF Engineering Framework** são registradas neste arquivo.
@@ -13,11 +13,16 @@ Este projeto segue uma estratégia de versionamento estruturada, na qual cada re
 
 As versões anteriores a `v1.5.0` abaixo são registros históricos do repositório
 privado predecessor. Seu histórico Git, branches, tags e artefatos de release não
-foram migrados para este repositório público limpo.
+foram migrados para este repositório público limpo. O PDF de segurança versionado foi gerado em uma execução de teste e não é
+evidência de auditoria; referências abaixo a avaliações anteriores são históricas.
 
 # Não lançado
 
 ## Adicionado
+
+* Definidas evidências de performance web e não web e integrada a inspeção contextual de segurança à skill de revisão de segurança.
+
+
 
 * Adicionadas uma explicação em português e uma ilustração SVG interativa de agentes, LLMs, RAG, MCP e skills, com cenário fictício de suporte.
 
@@ -30,6 +35,103 @@ foram migrados para este repositório público limpo.
 * Adicionada a skill de projeto bilíngue `lf-web-performance` para diagnóstico e melhoria de desempenho web com evidências em mobile e desktop.
 
 ## Alterado
+
+* Documentadas a compatibilidade dos rótulos SVG e a alternativa da fonte do mapa do Framework.
+
+* Corrigidos os testes de fronteira do bootstrap para selecionar adapter válido e verificar o motivo esperado da recusa.
+
+* Corrigida a data do PDF de segurança preservado e distinguida da auditoria anterior citada nos registros históricos.
+
+* Esclarecido que o inspetor preliminar de segurança sobrescreve o PDF de saída escolhido e preserva os arquivos inspecionados.
+
+* Gerados os pacotes de instalação a partir do archive da release commitada, impedindo a inclusão de arquivos locais ignorados.
+
+* Esclarecidas no índice dos ADRs as decisões substituídas sobre adapter e empacotamento e corrigida a referência de empacotamento.
+
+* Identificado o ADR-011 como substituído pelo ADR-023 nos índices e registros das decisões.
+
+* Identificadas a baseline da análise de lacunas Elephant-Goldfish e a referência aos resultados do piloto posterior.
+
+* Identificadas as observações de ambiente e workspace do RTK como históricas.
+
+* Identificados o workspace e o estado de tarefa da avaliação AGF como observações históricas.
+
+* Esclarecidas a medição por origem e a situação da integração nas referências históricas de performance.
+
+* Esclarecida a superfície de consulta opcional do Graphify e removido um exemplo vazio.
+
+
+* Corrigido o exemplo de TBT/INP e esclarecido o handoff opcional de extração de conhecimento nas orientações de design/performance.
+
+* Esclarecidos o registro histórico v1.3.0 no roadmap e o escopo da descrição de nove skills do bootstrap deste checkout.
+
+* Esclarecido que a sequência no índice de Knowledge orienta a leitura e não impõe dependências entre módulos adjacentes.
+
+* Esclarecidas no registro de agentes a extração opcional de conhecimento e as entradas da auditoria de dívida técnica separada.
+
+* Esclarecido que templates não inventam fatos do projeto e que os requisitos aplicáveis dos schemas continuam vigentes.
+
+* Esclarecidas a fronteira dos projetos clientes e a autorização de publicação nas orientações de melhoria contínua.
+
+* Esclarecidas as etapas condicionais do ciclo, a documentação de design visual e a autorização para publicar release ou tag.
+
+* Esclarecidos no overview o idioma padrão do bootstrap e a origem da release v1.3.0 no repositório predecessor.
+
+* Completada a tabela de responsabilidades do mapa de agentes para intake e proposta condicional de design.
+
+* Corrigida a baseline publicada do módulo de motion design no índice de idiomas.
+
+* Corrigida a localização do contrato do cliente e distinguido o inventário atual de skills da release v1.6.0 no guia de configuração.
+
+* Esclarecido que o comando estático do instalador Windows é um bloco de execução alternativo.
+
+* Alinhada às instruções do projeto a orientação condicional da skill LF Design para simuladores.
+
+* Corrigida a condição de aplicabilidade do schema de design em português e alinhados os nomes de status de tarefas ao schema.
+
+* Alinhada a matriz de aplicabilidade de qualidade à classificação de lacuna de controle do QA-Security.
+
+* Alinhada a regra de prioridades do módulo de Decisões aos Fundamentos e completada sua lista de consumidores.
+
+* Completada a lista de consumidores de Fundamentos e esclarecida a fronteira entre orientações do Framework e registros do projeto.
+
+* Alinhadas as orientações de consumo de Knowledge e saída dos agentes e corrigida a versão no rodapé das diretrizes de agentes.
+
+* Corrigido o mapa do diretório de Knowledge e esclarecida a relação das orientações e versões dos módulos com o Framework.
+
+* Alinhado o índice de agentes à coleção canônica do Framework e esclarecidos a rastreabilidade e o reaproveitamento de orientações.
+
+* Esclarecido o estado inicial do artefato de design condicional e restaurada, em português, a justificativa de sua dependência arquitetural.
+
+* Esclarecidos o escopo da revisão do Tech Lead, a entrada de QA e as evidências condicionais de movimento/modelo.
+
+* Esclarecida a documentação de comportamento planejado e alinhadas as orientações de ADR ao schema canônico.
+
+* Esclarecidos o relatório de QA da entrega e sua distinção de uma auditoria separada de dívida técnica.
+
+* Esclarecidos o handoff e a entrada condicional de design do Code Reviewer e corrigida a tradução de feedback do usuário.
+
+* Alinhadas a saída e a orientação de schema do Sprint Planner ao checkpoint de aprovação da implementação.
+
+* Alinhadas as orientações do Software Architect ao schema de arquitetura e à entrada aplicável de design aprovado.
+
+* Alinhados as orientações e o schema do Knowledge Extractor à execução opcional após a entrega, às evidências disponíveis e aos resultados sem achados.
+
+* Alinhadas as orientações do Design System Analyst ao schema de design e à sequência opcional de extração após a entrega.
+
+* Alinhadas as orientações do Product Owner para PRD e sequenciamento provisório de entregas aos contratos de artefatos e ao Sprint Planner.
+
+* Esclarecido o tratamento de requisitos críticos ausentes e ambiguidades não resolvidas pelo Prompt Architect.
+
+* Alinhado o escalonamento de efeitos de alto risco do Engineering Manager à sua regra de autorização.
+
+* Adicionadas as verificações documentais e os testes de regressão dos instaladores às instruções de contribuição e ao checklist de pull request, alinhados ao CI.
+
+* Alinhado o estado inicial de agentes ao Engineering Manager e completadas as estruturas iniciais de PRD, arquitetura e sprints conforme seus schemas canônicos.
+
+* Esclarecidas a responsabilidade de orquestração, a extração opcional pós-entrega, as entradas rastreáveis do PRD e a classificação da auditoria de dívida técnica somente leitura. Alinhados Knowledge condicional dos agentes, registro de artefatos gerados, sequência ilustrativa de sprints e proveniência histórica.
+
+* Esclarecidas as orientações sobre release publicada e checkout, a autoridade do Knowledge, o histórico do roadmap, o status de tradução e a navegação dos pacotes. Os pacotes EN-US apontam para a versão correspondente do changelog e do ADR em PT-BR.
 
 * Incluídos o mapa do Framework e guias visuais nos pacotes de instalação e adicionada uma explicação de agentes em inglês; os guias interativos permanecem em português.
 
@@ -90,7 +192,7 @@ foram migrados para este repositório público limpo.
   compartilhado, apontando para agentes e workflows canônicos do Framework.
 * Removidas dos documentos e registros instalados as localizações do Framework
   específicas de cada computador. O registro identifica a fonte pública e sua
-  versão; o OpenCode usa uma referência remota do repositório sem caminho de
+  versão; o OpenCode usa uma referência remota do repositório fixada na versão, sem caminho de
   instalação local.
 * Mantido o bootstrap nativo não interativo e adicionados assets ao fluxo de release, sem publicar uma nova tag nesta alteração.
 
@@ -184,7 +286,7 @@ Distribuição neutra em relação a fornecedores
 * Alinhados os exemplos de configuração e o status do roadmap ao baseline publicado `v1.3.0`.
 * Identificado o PDF da auditoria de segurança de 2026-10-19 como evidência histórica; sua data e seus achados não são apresentados como auditoria atual.
 * Alinhado o status da capa do PDF histórico da auditoria de segurança à conclusão do sumário executivo; o snapshot permanece datado de 2026-10-19.
-* Adicionados espelhos PT-BR do overview, roadmap, changelog, registros ADR públicos ativos e dos quatro módulos suplementares de Knowledge. Verificações dedicadas exigem os espelhos suplementares e validam seu status opcional aprovado e sua estrutura, sem incluí-los no grafo obrigatório de dependências.
+* Definidos no ADR-012 o escopo de tradução e os limites de autoridade; adicionados espelhos PT-BR do overview, roadmap, changelog, registros ADR públicos ativos e dos quatro módulos suplementares de Knowledge. Verificações dedicadas exigem os espelhos suplementares e validam seu status opcional aprovado e sua estrutura, sem incluí-los no grafo obrigatório de dependências.
 * Agrupados os documentos públicos traduzidos em `locales/pt-BR/` e atualizada a validação de paridade de locale. A organização da fonte EN-US e dos espelhos PT-BR foi registrada no ADR-015.
 * Removidos os aliases PT-BR da raiz e o playbook legado de Framework, já substituído. O guia-fonte de design/performance foi movido para `docs/reference/` porque o Knowledge canônico cita seu racional; validadores e o gerador da auditoria foram atualizados sem reescrever o PDF histórico.
 * Mantido um único arquivo de release contendo os dois pacotes de idioma; o bootstrap continua selecionando explicitamente o idioma do projeto.

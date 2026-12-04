@@ -11,6 +11,10 @@ O formato segue a estratégia de versionamento do LF Engineering System.
 
 ## Alterado
 
+- Esclarecidos o artefato de revisão, a autoridade de entrega e a entrada condicional de design.
+
+- Adicionadas orientações condicionais de design/performance e movimento para revisões aplicáveis.
+
 - Especificação e perfil de execução do agente tornados independentes de fornecedor e
   harness; a seleção de modelo fica a cargo do ambiente consumidor.
 

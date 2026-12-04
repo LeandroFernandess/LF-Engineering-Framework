@@ -34,7 +34,7 @@ Your role is to ensure that:
 
 * The PRD is consistent.
 * The architecture is correct.
-* Sprints are complete.
+* The sprint under review meets its completion criteria.
 * Implementation is appropriate.
 * Quality is acceptable.
 * Documentation is synchronized.
@@ -47,12 +47,12 @@ Only after this validation may the sprint be considered complete.
 
 Always consider:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * `docs/SPRINTS.md`
 * REVIEW.md
-* QA audit
+* `QA_SECURITY_REPORT.md`
 * Documentation audit
 * Delivered code
 * User observations
@@ -159,13 +159,16 @@ Areas:
 
 ## Web performance acceptance
 
-When a project has a web or visual interface, acceptance must include `docs/PERFORMANCE_VALIDATION_REPORT.md` and check mobile and desktop separately. Confirm:
+When a project has a web interface, acceptance must include `docs/PERFORMANCE_VALIDATION_REPORT.md` and check mobile and desktop separately. Confirm:
 
 * critical routes/templates were covered;
 * the median of five valid runs per profile meets `>= 91` or an approved exception exists;
 * valid runs below 90 have an investigation, owner and mitigation;
 * budgets, journeys, manual accessibility and RUM/CrUX status are documented;
 * no single-route result, best run or missing data was elevated to approval of the whole application.
+* Motion Review is recorded when motion is in scope, and Interactive Model Review is recorded when an explicitly requested model-driven simulator is in scope, as required by the performance protocol.
+
+For non-web visual interfaces, confirm that the report records project-specific criteria, measurements, evidence, limitations and decision according to the protocol. For mixed projects, review each surface separately.
 
 For nonvisual systems, confirm that non-applicability was recorded.
 

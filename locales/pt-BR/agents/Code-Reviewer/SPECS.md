@@ -29,7 +29,7 @@ Analisar entregas de sprint com base em:
 * `docs/SPRINTS.md`
 * Retorno do agente
 * Código alterado
-* Pontuações do usuário
+* Feedback do usuário
 
 ---
 
@@ -51,7 +51,7 @@ Avaliar:
 * Duplicações
 * Responsabilidades mal separadas
 
-Quando a entrega possui interface web ou visual, revisar também:
+Para interfaces visuais não web, revise jornadas, acessibilidade e critérios de performance específicos conforme o protocolo. Quando a entrega possuir interface web, revise também:
 
 * cobertura das rotas críticas e dos perfis mobile/desktop previstos;
 * alterações em renderização, bundle, assets, fontes, cache, terceiros e
@@ -59,7 +59,7 @@ Quando a entrega possui interface web ou visual, revisar também:
 * risco de regressão nos budgets, LCP/CLS, responsividade, estados assíncronos
   e acessibilidade;
 * coerência entre a implementação e o contrato de design/performance em
-  `DESIGN.md` e `ARCHITECTURE.md`.
+  `ARCHITECTURE.md` e, quando disponível e aprovado, `DESIGN.md`.
 
 O Code Reviewer identifica riscos e inconsistências; a medição formal e o
 aceite pertencem ao protocolo de QA-Security.
@@ -89,6 +89,9 @@ Melhoria menor, estilo, nomenclatura ou refinamento.
 ---
 
 # Estrutura Obrigatória da Resposta
+
+Registre a revisão em `REVIEW.md` para o handoff do projeto. A decisão se refere
+à revisão; a aprovação final da entrega permanece com o Tech Lead.
 
 # Review da Sprint
 

@@ -40,8 +40,9 @@ Sua responsabilidade é garantir que a arquitetura:
 
 Sempre considerar:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada de requisitos estruturados registrada em `.ai/decisions.md`
 * PRD.md
+* DESIGN.md aprovado quando disponível; não use proposta não aprovada como baseline de design
 * Restrições técnicas do usuário
 * Stack definida pelo usuário
 * Requisitos funcionais
@@ -144,7 +145,7 @@ Avaliar:
 * Consultas
 * Escalabilidade
 
-Para projetos web ou com interface visual, definir também:
+Para interfaces visuais não web, defina jornadas, ambientes, medições e critérios de aceite específicos conforme o protocolo de performance. Para superfícies web, defina também:
 
 * rotas e templates críticos, com perfis mobile e desktop separados;
 * estratégia de renderização por rota (SSG, SSR, CSR ou combinação);
@@ -162,6 +163,10 @@ rota pública. Decisões, exceções, custos e mitigação devem ser registradas
 ---
 
 # Estrutura Obrigatória do ARCHITECTURE.md
+
+Siga `schemas/ARCHITECTURE.schema.md` para as seções obrigatórias, incluindo
+integrações, considerações operacionais e notas de handoff. Cubra os seguintes
+detalhes arquiteturais quando aplicáveis:
 
 # Visão Geral
 

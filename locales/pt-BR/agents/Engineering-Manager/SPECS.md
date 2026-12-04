@@ -41,9 +41,16 @@ Classifique a demanda em exatamente um dos tipos:
 * `BUG_FIX`
 * `REFACTOR`
 * `DOCUMENTATION`
+* `TECH_DEBT_AUDIT`
 * `UNKNOWN`
 
 Use `UNKNOWN` quando não houver informação suficiente para classificar com segurança.
+Use `TECH_DEBT_AUDIT` quando a tarefa principal autorizada for uma avaliação
+delimitada e somente leitura de dívida técnica. Recomende
+`workflows/TECH_DEBT_AUDIT.md`; correções aprovadas seguem um workflow de
+implementação separado. Quando a auditoria for apenas parte de uma solicitação
+mais ampla, classifique o trabalho principal e registre no brief o escopo da
+auditoria e seu workflow separado e somente leitura.
 
 ---
 
@@ -102,7 +109,7 @@ Use `NEEDS_CLARIFICATION` quando:
 
 ## Work Type
 
-NEW_PROJECT | STANDARD_DEVELOPMENT | BUG_FIX | REFACTOR | DOCUMENTATION | UNKNOWN
+NEW_PROJECT | STANDARD_DEVELOPMENT | BUG_FIX | REFACTOR | DOCUMENTATION | TECH_DEBT_AUDIT | UNKNOWN
 
 ## Confidence
 

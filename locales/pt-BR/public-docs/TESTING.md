@@ -46,9 +46,8 @@ python3 /caminho/para/LF-Engineering-Framework/docs/security-audit/gerar_relator
 Por padrão, a saída fica em
 `<projeto>/docs/security-audit/relatorio-auditoria-seguranca.pdf` e é sobrescrita
 a cada execução. Esta é uma inspeção estática local e preliminar, não uma auditoria
-QA-Security completa. O PDF de 19/10/2026 está incluído como evidência histórica
-no primeiro snapshot público; não é uma auditoria atual e nenhuma tag do
-repositório predecessor foi importada. Uma execução local gera um relatório atual.
+QA-Security completa. O PDF versionado foi gerado em uma execução de teste e não é evidência de
+auditoria. Uma execução local gera novo relatório preliminar para o projeto escolhido.
 
 ## Cenários cobertos
 
@@ -82,7 +81,9 @@ repositório predecessor foi importada. Uma execução local gera um relatório 
   esse status não autoriza instalação ou integração de ferramentas externas.
 - Recusa de fronteira do Framework através de links/junctions de diretório,
   incluindo diretórios vinculados aninhados que poderiam redirecionar gravações
-  dos templates para fora do alvo selecionado.
+  dos templates para fora do alvo selecionado. Os testes de fronteira informam
+  um adapter válido e verificam o motivo específico da recusa, em vez de aceitar
+  um erro de configuração não relacionado.
 - O inspetor dinâmico usa os dados atuais do projeto, sobrescreve a saída anterior,
   oculta valores com formato de credenciais, reporta indicadores de documentação/
   estado e rejeita caminhos por links simbólicos.
@@ -92,7 +93,10 @@ repositório predecessor foi importada. Uma execução local gera um relatório 
 A geração de archives de release não é exercitada por estes validadores locais.
 O workflow de release executa `scripts/package-release.sh` somente depois que o
 commit exato da tag passa pela matriz de CI multiplataforma; o script de
-empacotamento exige um checkout limpo.
+empacotamento exige um checkout limpo. A suíte Python também executa o
+empacotador em um repositório Git temporário em sistemas POSIX e verifica que
+arquivos locais ignorados não entrem em nenhum dos oito archives e recalcula
+seus checksums SHA-256; esse teste isolado não publica uma release.
 
 O GitHub Actions repete a validação em Ubuntu, macOS e Windows a cada push e
 pull request. A branch pública `main` exige pull requests e as três verificações
@@ -127,6 +131,19 @@ A verificação documental cobre links locais inline e por referência, títulos
 tratados como links: referem-se ao projeto gerado ou à biblioteca externa.
 URLs externas não são acessadas. READMEs possuem estrutura diferente por idioma;
 seus links e revisão são verificados, sem exigir paridade de títulos.
+
+O teste de pacotes de instalação extrai os seis archives por sistema e idioma e
+verifica seus links e âncoras Markdown locais. Ele também verifica as URLs
+versionadas do changelog e do ADR em PT-BR nos pacotes EN-US contra os caminhos
+no checkout; não acessa essas URLs nem comprova que uma tag futura foi publicada.
+Os bootstraps dos pacotes são executados apenas na plataforma nativa do teste.
+Para uma release, gere todos os archives a partir do commit candidato limpo,
+confira manifests e checksums e verifique as URLs versionadas após a tag estar disponível.
+
+Apesar da extensão `.tsv`, `scripts/translation-pairs.tsv` e
+`scripts/public-document-pairs.tsv` contêm linhas `fonte|tradução`;
+`scripts/i18n/setup.tsv` usa campos separados por tabulação. Preserve esses
+formatos ao atualizar os inventários.
 
 `locales/translation-review.json` registra hashes dos pares revisados. Após
 alterar um deles, compare fonte e tradução, registre a nova revisão e atualize

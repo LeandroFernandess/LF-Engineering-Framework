@@ -2,9 +2,9 @@
 
 Idiomas: [EN-US](../../../ROADMAP.md) | [PT-BR](ROADMAP.md)
 
-Versão de referência: 1.5.0<br>
+Baseline publicada mais recente: `v1.6.0`; consulte `CHANGELOG.md` para mudanças ainda não lançadas.<br>
 Status: primeira release pública estável `v1.5.0` publicada em 2026-11-03<br>
-Baseline desta tradução: conteúdo publicado em `v1.5.0`; releases anteriores são históricas no repositório predecessor privado<br>
+As releases anteriores a `v1.5.0` são históricas no repositório predecessor privado.<br>
 Fonte: `ROADMAP.md`
 
 ---
@@ -31,7 +31,7 @@ A simplicidade é preferida à complexidade desnecessária.
 
 ---
 
-# Baseline atual
+# Baseline histórica
 
 ## Versão 1.2.0
 
@@ -60,6 +60,9 @@ Principais entregas
 # Tranche de distribuição
 
 ## Versão 1.3.0
+
+Esta release pertence ao repositório privado predecessor; sua tag e seus assets
+não foram migrados para este repositório público. O comportamento abaixo é histórico.
 
 Status
 

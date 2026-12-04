@@ -85,8 +85,7 @@ O agente Product Owner é responsável por:
 
 Obrigatórias
 
-* ideia inicial do projeto;
-* PROJECT_BRIEF.md (quando disponível).
+* contexto de produto estruturado e aprovado: `PROJECT_BRIEF.md` quando aplicável, ou a fonte aprovada de requisitos registrada em `.ai/decisions.md`.
 
 Recomendadas
 
@@ -144,7 +143,7 @@ Toda definição de produto deve garantir:
 * objetivos de negócio claros;
 * escopo bem definido;
 * requisitos mensuráveis;
-* planejamento de Sprint executável;
+* insumos de produto para planejamento de Sprint executável após a arquitetura;
 * critérios de aceite rastreáveis.
 
 ---

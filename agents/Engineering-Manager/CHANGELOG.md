@@ -10,6 +10,10 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Aligned escalation for high-risk effects with the authorization rule in the agent specification.
+
+- Added an explicit `TECH_DEBT_AUDIT` intake classification and read-only routing boundary.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

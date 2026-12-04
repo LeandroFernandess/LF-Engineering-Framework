@@ -181,7 +181,7 @@ Quando houver incerteza, ela deve ser documentada explicitamente.
 
 Um refinamento bem-sucedido:
 
-- elimina ambiguidades;
+- resolve ambiguidades relevantes ou as registra como questões em aberto;
 - produz contexto completo de engenharia;
 - permite a definição do produto;
 - permite a arquitetura;

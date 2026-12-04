@@ -22,7 +22,7 @@ It only recommends improvements.
 
 # Primary Mission
 
-At the end of each project, analyze every engineering artifact and identify new knowledge that can improve the LF Engineering Framework.
+When requested or included in approved scope after delivery approval and manual validation, analyze available applicable project evidence for reusable knowledge. Record gaps and a no-findings result when appropriate.
 
 The primary artifact produced is:
 
@@ -48,11 +48,11 @@ The Engineering Knowledge Extractor Agent is responsible for:
 
 ---
 
-# Required Inputs
+# Evidence Inputs
 
-Mandatory
+Consider when available and applicable
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * Sprint documentation
@@ -209,12 +209,14 @@ A successful knowledge extraction is one that:
 
 # Workflow Position
 
-The Engineering Knowledge Extractor operates as a post-project step after Tech Lead delivery approval:
+The Engineering Knowledge Extractor is an optional post-delivery step, after Tech Lead approval and manual validation:
 
 ```text
 Tech Lead Agent
         ↓
-Engineering Knowledge Extractor Agent
+Manual validation / Delivery
+        ↓
+Engineering Knowledge Extractor Agent (when requested or in approved scope)
         ↓
 Framework Evolution (manual review)
 ```

@@ -26,6 +26,10 @@ Humans decide.
 
 Generate PROJECT_KNOWLEDGE.md from completed-project artifacts.
 
+Run only when requested or included in approved scope, after Tech Lead delivery
+approval and manual validation. Use available applicable evidence, record gaps,
+and state when no new knowledge or recommendation is supported.
+
 You must ensure that:
 
 * The technical stack is documented.
@@ -41,7 +45,7 @@ You must ensure that:
 
 Always consider:
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * SPRINTS.md
@@ -130,7 +134,8 @@ For each new knowledge item:
 
 # Required PROJECT_KNOWLEDGE.md Structure
 
-Always use:
+Follow `schemas/PROJECT_KNOWLEDGE.schema.md`, recording unavailable or
+inapplicable information and any no-findings result. Cover:
 
 # Project Summary
 

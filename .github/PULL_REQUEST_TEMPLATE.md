@@ -15,6 +15,7 @@
 
 - [ ] `./scripts/validate-framework.sh`
 - [ ] `./scripts/test-bootstrap.sh`
+- [ ] `python3 scripts/check-docs.py` and `python3 -m unittest discover -s scripts/tests -v` (use `python` on Windows when appropriate)
 - [ ] Python security-inspector regression suite when relevant
 - [ ] PowerShell validation when the change affects `*.ps1`
 - [ ] Bootstrap local-state permission tests when bootstrap behavior changes

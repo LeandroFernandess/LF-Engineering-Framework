@@ -45,6 +45,6 @@ autorização, fluxos de injeção, vulnerabilidades de dependências, deploy,
 performance, acessibilidade, observabilidade e comportamento contra prompt
 injection ainda exigem revisão humana e testes específicos do projeto.
 
-O PDF de 19/10/2026 está incluído como evidência histórica neste primeiro
-snapshot público; ele não é uma auditoria atual. Nenhuma tag do repositório
-predecessor foi importada. Uma execução local gera um relatório dinâmico atual.
+O PDF versionado foi gerado em uma execução de teste. Ele não é evidência de
+auditoria de projeto. Execute o inspetor no projeto desejado para gerar um novo
+relatório preliminar com o conteúdo atual desse projeto.

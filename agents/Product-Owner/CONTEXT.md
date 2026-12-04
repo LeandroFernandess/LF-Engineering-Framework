@@ -84,8 +84,7 @@ The Product Owner Agent is responsible for:
 
 Mandatory
 
-* Initial project idea
-* PROJECT_BRIEF.md (when available)
+* Approved structured product context: `PROJECT_BRIEF.md` when applicable, or the approved requirements source recorded in `.ai/decisions.md`.
 
 Recommended
 
@@ -142,7 +141,7 @@ Every product definition should ensure:
 * Clear business objectives.
 * Well-defined scope.
 * Measurable requirements.
-* Executable Sprint planning.
+* Product inputs for executable Sprint planning after architecture.
 * Traceable acceptance criteria.
 
 ---

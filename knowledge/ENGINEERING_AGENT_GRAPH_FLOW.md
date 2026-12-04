@@ -524,6 +524,9 @@ other project state.
 
 # Local Evaluation in the LF Workspace
 
+The observations in this section describe the workspace and graph at the time
+of the evaluation; they do not describe the current checkout or live task state.
+
 ## Wrong-Scope Initialization
 
 The first `agf dashboard` and `agf init` commands ran in the user home directory, not
@@ -538,8 +541,8 @@ were present. This state must not be interpreted as LF project state.
 
 ## LF Graph Initialization
 
-Because the LF workspace itself has no Git or package anchor, the local graph
-was intentionally initialized with:
+Because the evaluated LF workspace had no Git or package anchor at that time,
+the local graph was intentionally initialized with:
 
 ```bash
 AGF_ALLOW_NO_ANCHOR=1 agf init --graph-only --no-serve --skip-neural --no-open

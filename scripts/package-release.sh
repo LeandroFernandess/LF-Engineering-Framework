@@ -55,8 +55,13 @@ git -C "$REPOSITORY_ROOT" archive \
   --output="$zip_archive" \
   HEAD
 
+staging=$(mktemp -d "${TMPDIR:-/tmp}/lf-release.XXXXXXXX")
+trap 'rm -rf "$staging"' 0
+trap 'exit 1' HUP INT TERM
+tar -xzf "$tar_archive" -C "$staging"
+
 python3 "$SCRIPT_DIR/package_installers.py" \
-  --root "$REPOSITORY_ROOT" \
+  --root "$staging/$archive_base" \
   --output "$OUTPUT_DIR" \
   --version "v$VERSION"
 

@@ -6,6 +6,10 @@
 > applicability decision in `.ai/decisions.md` and the QA report instead of
 > inventing browser measurements.
 
+> For non-web interfaces, record project-specific journeys, environments, criteria,
+> measurements and evidence; mark browser-only fields not applicable. For mixed
+> projects report web and non-web surfaces separately.
+
 ## Scope
 
 - Routes/templates:

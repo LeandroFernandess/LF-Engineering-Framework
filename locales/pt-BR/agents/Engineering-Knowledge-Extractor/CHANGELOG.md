@@ -11,6 +11,10 @@ O formato segue a estratégia de versionamento do LF Engineering System.
 
 ## Alterado
 
+- Alinhados a execução opcional após a entrega, o uso das evidências disponíveis e os resultados sem achados nas orientações do agente.
+
+- Esclarecidas as entradas condicionais de `PROJECT_BRIEF.md` e sua alternativa aprovada e registrada.
+
 - Especificação e perfil de execução do agente tornados independentes de fornecedor e
   harness; a seleção de modelo fica a cargo do ambiente consumidor.
 

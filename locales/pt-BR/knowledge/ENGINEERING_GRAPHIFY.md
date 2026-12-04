@@ -271,10 +271,9 @@ Nenhuma dessas mudanças foi feita no workspace LF. Permanecem fora do módulo p
 
 ## Superfície de consulta
 
-Os exemplos públicos incluem:
-
-```bash
-```
+Os materiais públicos descrevem operações de consulta, caminho e explicação.
+A sintaxe depende da versão selecionada; consulte sua documentação antes de um
+piloto aprovado.
 
 Essas operações devem ser tratadas como descoberta de contexto. A resposta ainda precisa ser verificada na fonte atual, nos testes e nos artefatos LF aprovados antes de ser usada para arquitetura, implementação ou governança.
 

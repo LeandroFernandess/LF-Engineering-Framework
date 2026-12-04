@@ -24,7 +24,7 @@ Every completed project contains engineering knowledge.
 
 Some of that knowledge is already represented in the Framework.
 
-Some of it is new.
+Some of it may be new; a review may also find no new knowledge.
 
 The Engineering Knowledge Extractor Agent distinguishes between the two, ensuring that the Framework evolves based on real-world experience rather than assumptions.
 
@@ -170,9 +170,9 @@ Low
 
 When available, the Engineering Knowledge Extractor Agent should prioritize:
 
-Mandatory
+Consider when available and applicable
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * SPRINTS.md

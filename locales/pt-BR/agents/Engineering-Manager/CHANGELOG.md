@@ -11,6 +11,10 @@ O formato segue a estratégia de versionamento do LF Engineering System.
 
 ## Alterado
 
+- Alinhado o escalonamento de efeitos de alto risco à regra de autorização da especificação do agente.
+
+- Adicionadas a classificação explícita `TECH_DEBT_AUDIT` e a fronteira de roteamento somente leitura.
+
 - Especificação e perfil de execução do agente tornados independentes de fornecedor e
   harness; a seleção de modelo fica a cargo do ambiente consumidor.
 

@@ -87,7 +87,7 @@ O agente Sprint Planner é responsável por:
 
 Obrigatórias
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md quando aplicável, ou a fonte aprovada dos requisitos registrada em `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 

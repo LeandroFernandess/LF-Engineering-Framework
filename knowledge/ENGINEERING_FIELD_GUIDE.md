@@ -58,7 +58,7 @@ Related:
 
 # Source
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework 1.3.0; post-tag maintenance
 
@@ -206,7 +206,7 @@ Version: 0.2.0
 
 Status: Draft
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework 1.3.0; post-tag maintenance
 

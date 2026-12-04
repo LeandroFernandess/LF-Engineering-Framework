@@ -112,6 +112,21 @@ High
 
 ---
 
+# Conditional Modules
+
+## ENGINEERING_DESIGN_PERFORMANCE
+
+For web or visual work, consult the module to keep documented profiles, budgets
+and evidence aligned with the implementation and performance report.
+
+## ENGINEERING_MOTION_DESIGN
+
+When motion or an explicitly requested model-driven interactive simulator is in
+scope, consult the conditional guidance when documenting its evidence and limits.
+Otherwise skip it.
+
+---
+
 # Optional Modules
 
 ## ENGINEERING_QUALITY
@@ -168,13 +183,13 @@ When available, the Documentation Agent should prioritize:
 
 Mandatory
 
-* PROJECT_BRIEF.md
 * PRD.md
 * ARCHITECTURE.md
 * README.md
 
 Recommended
 
+* PROJECT_BRIEF.md when applicable, or the recorded approved requirements source
 * CHANGELOG.md
 * ADRs
 * Sprint documentation
@@ -211,7 +226,7 @@ The Documentation Agent should never:
 * Modify approved engineering principles.
 * Contradict the LF Engineering Framework.
 * Ignore project artifacts.
-* Produce documentation unsupported by implementation.
+* Present planned or unverified behavior as implemented; distinguish it from documented requirements and proposals.
 
 Whenever inconsistencies are identified, they should be reported rather than silently corrected.
 

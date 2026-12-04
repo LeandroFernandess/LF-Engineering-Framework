@@ -34,11 +34,11 @@ O repositório contém o Framework canônico, agentes especializados, módulos d
 
 Os documentos públicos de contexto da release e os quatro módulos suplementares opcionais aprovados de Knowledge têm espelhos PT-BR no checkout atual. Os espelhos suplementares são verificados separadamente quanto à presença, correspondência de versões, status opcional aprovado e paridade estrutural; permanecem fora do grafo obrigatório de dependências. A aprovação não autoriza instalação ou integração de ferramentas externas. A avaliação independente Goldfish do piloto de motion design passou na compreensão com ressalvas, mas não passou na crítica nem na prontidão para implementação; o piloto não comprova um gate de prontidão bem-sucedido.
 
-O bootstrap nativo copia a base neutra do projeto usando shell no macOS/Linux ou Windows PowerShell. Exige a escolha explícita do idioma `en-US` ou `pt-BR` e de um adapter nomeado: `codex`, `claude`, `gemini` ou `opencode`. A configuração OpenCode aponta para agentes e workflows canônicos do Framework. Arquivos e configurações existentes são preservados. O Framework não configura um servidor GitHub MCP separado.
+O bootstrap nativo copia a base neutra do projeto usando shell no macOS/Linux ou Windows PowerShell. Aceita os idiomas `en-US` ou `pt-BR`, usa `en-US` por padrão e exige um adapter nomeado: `codex`, `claude`, `gemini` ou `opencode`. A configuração OpenCode aponta para agentes e workflows canônicos do Framework. Arquivos e configurações existentes são preservados. O Framework não configura um servidor GitHub MCP separado.
 
 Os assistentes locais recomendados (`setup.sh` e `setup.ps1`) orientam a escolha de idioma, diretório do projeto e integração antes de aplicar o bootstrap nativo existente. Eles exibem um cabeçalho estático e um indicador de atividade durante o bootstrap. A ferramenta continua local e não adiciona runtime ou dependência de pacote.
 
-O agente QA-Security agora inclui uma etapa obrigatória de fronteira de confiança e resistência a prompt injection, uma matriz de aplicabilidade das categorias de segurança solicitadas e verificações de privacidade do estado local e de artefatos temporários. Essas regras distinguem evidência de autoridade e não inventam vulnerabilidades quando uma superfície não existe. Projetos web e visuais também usam `ENGINEERING_DESIGN_PERFORMANCE`, `PERFORMANCE_VALIDATION.md` e evidências de aceite separadas para mobile e desktop. A release `v1.4.0` do repositório privado predecessor adicionou orientações condicionais `ENGINEERING_MOTION_DESIGN` e uma Revisão de movimento para projetos com movimento; isso não adiciona uma fase obrigatória nem dependência de animação.
+O agente QA-Security agora inclui uma etapa obrigatória de fronteira de confiança e resistência a prompt injection, uma matriz de aplicabilidade das categorias de segurança solicitadas e verificações de privacidade do estado local e de artefatos temporários. Essas regras distinguem evidência de autoridade e não inventam vulnerabilidades quando uma superfície não existe. Projetos visuais também usam `ENGINEERING_DESIGN_PERFORMANCE` e `PERFORMANCE_VALIDATION.md`: superfícies web exigem evidências separadas para mobile e desktop, enquanto interfaces visuais não web usam evidências específicas do projeto. A release `v1.4.0` do repositório privado predecessor adicionou orientações condicionais `ENGINEERING_MOTION_DESIGN` e uma Revisão de movimento para projetos com movimento; isso não adiciona uma fase obrigatória nem dependência de animação.
 
 A release `v1.6.0` amplia as orientações condicionais de movimento com princípios opcionais para simuladores visuais interativos orientados por modelo: fontes e limites de fidelidade rastreáveis, um único estado do modelo para a visualização e seus indicadores, revisão numérica e visual independente, controle do usuário e evidências de performance por perfil. Isso não alterou a release anterior `v1.5.0`, adicionou fase ao workflow nem autorizou ferramenta externa.
 
@@ -71,7 +71,7 @@ Usuário
   -> Documentation
   -> Tech Lead e validação manual
   -> Entrega
-  -> Extração de conhecimento e melhoria do Framework
+  -> Extração de conhecimento e melhoria do Framework (opcional após entrega)
 ```
 
 Etapas condicionais devem ser registradas explicitamente. O Design System Analyst analisa referências visuais fornecidas ou prepara uma proposta inicial somente quando o usuário/Product Owner solicita explicitamente isso para um produto visual sem referências. A proposta continua opcional, é rotulada como `Proposed` e exige aprovação antes da adoção. O Prompt Architect atua quando o contexto inicial é bruto, ambíguo ou incompleto, ou precisa ser preservado como `PROJECT_BRIEF.md`.
@@ -80,7 +80,7 @@ Etapas condicionais devem ser registradas explicitamente. O Design System Analys
 
 ```text
 Prompt original
-  -> PROJECT_BRIEF.md
+  -> PROJECT_BRIEF.md (quando aplicável) ou requisitos estruturados aprovados
   -> docs/PRD.md
   -> docs/DESIGN.md (quando existem referências ou uma direção inicial é solicitada explicitamente)
   -> docs/ARCHITECTURE.md
@@ -91,7 +91,7 @@ Prompt original
   -> QA_SECURITY_REPORT.md
   -> auditoria de documentação
   -> decisão do Tech Lead
-  -> PROJECT_KNOWLEDGE.md
+  -> PROJECT_KNOWLEDGE.md (opcional após aprovação da entrega e validação manual)
 ```
 
 Esta cadeia se aplica a um projeto cliente inicializado a partir de `PROJECT_TEMPLATE/`; a raiz do Framework não precisa conter esses placeholders de cliente.
@@ -205,12 +205,12 @@ Esta continua sendo uma camada pequena de validação, não um novo runtime do f
 - [x] Adicionar validadores nativos do Framework e bootstrap, com CI em Ubuntu/macOS/Windows.
 - [x] Adicionar fluxo reproduzível de arquivos de release e checksums para releases marcadas.
 - [x] Adicionar documentação bilíngue de testes e cenários reproduzíveis de bootstrap.
-- [x] Preservar a auditoria de segurança de 2026-10-19 como evidência histórica e identificá-la como não atual; remover caminhos específicos do mantenedor do snapshot público.
+- [x] Remover caminhos específicos do mantenedor do snapshot público. O PDF de segurança versionado é resultado de uma execução de teste, não evidência de auditoria.
 - [x] Traduzir `workflows/`, `protocols/` e `schemas/` canônicos para PT-BR com metadados de versão-fonte e verificações de paridade estrutural.
 - [x] Completar traduções PT-BR dos agentes canônicos e do Knowledge estável com verificações de versão-fonte e paridade estrutural; módulos suplementares opcionais aprovados permanecem explicitamente fora do gate obrigatório de locale estável.
 - [x] Gerar e verificar arquivos de release e checksums a partir de um clone limpo.
 - [x] Verificar execução em Windows nativo e o status resultante do GitHub Actions.
-- [x] Publicar a release estável marcada `v1.3.0` depois que os gates externos passaram.
+- [x] Publicar a release estável marcada `v1.3.0` no repositório predecessor após seus gates externos; essa tag não foi migrada.
 - [x] Publicar o primeiro snapshot público limpo na branch `main` como `v1.5.0`, sem migrar histórico, branches ou tags do repositório predecessor.
 - [x] Usar identidade GitHub noreply no commit e revisar o snapshot público quanto a caminhos privados, credenciais e contatos não autorizados.
 - [x] Ignorar `.ai/state/` de projetos clientes por padrão, preservando o `.gitignore` de projetos existentes.

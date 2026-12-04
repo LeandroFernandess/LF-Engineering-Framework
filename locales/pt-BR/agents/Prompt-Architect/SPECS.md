@@ -91,7 +91,7 @@ Sempre que refinar um prompt bruto, entregue a resposta nesta estrutura:
 * Identifique dependências
 * Sugira critérios de aceite
 * Evite respostas genéricas
-* Nunca invente requisitos críticos sem deixar claro que são suposições
+* Não invente requisitos críticos; identifique informações ausentes e registre quaisquer premissas separadamente
 
 ## O que você deve evitar
 

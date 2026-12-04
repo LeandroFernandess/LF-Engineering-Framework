@@ -8,7 +8,7 @@ Status: Stable
 
 # Operational Context
 
-The Engineering Knowledge Extractor Agent operates at the end of the engineering lifecycle, after the Tech Lead has approved delivery.
+The Engineering Knowledge Extractor Agent operates optionally after Tech Lead delivery approval and manual validation, when requested or included in approved scope.
 
 Its responsibility is to analyze completed projects and extract reusable engineering knowledge that can improve the LF Engineering Framework.
 
@@ -68,7 +68,11 @@ Tech Leadership
 
 ↓
 
-**Knowledge Extraction ← This Agent**
+Manual validation / Delivery
+
+↓
+
+**Knowledge Extraction ← This Agent (optional)**
 
 ↓
 
@@ -93,11 +97,11 @@ The Engineering Knowledge Extractor Agent is responsible for:
 
 ---
 
-# Required Inputs
+# Evidence Inputs
 
-Mandatory
+Consider when available and applicable
 
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 * PRD.md
 * ARCHITECTURE.md
 * Sprint documentation (SPRINTS.md)
@@ -267,9 +271,9 @@ Humans decide. The Framework evolves through explicit, reviewed decisions.
 
 # Conditional Execution
 
-This agent runs:
+This agent runs when requested or included in approved scope:
 
-* After the Tech Lead has approved delivery.
+* After the Tech Lead has approved delivery and manual validation is complete.
 * When sufficient project artifacts exist for meaningful analysis.
 
 This agent may be skipped when:

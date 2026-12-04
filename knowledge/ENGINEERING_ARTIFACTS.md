@@ -3,7 +3,7 @@
 Version: 0.6.0
 Status: Draft
 Owner: Leandro Fernandes
-Derived From: LF Engineering Framework 1.3.0; post-tag maintenance
+Historical origin: LF Engineering Framework 1.3.0; post-tag maintenance
 
 ---
 
@@ -17,7 +17,7 @@ This module defines the canonical project artifacts, their ownership, dependenci
 
 ```text
 Original prompt
-  -> PROJECT_BRIEF.md
+  -> PROJECT_BRIEF.md (when applicable) or approved structured requirements
   -> docs/PRD.md
   -> docs/DESIGN.md (when references exist or an initial direction is explicitly requested)
   -> docs/ARCHITECTURE.md
@@ -28,7 +28,7 @@ Original prompt
   -> QA_SECURITY_REPORT.md
   -> documentation audit
   -> Tech Lead decision
-  -> PROJECT_KNOWLEDGE.md
+  -> PROJECT_KNOWLEDGE.md (optional after delivery approval and manual validation)
 ```
 
 Each artifact has one authoritative owner. Downstream artifacts may reference upstream decisions but must not silently redefine them.
@@ -51,7 +51,7 @@ Each artifact has one authoritative owner. Downstream artifacts may reference up
 | `QA_SECURITY_REPORT.md` | QA-Security | Review and implementation evidence exist |
 | Documentation audit | Documentation | Documentation must be synchronized |
 | `docs/ADR.md` | Architect / Tech Lead | Architecture, scope or delivery risk decisions exist |
-| `PROJECT_KNOWLEDGE.md` | Knowledge Extractor | Delivery was approved |
+| `PROJECT_KNOWLEDGE.md` | Knowledge Extractor | Optional: requested or in approved scope, after delivery approval and manual validation |
 
 ---
 

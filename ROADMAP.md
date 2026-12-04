@@ -2,7 +2,7 @@
 
 Languages: [EN-US](ROADMAP.md) | [PT-BR](locales/pt-BR/public-docs/ROADMAP.md)
 
-Baseline version: 1.5.0
+Latest published baseline: `v1.6.0`. See `CHANGELOG.md` for changes not yet released.
 
 Status: First public stable release `v1.5.0` published 2026-11-03
 
@@ -30,7 +30,7 @@ Simplicity is preferred over unnecessary complexity.
 
 ---
 
-# Current Baseline
+# Historical Baseline
 
 ## Version 1.2.0
 
@@ -59,6 +59,9 @@ Major Deliverables
 # Distribution Tranche
 
 ## Version 1.3.0
+
+This release belongs to the predecessor private repository; its tag and assets
+were not migrated to this public repository. The behavior below is historical.
 
 Status
 

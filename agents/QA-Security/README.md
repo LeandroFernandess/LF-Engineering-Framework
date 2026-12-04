@@ -31,7 +31,7 @@ The Quality Assurance & Security Agent ensures that engineering excellence exten
 - Perform technical audits.
 - Evaluate software security.
 - Analyze application performance.
-- Execute separate mobile and desktop performance validation for web or visual projects, including route coverage, medians, budgets and field-data limitations.
+- Validate web performance separately for mobile and desktop; for non-web visual interfaces, record project-specific evidence according to the performance protocol.
 - Assess observability.
 - Validate accessibility.
 - Evaluate maintainability.
@@ -79,7 +79,7 @@ Documentation Agent
 
 The agent expects, whenever applicable:
 
-- PROJECT_BRIEF.md
+- PROJECT_BRIEF.md when applicable, or the approved requirements source recorded in `.ai/decisions.md`
 - PRD.md
 - ARCHITECTURE.md
 - Sprint documentation

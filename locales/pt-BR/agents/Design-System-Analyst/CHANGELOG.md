@@ -17,6 +17,8 @@ O formato segue a estratégia de versionamento do LF Engineering System.
 
 ## Alterado
 
+- Alinhadas ao schema a estrutura e as seções condicionais de design e corrigida a sequência opcional de extração após a entrega.
+
 - Especificação e perfil de execução do agente tornados independentes de fornecedor e
   harness; a seleção de modelo fica a cargo do ambiente consumidor.
 

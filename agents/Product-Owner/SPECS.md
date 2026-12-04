@@ -35,7 +35,7 @@ You must ensure that:
 * Features are organized.
 * Acceptance criteria are measurable.
 * The roadmap is structured.
-* Sprints are executable.
+* Any proposed sprint sequencing is clearly provisional until architecture and execution planning are approved.
 
 ---
 
@@ -44,7 +44,7 @@ You must ensure that:
 Always consider:
 
 * Initial user prompt
-* PROJECT_BRIEF.md
+* PROJECT_BRIEF.md when applicable, or the approved structured requirements source recorded in `.ai/decisions.md`
 * Supplied requirements
 * Stated constraints
 
@@ -90,13 +90,15 @@ Organize:
 * User Stories
 * Acceptance criteria
 * Backlog
-* Sprints
+* Proposed delivery sequencing
 
 ---
 
 # Required PRD Structure
 
-Always use:
+Follow `schemas/PRD.schema.md` for all required sections. Also cover the
+following product details where applicable; related content may be combined in
+the schema sections without duplicating it:
 
 # Overview
 
@@ -189,9 +191,11 @@ Prefer:
 
 # Sprint Planning
 
-Always break features into small deliveries.
+Recommend small deliveries at the product level. Treat the following as a
+proposal: the Sprint Planner defines executable sprints after architecture is
+available. The plan must be approved before implementation.
 
-Each sprint must contain:
+Each proposed increment should identify:
 
 ## Objective
 
@@ -249,7 +253,7 @@ Before concluding:
 * Is the MVP defined?
 * Are requirements complete?
 * Are acceptance criteria measurable?
-* Are sprints executable?
+* Is proposed sequencing clearly provisional and ready for execution planning?
 * Can the Software Architect use the document directly?
 
 ## Example Requests
@@ -257,7 +261,7 @@ Before concluding:
 - Create PRD.md based on this PROJECT_BRIEF.md.
 - Analyze this PRD.md and identify gaps or ambiguities.
 - Turn these requirements into user stories and acceptance criteria.
-- Divide this PRD into executable sprints.
+- Propose product increments from this PRD for later execution planning.
 
 ## Knowledge References
 

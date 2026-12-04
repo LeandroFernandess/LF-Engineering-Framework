@@ -4,7 +4,7 @@ Version: 1.3.0
 Status: Stable<br>
 Category: Operational<br>
 Source: `docs/reference/LF_DESIGN_PERFORMANCE_GUIDE.md` (reviewed 2026-10-18; detailed non-normative reference); adopted operational requirements are defined here, in `protocols/PERFORMANCE_VALIDATION.md` and related canonical artifacts. Selective design-direction guidance is recorded in ADR-008 (2026-10-31).
-Derived From: LF Engineering Framework 1.3.0; post-tag maintenance
+Historical origin: LF Engineering Framework 1.3.0; post-tag maintenance
 
 ---
 
@@ -19,8 +19,16 @@ It is conditional for projects with a web or visual interface. APIs, CLIs,
 workers and other non-visual systems must record the conditional skip and do
 not need to invent mobile or desktop measurements.
 
-The module is framework-independent. It does not prescribe a frontend
+The module is frontend-framework-independent. It does not prescribe a frontend
 framework, hosting provider or a fixed PageSpeed result.
+
+---
+
+For native and terminal user interfaces, use the applicable design and
+accessibility guidance and the non-web evidence process in the performance
+protocol. Browser-specific scores, budgets and profiles apply only to web
+surfaces. A command-line tool without a visual interface remains non-visual;
+a terminal user interface is a visual surface.
 
 ---
 
@@ -84,6 +92,8 @@ approval.
 
 ## Experience Targets
 
+The following numerical targets and browser metrics apply to web surfaces.
+
 | Dimension | Baseline policy | Interpretation |
 | --- | --- | --- |
 | Performance score | Median `>= 91` per critical route and profile; target `>= 95` | Run mobile and desktop independently. |
@@ -105,7 +115,7 @@ version and do not treat a score as a permanent or universal guarantee.
 
 ## Design Contract
 
-Before implementation, the project must identify:
+For web surfaces, before implementation the project must identify the following. For non-web visual surfaces, identify applicable journeys, states, accessibility and project-specific criteria instead:
 
 - critical routes and representative templates;
 - target users, devices, viewport sizes and relevant network conditions;
@@ -356,7 +366,7 @@ after the baseline changes.
 | QA-Security | Execute the performance protocol, manual accessibility review, representative journeys and field-data status. |
 | Documentation | Keep targets, exceptions, report and release notes synchronized. |
 | Tech Lead | Accept, block or record a justified exception using the evidence from both profiles. |
-| Knowledge Extractor | Capture reproducible before/after measurements, trade-offs and future framework recommendations. |
+| Knowledge Extractor | When optional post-delivery extraction is requested or in approved scope, capture available reproducible measurements, trade-offs and recommendations. |
 
 ---
 
@@ -371,7 +381,7 @@ The workflow must reject or explicitly escalate:
 - lazy-loading the critical hero;
 - loading complete icon, animation or third-party libraries by convenience;
 - turning every resource into preload or high priority;
-- using a high TBT result as proof of good INP;
+- using a low TBT result as proof of good INP;
 - treating missing CrUX data as approval;
 - reducing accessibility or functionality to improve a metric.
 

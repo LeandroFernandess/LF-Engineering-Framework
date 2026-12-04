@@ -60,7 +60,7 @@ Related:
 
 # Source
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework 1.3.0; post-tag maintenance
 
@@ -310,13 +310,13 @@ The QA-Security Agent must record one of these outcomes for each category:
 
 | Category | Required question | Allowed outcomes |
 | --- | --- | --- |
-| SQL/command injection | Is there an application query, ORM, shell boundary or equivalent input path? | Finding, no finding, not applicable, not verified |
-| XSS/HTML | Is there a frontend, rendered HTML or output sink? | Finding, no finding, not applicable, not verified |
-| Authentication/authorization/IDOR | Are there identities, routes, APIs or object-level access decisions? | Finding, no finding, not applicable, not verified |
-| Secrets/sensitive data | Can credentials, prompts, logs, caches or project data be exposed? | Finding, no finding, local-state risk, not verified |
-| Deployment/configuration | Are there deployment, infrastructure, permission or bootstrap controls? | Finding, no finding, not applicable, not verified |
-| AI workflows/tool use | Does an agent consume untrusted input, invoke tools or change project state? | Finding, no finding, not applicable, not verified |
-| External side effects | Can an operation send, publish, purchase, delete or otherwise change external/system state? | Finding, no finding, not applicable, not verified |
+| SQL/command injection | Is there an application query, ORM, shell boundary or equivalent input path? | Finding, no finding, not applicable, not verified, control gap |
+| XSS/HTML | Is there a frontend, rendered HTML or output sink? | Finding, no finding, not applicable, not verified, control gap |
+| Authentication/authorization/IDOR | Are there identities, routes, APIs or object-level access decisions? | Finding, no finding, not applicable, not verified, control gap |
+| Secrets/sensitive data | Can credentials, prompts, logs, caches or project data be exposed? | Finding, no finding, not applicable, not verified, control gap |
+| Deployment/configuration | Are there deployment, infrastructure, permission or bootstrap controls? | Finding, no finding, not applicable, not verified, control gap |
+| AI workflows/tool use | Does an agent consume untrusted input, invoke tools or change project state? | Finding, no finding, not applicable, not verified, control gap |
+| External side effects | Can an operation send, publish, purchase, delete or otherwise change external/system state? | Finding, no finding, not applicable, not verified, control gap |
 
 `Not applicable` must include the missing surface that justified the result.
 The agent must never invent a vulnerability solely to fill a category.
@@ -387,9 +387,9 @@ Auditors must not delete evidence automatically.
 
 ## Web Performance and Responsive Experience Gate
 
-This gate is conditional for projects with a web or visual interface and is
-mandatory when applicable. Use `ENGINEERING_DESIGN_PERFORMANCE` and
-`protocols/PERFORMANCE_VALIDATION.md`.
+This web gate is mandatory when a web interface is in scope. For non-web visual
+interfaces, use the non-web evidence process in the performance protocol. Use
+`ENGINEERING_DESIGN_PERFORMANCE` and `protocols/PERFORMANCE_VALIDATION.md`.
 
 The QA-Security Agent must verify that:
 
@@ -535,6 +535,6 @@ Version: 0.5.0
 
 Status: Draft
 
-Derived From:
+Historical origin:
 
 LF Engineering Framework 1.3.0; post-tag maintenance

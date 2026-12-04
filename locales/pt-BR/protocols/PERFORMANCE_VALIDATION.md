@@ -3,16 +3,33 @@
 ## Objetivo
 
 Definir um gate repetível e baseado em evidências para performance e experiência
-responsiva em projetos com interfaces web ou visuais. O protocolo valida mobile
-e desktop de forma independente, preservando acessibilidade, funcionalidade e
-identidade visual.
+responsiva em projetos com interfaces web ou visuais. Para superfícies web, o
+protocolo valida mobile e desktop separadamente, preservando acessibilidade,
+funcionalidade e identidade visual.
 
 ## Quando usar
 
 Use este protocolo quando o projeto tiver UI web, site público, interface
-autenticada, dashboard, checkout, catálogo, busca, formulário ou outra rota
+autenticada, dashboard, checkout, catálogo, busca, formulário ou outra interface
 visual. Para sistemas não visuais, registre `Não aplicável` (`Not applicable`) e identifique a
 superfície inspecionada em vez de inventar medições de navegador.
+
+## Interfaces visuais não web
+
+Para aplicativos nativos e interfaces de terminal, aplique os requisitos de
+design e acessibilidade pertinentes à superfície real. Rotas de navegador,
+scores Lighthouse, Core Web Vitals e perfis mobile/desktop específicos da web
+não se aplicam, a menos que também exista uma superfície web no escopo. Registre
+essa distinção em `docs/PERFORMANCE_VALIDATION_REPORT.md`. Defina jornadas
+críticas, ambientes, medições repetíveis e critérios de aceite específicos do
+projeto antes da validação; registre evidências, resultados, limitações,
+responsável e decisão. Não invente um limite numérico universal. Em projetos
+mistos, aplique o gate web abaixo às superfícies web e documente separadamente
+as evidências não web.
+
+As demais seções sobre rotas, medições de navegador e dados de campo descrevem
+superfícies web; aplique as revisões de movimento e modelo interativo quando
+pertinentes.
 
 ## Responsáveis e handoffs
 

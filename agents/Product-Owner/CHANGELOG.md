@@ -10,6 +10,10 @@ The format follows the LF Engineering System versioning strategy.
 
 ## Changed
 
+- Aligned PRD sections with the schema and distinguished product sequencing proposals from executable sprint planning.
+
+- Clarified the conditional brief and traceable approved requirements source.
+
 - Made the agent specification and execution profile vendor- and harness-neutral; model
   selection is left to the consuming environment.
 

@@ -11,6 +11,8 @@ O formato segue a estratégia de versionamento do LF Engineering System.
 
 ## Alterado
 
+- Alinhados requisitos críticos ausentes, premissas e ambiguidades não resolvidas entre a especificação e o contexto.
+
 - Especificação e perfil de execução do agente tornados independentes de fornecedor e
   harness; a seleção de modelo fica a cargo do ambiente consumidor.
 
